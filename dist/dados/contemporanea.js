@@ -20,7 +20,7 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "badge": [
         "shield",
-        "ARIBA",
+        "ARIBA FC",
         "ball",
         "#208344"
       ],
@@ -47,7 +47,7 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "badge": [
         "round",
-        "AAR",
+        "AA RUSSA",
         "star",
         "#bd252b"
       ],
@@ -74,7 +74,7 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "badge": [
         "shield",
-        "BFC",
+        "BRILHANTE",
         "diamond",
         "#151515"
       ],
@@ -101,7 +101,7 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "badge": [
         "point",
-        "FCS",
+        "SALVADOR",
         "tower",
         "#ba2636"
       ],
@@ -128,7 +128,7 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "badge": [
         "round",
-        "MEC",
+        "MISTO EC",
         "wave",
         "#171717"
       ],
@@ -155,7 +155,7 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "badge": [
         "point",
-        "UW",
+        "UNIV. WEGAS",
         "book",
         "#171717"
       ],
@@ -182,7 +182,7 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "badge": [
         "shield",
-        "NOV",
+        "NOVOTINING",
         "star",
         "#fff"
       ],
@@ -209,7 +209,7 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "badge": [
         "point",
-        "AFC",
+        "ÁGUIA FC",
         "eagle",
         "#171717"
       ],
@@ -236,7 +236,7 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "badge": [
         "round",
-        "MU",
+        "MILLES UTD",
         "anchor",
         "#173c34"
       ],
@@ -263,7 +263,7 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "badge": [
         "shield",
-        "ANM",
+        "ATL. N. MILLES",
         "ball",
         "#fff"
       ],
@@ -290,7 +290,7 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "badge": [
         "point",
-        "CSFC",
+        "CRUZ. DO SUL",
         "cross",
         "#e9c62c"
       ],
@@ -317,7 +317,7 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "badge": [
         "shield",
-        "AST",
+        "FC ASTECA",
         "sun",
         "#c02532"
       ],
@@ -344,7 +344,7 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "badge": [
         "round",
-        "356",
+        "356 MILLES",
         "tower",
         "#83c9ed"
       ],
@@ -371,7 +371,7 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "badge": [
         "shield",
-        "RFC",
+        "ROIAL FC",
         "gear",
         "#151515"
       ],
@@ -398,7 +398,7 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "badge": [
         "round",
-        "UFC",
+        "UNIÃO FC",
         "gear",
         "#151515"
       ],
@@ -425,7 +425,7 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "badge": [
         "point",
-        "PEC",
+        "POLIS EC",
         "tower",
         "#fff"
       ],
@@ -452,7 +452,7 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "badge": [
         "shield",
-        "IFC",
+        "IHFARILSE",
         "diamond",
         "#c32533"
       ],
@@ -479,7 +479,7 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "badge": [
         "round",
-        "ISF",
+        "ISNYMELHA",
         "star",
         "#17294e"
       ],
@@ -506,7 +506,7 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "badge": [
         "point",
-        "GFC",
+        "GAVIÃO FC",
         "eagle",
         "#c32533"
       ],
@@ -533,7 +533,7 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "badge": [
         "shield",
-        "SB",
+        "SPORTS BERGEN",
         "mountain",
         "#fff"
       ],
@@ -560,7 +560,7 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "badge": [
         "round",
-        "HT",
+        "HAV. TOPPER",
         "wave",
         "#c32533"
       ],
@@ -587,7 +587,7 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "badge": [
         "point",
-        "ATL",
+        "ATLANTICO",
         "anchor",
         "#151515"
       ],
@@ -614,7 +614,7 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "badge": [
         "shield",
-        "RU",
+        "RACIA UNITED",
         "leaf",
         "#151515"
       ],
@@ -641,7 +641,7 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "badge": [
         "round",
-        "TFC",
+        "TROGU FC",
         "ball",
         "#fff"
       ],
@@ -668,7 +668,7 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "badge": [
         "point",
-        "JDF",
+        "JUU DAIXO",
         "star",
         "#c32533"
       ],
@@ -695,7 +695,7 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "badge": [
         "shield",
-        "XTF",
+        "XEO TAOJU",
         "wave",
         "#c32533"
       ],
@@ -722,7 +722,7 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "badge": [
         "point",
-        "LFC",
+        "LEOPOLDINA",
         "gear",
         "#151515"
       ],
@@ -754,8 +754,7 @@ window.VIRTUDE_CONTEMPORANEA = {
         "#151515"
       ],
       "founded": 1990,
-      "foundedProvisional": false,
-      "tradition": "Clube fundador de 1990, extremamente tradicional apesar de menor força competitiva; sem títulos no registro de 1990–2014."
+      "foundedProvisional": false
     },
     {
       "name": "Issis",
@@ -782,135 +781,449 @@ window.VIRTUDE_CONTEMPORANEA = {
         "#151515"
       ],
       "founded": 1990,
-      "foundedProvisional": false,
-      "tradition": "Clube fundador de 1990, extremamente tradicional apesar de menor força competitiva; sem títulos no registro de 1990–2014."
+      "foundedProvisional": false
     }
   ],
   "seasons": [
     {
       "year": 1990,
       "champion": "Ariba",
-      "runner": "Russa"
+      "runner": "Russa",
+      "final": {
+        "score": [
+          2,
+          0
+        ],
+        "extraTime": false,
+        "penalties": null,
+        "regulation": [
+          2,
+          0
+        ]
+      }
     },
     {
       "year": 1991,
       "champion": "Ariba",
-      "runner": "Russa"
+      "runner": "Russa",
+      "final": {
+        "score": [
+          2,
+          1
+        ],
+        "extraTime": false,
+        "penalties": null,
+        "regulation": [
+          2,
+          1
+        ]
+      }
     },
     {
       "year": 1992,
       "champion": "Russa",
-      "runner": "Ariba"
+      "runner": "Ariba",
+      "final": {
+        "score": [
+          1,
+          0
+        ],
+        "extraTime": false,
+        "penalties": null,
+        "regulation": [
+          1,
+          0
+        ]
+      }
     },
     {
       "year": 1993,
       "champion": "Ariba",
-      "runner": "Russa"
+      "runner": "Russa",
+      "final": {
+        "score": [
+          1,
+          1
+        ],
+        "extraTime": true,
+        "penalties": [
+          5,
+          4
+        ],
+        "regulation": [
+          1,
+          1
+        ]
+      }
     },
     {
       "year": 1994,
       "champion": "Brilhante",
-      "runner": "Salvador"
+      "runner": "Salvador",
+      "final": {
+        "score": [
+          3,
+          1
+        ],
+        "extraTime": false,
+        "penalties": null,
+        "regulation": [
+          3,
+          1
+        ]
+      }
     },
     {
       "year": 1995,
       "champion": "Salvador",
-      "runner": "Brilhante"
+      "runner": "Brilhante",
+      "final": {
+        "score": [
+          2,
+          1
+        ],
+        "extraTime": true,
+        "penalties": null,
+        "regulation": [
+          1,
+          1
+        ]
+      }
     },
     {
       "year": 1996,
       "champion": "Brilhante",
-      "runner": "Misto"
+      "runner": "Misto",
+      "final": {
+        "score": [
+          2,
+          0
+        ],
+        "extraTime": false,
+        "penalties": null,
+        "regulation": [
+          2,
+          0
+        ]
+      }
     },
     {
       "year": 1997,
       "champion": "Misto",
-      "runner": "Brilhante"
+      "runner": "Brilhante",
+      "final": {
+        "score": [
+          1,
+          1
+        ],
+        "extraTime": true,
+        "penalties": [
+          4,
+          2
+        ],
+        "regulation": [
+          1,
+          1
+        ]
+      }
     },
     {
       "year": 1998,
       "champion": "Brilhante",
-      "runner": "Salvador"
+      "runner": "Salvador",
+      "final": {
+        "score": [
+          2,
+          1
+        ],
+        "extraTime": false,
+        "penalties": null,
+        "regulation": [
+          2,
+          1
+        ]
+      }
     },
     {
       "year": 1999,
       "champion": "Brilhante",
-      "runner": "Ariba"
+      "runner": "Ariba",
+      "final": {
+        "score": [
+          3,
+          2
+        ],
+        "extraTime": true,
+        "penalties": null,
+        "regulation": [
+          2,
+          2
+        ]
+      }
     },
     {
       "year": 2000,
       "champion": "Cruzeiro do Sul",
-      "runner": "Brilhante"
+      "runner": "Brilhante",
+      "final": {
+        "score": [
+          1,
+          0
+        ],
+        "extraTime": false,
+        "penalties": null,
+        "regulation": [
+          1,
+          0
+        ]
+      }
     },
     {
       "year": 2001,
       "champion": "Águia",
-      "runner": "Cruzeiro do Sul"
+      "runner": "Cruzeiro do Sul",
+      "final": {
+        "score": [
+          2,
+          2
+        ],
+        "extraTime": true,
+        "penalties": [
+          5,
+          3
+        ],
+        "regulation": [
+          2,
+          2
+        ]
+      }
     },
     {
       "year": 2002,
       "champion": "Ariba",
-      "runner": "Atlântico"
+      "runner": "Atlântico",
+      "final": {
+        "score": [
+          2,
+          0
+        ],
+        "extraTime": false,
+        "penalties": null,
+        "regulation": [
+          2,
+          0
+        ]
+      }
     },
     {
       "year": 2003,
       "champion": "Misto",
-      "runner": "Havaianas Topper"
+      "runner": "Havaianas Topper",
+      "final": {
+        "score": [
+          3,
+          1
+        ],
+        "extraTime": false,
+        "penalties": null,
+        "regulation": [
+          3,
+          1
+        ]
+      }
     },
     {
       "year": 2004,
       "champion": "Gavião",
-      "runner": "Asteca"
+      "runner": "Asteca",
+      "final": {
+        "score": [
+          2,
+          1
+        ],
+        "extraTime": true,
+        "penalties": null,
+        "regulation": [
+          1,
+          1
+        ]
+      }
     },
     {
       "year": 2005,
       "champion": "Ariba",
-      "runner": "Gavião"
+      "runner": "Gavião",
+      "final": {
+        "score": [
+          1,
+          0
+        ],
+        "extraTime": false,
+        "penalties": null,
+        "regulation": [
+          1,
+          0
+        ]
+      }
     },
     {
       "year": 2006,
       "champion": "Brilhante",
-      "runner": "Atlético Nova Milles"
+      "runner": "Atlético Nova Milles",
+      "final": {
+        "score": [
+          2,
+          1
+        ],
+        "extraTime": true,
+        "penalties": null,
+        "regulation": [
+          1,
+          1
+        ]
+      }
     },
     {
       "year": 2007,
       "champion": "Atlético Nova Milles",
-      "runner": "Sports Bergen"
+      "runner": "Sports Bergen",
+      "final": {
+        "score": [
+          2,
+          0
+        ],
+        "extraTime": false,
+        "penalties": null,
+        "regulation": [
+          2,
+          0
+        ]
+      }
     },
     {
       "year": 2008,
       "champion": "Atlético Nova Milles",
-      "runner": "Novotining"
+      "runner": "Novotining",
+      "final": {
+        "score": [
+          1,
+          1
+        ],
+        "extraTime": true,
+        "penalties": [
+          4,
+          3
+        ],
+        "regulation": [
+          1,
+          1
+        ]
+      }
     },
     {
       "year": 2009,
       "champion": "Sports Bergen",
-      "runner": "Atlético Nova Milles"
+      "runner": "Atlético Nova Milles",
+      "final": {
+        "score": [
+          2,
+          1
+        ],
+        "extraTime": true,
+        "penalties": null,
+        "regulation": [
+          1,
+          1
+        ]
+      }
     },
     {
       "year": 2010,
       "champion": "Ariba",
-      "runner": "Universidade de Wegas"
+      "runner": "Universidade de Wegas",
+      "final": {
+        "score": [
+          3,
+          0
+        ],
+        "extraTime": false,
+        "penalties": null,
+        "regulation": [
+          3,
+          0
+        ]
+      }
     },
     {
       "year": 2011,
       "champion": "Universidade de Wegas",
-      "runner": "Novotining"
+      "runner": "Novotining",
+      "final": {
+        "score": [
+          2,
+          1
+        ],
+        "extraTime": true,
+        "penalties": null,
+        "regulation": [
+          1,
+          1
+        ]
+      }
     },
     {
       "year": 2012,
       "champion": "Ihfarilse",
-      "runner": "Brilhante"
+      "runner": "Brilhante",
+      "final": {
+        "score": [
+          1,
+          0
+        ],
+        "extraTime": false,
+        "penalties": null,
+        "regulation": [
+          1,
+          0
+        ]
+      }
     },
     {
       "year": 2013,
       "champion": "Ihfarilse",
-      "runner": "Misto"
+      "runner": "Misto",
+      "final": {
+        "score": [
+          2,
+          2
+        ],
+        "extraTime": true,
+        "penalties": [
+          6,
+          5
+        ],
+        "regulation": [
+          2,
+          2
+        ]
+      }
     },
     {
       "year": 2014,
       "champion": "Isnymelha",
-      "runner": "Ihfarilse"
+      "runner": "Ihfarilse",
+      "final": {
+        "score": [
+          2,
+          1
+        ],
+        "extraTime": true,
+        "penalties": null,
+        "regulation": [
+          1,
+          1
+        ]
+      }
     }
   ],
   "ranking": [
@@ -930,145 +1243,241 @@ window.VIRTUDE_CONTEMPORANEA = {
       "name": "Nova Milles",
       "republic": "Milles",
       "population": 5000000,
-      "description": "Principal porto do norte; metrópole de logística, terminais marítimos, comércio e serviços."
+      "description": "Principal porto do norte; metrópole de logística, terminais marítimos, comércio e serviços.",
+      "visual": {
+        "type": "port",
+        "seed": 1
+      }
     },
     {
       "name": "356 Milles",
       "republic": "Milles",
       "population": 3000000,
-      "description": "Grande centro financeiro e ferroviário, conhecido pela rivalidade entre Ariba e Russa."
+      "description": "Grande centro financeiro e ferroviário, conhecido pela rivalidade entre Ariba e Russa.",
+      "visual": {
+        "type": "rail",
+        "seed": 2
+      }
     },
     {
       "name": "Roial",
       "republic": "Milles",
       "population": 1500000,
-      "description": "Polo industrial, com metalurgia, manufatura e bairros operários."
+      "description": "Polo industrial, com metalurgia, manufatura e bairros operários.",
+      "visual": {
+        "type": "industry",
+        "seed": 3
+      }
     },
     {
       "name": "Wegas",
       "republic": "Milles",
       "population": 1000000,
-      "description": "Capital dos cassinos à beira do Mar Estreito; turismo, hotéis, espetáculos e vida noturna."
+      "description": "Capital dos cassinos à beira do Mar Estreito; turismo, hotéis, espetáculos e vida noturna.",
+      "visual": {
+        "type": "casino",
+        "seed": 4
+      }
     },
     {
       "name": "Ihfarilse",
       "republic": "Rácia",
       "population": 1000000,
-      "description": "Centro regional de serviços, universidades e indústria tecnológica."
+      "description": "Centro regional de serviços, universidades e indústria tecnológica.",
+      "visual": {
+        "type": "tech",
+        "seed": 5
+      }
     },
     {
       "name": "Isnymelha",
       "republic": "Sokeria",
       "population": 1000000,
-      "description": "Metrópole de comércio, produção cultural e serviços regionais."
+      "description": "Metrópole de comércio, produção cultural e serviços regionais.",
+      "visual": {
+        "type": "culture",
+        "seed": 6
+      }
     },
     {
       "name": "Atlante",
       "republic": "Rácia",
       "population": null,
-      "description": "Cidade tranquila de praias e porto, com turismo balneário e atividades marítimas."
+      "description": "Cidade tranquila de praias e porto, com turismo balneário e atividades marítimas.",
+      "visual": {
+        "type": "beach",
+        "seed": 7
+      }
     },
     {
       "name": "Valada",
       "republic": "Rácia",
       "population": null,
-      "description": "Centro administrativo e comercial com bairros históricos e novas zonas industriais."
+      "description": "Centro administrativo e comercial com bairros históricos e novas zonas industriais.",
+      "visual": {
+        "type": "historic",
+        "seed": 8
+      }
     },
     {
       "name": "Leopoldina",
       "republic": "Milles",
       "population": null,
-      "description": "Cidade de tradição fabril e intensa rivalidade futebolística entre Brilhante e Salvador."
+      "description": "Cidade de tradição fabril e intensa rivalidade futebolística entre Brilhante e Salvador.",
+      "visual": {
+        "type": "industry",
+        "seed": 9
+      }
     },
     {
       "name": "Milles",
       "republic": "Milles",
       "population": null,
-      "description": "Centro histórico e administrativo, com comércio e serviços públicos."
+      "description": "Centro histórico e administrativo, com comércio e serviços públicos.",
+      "visual": {
+        "type": "civic",
+        "seed": 10
+      }
     },
     {
       "name": "Bergen",
       "republic": "Bergen",
       "population": null,
-      "description": "Centro regional de comércio, serviços e indústria leve."
+      "description": "Centro regional de comércio, serviços e indústria leve.",
+      "visual": {
+        "type": "market",
+        "seed": 11
+      }
     },
     {
       "name": "Cidade de Chisiague",
       "republic": "Chisiague",
       "population": null,
-      "description": "Núcleo de transportes terrestres e serviços, sede do Gavião FC."
+      "description": "Núcleo de transportes terrestres e serviços, sede do Gavião FC.",
+      "visual": {
+        "type": "transport",
+        "seed": 12
+      }
     },
     {
       "name": "Extremancia",
       "republic": "Transinia",
       "population": null,
-      "description": "No extremo leste, às margens do Mar de Lombonia; porto, comércio marítimo e expansão urbana."
+      "description": "No extremo leste, às margens do Mar de Lombonia; porto, comércio marítimo e expansão urbana.",
+      "visual": {
+        "type": "port",
+        "seed": 13
+      }
     },
     {
       "name": "Airport City",
       "republic": "Transinia",
       "population": null,
-      "description": "Na ponta de Transinia; cidade de logística aérea, terminais e serviços internacionais."
+      "description": "Na ponta de Transinia; cidade de logística aérea, terminais e serviços internacionais.",
+      "visual": {
+        "type": "airport",
+        "seed": 14
+      }
     },
     {
       "name": "Xeo Taoju",
       "republic": "Quinder",
       "population": null,
-      "description": "Centro administrativo e industrial associado ao vale do Taoju."
+      "description": "Centro administrativo e industrial associado ao vale do Taoju.",
+      "visual": {
+        "type": "river",
+        "seed": 15
+      }
     },
     {
       "name": "Samarith",
       "republic": "Quinder",
       "population": null,
-      "description": "Cidade de patrimônio histórico, comércio e serviços no vale do Asmarith."
+      "description": "Cidade de patrimônio histórico, comércio e serviços no vale do Asmarith.",
+      "visual": {
+        "type": "historic",
+        "seed": 16
+      }
     },
     {
       "name": "Trogu",
       "republic": "Cávia",
       "population": null,
-      "description": "Centro de indústria leve e distribuição regional."
+      "description": "Centro de indústria leve e distribuição regional.",
+      "visual": {
+        "type": "industry",
+        "seed": 17
+      }
     },
     {
       "name": "Juu Daixo",
       "republic": "Cávia",
       "population": null,
-      "description": "Núcleo comercial e de serviços."
+      "description": "Núcleo comercial e de serviços.",
+      "visual": {
+        "type": "market",
+        "seed": 18
+      }
     },
     {
       "name": "Cidade de Heria",
       "republic": "Heria",
       "population": null,
-      "description": "Centro administrativo e de serviços regionais."
+      "description": "Centro administrativo e de serviços regionais.",
+      "visual": {
+        "type": "civic",
+        "seed": 19
+      }
     },
     {
       "name": "Cidade de Nobilith",
       "republic": "Nobilith",
       "population": null,
-      "description": "Centro comercial e administrativo."
+      "description": "Centro comercial e administrativo.",
+      "visual": {
+        "type": "civic",
+        "seed": 20
+      }
     },
     {
       "name": "Vaelen Endor",
       "republic": "Valerith",
       "population": null,
-      "description": "Metrópole de patrimônio histórico e atividades administrativas."
+      "description": "Metrópole de patrimônio histórico e atividades administrativas.",
+      "visual": {
+        "type": "historic",
+        "seed": 21
+      }
     },
     {
       "name": "Nerevala",
       "republic": "Valerith",
       "population": null,
-      "description": "Centro de transportes e comércio regional; situação fronteiriça contemporânea ainda não definida."
+      "description": "Centro de transportes e comércio regional; situação fronteiriça contemporânea ainda não definida.",
+      "visual": {
+        "type": "rail",
+        "seed": 22
+      }
     },
     {
       "name": "Telvim",
       "republic": "Sokeria",
       "population": null,
-      "description": "Centro regional de distribuição e indústria leve."
+      "description": "Centro regional de distribuição e indústria leve.",
+      "visual": {
+        "type": "industry",
+        "seed": 23
+      }
     },
     {
       "name": "Cidade de Jacomb",
       "republic": "Jacomb",
       "population": null,
-      "description": "Centro de serviços e comércio regional."
+      "description": "Centro de serviços e comércio regional.",
+      "visual": {
+        "type": "market",
+        "seed": 24
+      }
     }
   ],
   "republics": [
@@ -1104,18 +1513,21 @@ window.VIRTUDE_CONTEMPORANEA = {
     "levels": [
       {
         "name": "Série A",
-        "description": "Divisão principal supranacional, disputada em fase de grupos seguida de mata-mata."
+        "description": "12 clubes. Divisão principal supranacional, disputada em fase de grupos seguida de mata-mata.",
+        "clubs": 12
       },
       {
         "name": "Série B",
-        "description": "Segunda divisão supranacional, abaixo da Série A."
+        "description": "12 clubes. Segunda divisão supranacional, abaixo da Série A.",
+        "clubs": 12
       },
       {
         "name": "Séries nacionais e regionais",
-        "description": "Divisões inferiores regionalizadas por país, formando a base da pirâmide."
+        "description": "Todos os demais clubes disputam divisões nacionais e regionais de seus países."
       }
     ],
-    "foundationNote": "Ariba e Russa têm 1989 como data proposta. Saba e Issis foram fundados em 1990. Os demais clubes surgiram gradualmente a partir de 1990; datas individuais ainda não definidas."
+    "foundationNote": "Ariba e Russa têm 1989 como data proposta. Saba e Issis foram fundados em 1990. Os demais clubes surgiram gradualmente a partir de 1990; datas individuais ainda não definidas.",
+    "finalFormat": "Final em jogo único; empate no tempo regulamentar leva à prorrogação e, persistindo o empate, aos pênaltis."
   },
   "historicalSquads": [
     {
