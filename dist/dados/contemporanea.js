@@ -761,7 +761,7 @@ window.VIRTUDE_CONTEMPORANEA = {
       "city": "Milles",
       "key": "Issis",
       "home": [
-        "band",
+        "stripes",
         "#92979d",
         "#151515",
         "#92979d",
@@ -782,6 +782,286 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "founded": 1990,
       "foundedProvisional": false
+    },
+    {
+      "name": "Avestruz FC",
+      "city": "Campo Dourado",
+      "key": "Avestruz FC",
+      "founded": 2001,
+      "foundedProvisional": false,
+      "home": [
+        "solid",
+        "#f4cf22",
+        "",
+        "#224e9c",
+        "#224e9c"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#f4cf22"
+      ],
+      "badge": [
+        "shield",
+        "AVESTRUZ",
+        "ostrich",
+        "#224e9c"
+      ],
+      "regional": true
+    },
+    {
+      "name": "Ema FC",
+      "city": "Santa Ema",
+      "key": "Ema FC",
+      "founded": 2002,
+      "foundedProvisional": false,
+      "home": [
+        "stripes",
+        "#20824c",
+        "#151515",
+        "#151515",
+        "#20824c"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#20824c"
+      ],
+      "badge": [
+        "round",
+        "EMA FC",
+        "rhea",
+        "#151515"
+      ],
+      "regional": true
+    },
+    {
+      "name": "Soccer Uniõn",
+      "city": "Porto União",
+      "key": "Soccer Uniõn",
+      "founded": 2003,
+      "foundedProvisional": false,
+      "home": [
+        "solid",
+        "#20824c",
+        "",
+        "#c32533",
+        "#c32533"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#20824c"
+      ],
+      "badge": [
+        "point",
+        "SOCCER UNIÕN",
+        "ball",
+        "#c32533"
+      ],
+      "regional": true
+    },
+    {
+      "name": "Stars",
+      "city": "Estrela do Norte",
+      "key": "Stars",
+      "founded": 2004,
+      "foundedProvisional": false,
+      "home": [
+        "solid",
+        "#f4cf22",
+        "",
+        "#c32533",
+        "#c32533"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#f4cf22"
+      ],
+      "badge": [
+        "round",
+        "STARS",
+        "star",
+        "#c32533"
+      ],
+      "regional": true
+    },
+    {
+      "name": "Besouros Solitários",
+      "city": "Vale do Ferro",
+      "key": "Besouros Solitários",
+      "founded": 2005,
+      "foundedProvisional": false,
+      "home": [
+        "solid",
+        "#151515",
+        "",
+        "#fff",
+        "#151515"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#151515"
+      ],
+      "badge": [
+        "shield",
+        "BESOUROS",
+        "beetle",
+        "#fff"
+      ],
+      "regional": true
+    },
+    {
+      "name": "Extremancia FC",
+      "city": "Extremancia",
+      "key": "Extremancia FC",
+      "founded": 2001,
+      "foundedProvisional": false,
+      "home": [
+        "solid",
+        "#783d99",
+        "",
+        "#fff",
+        "#783d99"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#783d99"
+      ],
+      "badge": [
+        "point",
+        "EXTREMANCIA",
+        "anchor",
+        "#fff"
+      ],
+      "regional": true
+    },
+    {
+      "name": "Samarith FC",
+      "city": "Samarith",
+      "key": "Samarith FC",
+      "founded": 2002,
+      "foundedProvisional": false,
+      "home": [
+        "solid",
+        "#f4cf22",
+        "",
+        "#fff",
+        "#151515"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#f4cf22"
+      ],
+      "badge": [
+        "shield",
+        "SAMARITH",
+        "tower",
+        "#151515"
+      ],
+      "regional": true
+    },
+    {
+      "name": "Tatu",
+      "city": "Terra Vermelha",
+      "key": "Tatu",
+      "founded": 2006,
+      "foundedProvisional": false,
+      "home": [
+        "solid",
+        "#81502f",
+        "",
+        "#fff",
+        "#81502f"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#81502f"
+      ],
+      "badge": [
+        "round",
+        "TATU",
+        "armadillo",
+        "#fff"
+      ],
+      "regional": true
+    },
+    {
+      "name": "Urubu",
+      "city": "Vila Cinzenta",
+      "key": "Urubu",
+      "founded": 2007,
+      "foundedProvisional": false,
+      "home": [
+        "solid",
+        "#92979d",
+        "",
+        "#151515",
+        "#151515"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#92979d"
+      ],
+      "badge": [
+        "point",
+        "URUBU",
+        "vulture",
+        "#151515"
+      ],
+      "regional": true
+    },
+    {
+      "name": "Porco Espinho",
+      "city": "Pinhal Verde",
+      "key": "Porco Espinho",
+      "founded": 2008,
+      "foundedProvisional": false,
+      "home": [
+        "stripes",
+        "#20824c",
+        "#fff",
+        "#151515",
+        "#20824c"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#20824c"
+      ],
+      "badge": [
+        "shield",
+        "PORCO ESPINHO",
+        "hedgehog",
+        "#fff"
+      ],
+      "regional": true
     }
   ],
   "seasons": [
@@ -1224,6 +1504,202 @@ window.VIRTUDE_CONTEMPORANEA = {
           1
         ]
       }
+    },
+    {
+      "year": 2015,
+      "champion": "Misto",
+      "runner": "Novotining",
+      "final": {
+        "score": [
+          2,
+          0
+        ],
+        "extraTime": false,
+        "penalties": null,
+        "regulation": [
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "year": 2016,
+      "champion": "Misto",
+      "runner": "Atlântico",
+      "final": {
+        "score": [
+          2,
+          1
+        ],
+        "extraTime": true,
+        "penalties": null,
+        "regulation": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "year": 2017,
+      "champion": "Atlântico",
+      "runner": "Russa",
+      "final": {
+        "score": [
+          1,
+          1
+        ],
+        "extraTime": true,
+        "penalties": [
+          5,
+          4
+        ],
+        "regulation": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "year": 2018,
+      "champion": "Russa",
+      "runner": "Salvador",
+      "final": {
+        "score": [
+          3,
+          1
+        ],
+        "extraTime": false,
+        "penalties": null,
+        "regulation": [
+          3,
+          1
+        ]
+      }
+    },
+    {
+      "year": 2019,
+      "champion": "Misto",
+      "runner": "Ihfarilse",
+      "final": {
+        "score": [
+          1,
+          0
+        ],
+        "extraTime": false,
+        "penalties": null,
+        "regulation": [
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "year": 2020,
+      "champion": "Salvador",
+      "runner": "Brilhante",
+      "final": {
+        "score": [
+          2,
+          2
+        ],
+        "extraTime": true,
+        "penalties": [
+          4,
+          3
+        ],
+        "regulation": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "year": 2021,
+      "champion": "Salvador",
+      "runner": "Isnymelha",
+      "final": {
+        "score": [
+          2,
+          0
+        ],
+        "extraTime": false,
+        "penalties": null,
+        "regulation": [
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "year": 2022,
+      "champion": "Russa",
+      "runner": "Roial FC",
+      "final": {
+        "score": [
+          2,
+          1
+        ],
+        "extraTime": true,
+        "penalties": null,
+        "regulation": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "year": 2023,
+      "champion": "Salvador",
+      "runner": "Cruzeiro do Sul",
+      "final": {
+        "score": [
+          3,
+          2
+        ],
+        "extraTime": false,
+        "penalties": null,
+        "regulation": [
+          3,
+          2
+        ]
+      }
+    },
+    {
+      "year": 2024,
+      "champion": "Cruzeiro do Sul",
+      "runner": "Misto",
+      "final": {
+        "score": [
+          1,
+          0
+        ],
+        "extraTime": false,
+        "penalties": null,
+        "regulation": [
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "year": 2025,
+      "champion": "Ariba",
+      "runner": "Russa",
+      "final": {
+        "score": [
+          1,
+          1
+        ],
+        "extraTime": true,
+        "penalties": [
+          5,
+          3
+        ],
+        "regulation": [
+          1,
+          1
+        ]
+      }
     }
   ],
   "ranking": [
@@ -1478,6 +1954,94 @@ window.VIRTUDE_CONTEMPORANEA = {
         "type": "market",
         "seed": 24
       }
+    },
+    {
+      "name": "Campo Dourado",
+      "republic": "Heria",
+      "population": null,
+      "description": "Centro agroindustrial e comercial do interior.",
+      "visual": {
+        "type": "market",
+        "seed": 25
+      },
+      "regional": true
+    },
+    {
+      "name": "Santa Ema",
+      "republic": "Cávia",
+      "population": null,
+      "description": "Cidade de serviços rurais e cooperativas agrícolas.",
+      "visual": {
+        "type": "market",
+        "seed": 26
+      },
+      "regional": true
+    },
+    {
+      "name": "Porto União",
+      "republic": "Jacomb",
+      "population": null,
+      "description": "Pequeno centro portuário e de distribuição regional.",
+      "visual": {
+        "type": "port",
+        "seed": 27
+      },
+      "regional": true
+    },
+    {
+      "name": "Estrela do Norte",
+      "republic": "Nobilith",
+      "population": null,
+      "description": "Centro administrativo e comercial regional.",
+      "visual": {
+        "type": "civic",
+        "seed": 28
+      },
+      "regional": true
+    },
+    {
+      "name": "Vale do Ferro",
+      "republic": "Bergen",
+      "population": null,
+      "description": "Cidade de oficinas metalúrgicas e manufatura.",
+      "visual": {
+        "type": "industry",
+        "seed": 29
+      },
+      "regional": true
+    },
+    {
+      "name": "Terra Vermelha",
+      "republic": "Chisiague",
+      "population": null,
+      "description": "Centro de transporte rodoviário e produção agrícola.",
+      "visual": {
+        "type": "transport",
+        "seed": 30
+      },
+      "regional": true
+    },
+    {
+      "name": "Vila Cinzenta",
+      "republic": "Sokeria",
+      "population": null,
+      "description": "Núcleo de indústria leve e serviços.",
+      "visual": {
+        "type": "industry",
+        "seed": 31
+      },
+      "regional": true
+    },
+    {
+      "name": "Pinhal Verde",
+      "republic": "Valerith",
+      "population": null,
+      "description": "Centro madeireiro e comercial do interior.",
+      "visual": {
+        "type": "market",
+        "seed": 32
+      },
+      "regional": true
     }
   ],
   "republics": [
@@ -1526,7 +2090,7 @@ window.VIRTUDE_CONTEMPORANEA = {
         "description": "Todos os demais clubes disputam divisões nacionais e regionais de seus países."
       }
     ],
-    "foundationNote": "Ariba e Russa foram fundados em 1989, antes da criação da Liga em 1990. Os demais 27 clubes catalogados surgiram gradualmente entre 1990 e 2000. A estrutura definitiva de duas divisões supranacionais com 12 clubes cada e uma base nacional/regional entrou em vigor na temporada de 2000.",
+    "foundationNote": "Ariba e Russa foram fundados em 1989, antes da criação da Liga em 1990. Os outros 27 clubes do núcleo original surgiram entre 1990 e 2000. A estrutura definitiva de duas divisões supranacionais com 12 clubes cada e uma base nacional/regional entrou em vigor em 2000. Novos clubes regionais surgiram nos anos seguintes.",
     "finalFormat": "Final em jogo único; empate no tempo regulamentar leva à prorrogação e, persistindo o empate, aos pênaltis.",
     "consolidated": 2000,
     "expansion": [
