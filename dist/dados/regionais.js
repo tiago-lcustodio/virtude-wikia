@@ -1,6 +1,6 @@
 /* Regional archive: separate deterministic reconstruction, preserving A/B. */
 (()=>{
-const d=window.VIRTUDE_CONTEMPORANEA,E=window.VIRTUDE_TEMPORADAS,C=d.clubs,club=k=>C.find(c=>c.key===k),country=k=>d.cities.find(c=>c.name===club(k).city).republic,leagueCountry=k=>d.league.regionalAffiliations?.[country(k)]||country(k);
+const d=window.VIRTUDE_CONTEMPORANEA,E=window.VIRTUDE_TEMPORADAS,C=d.clubs.filter(c=>!c.regionalExpansionStage2),club=k=>C.find(c=>c.key===k),country=k=>d.cities.find(c=>c.name===club(k).city).republic,leagueCountry=k=>d.league.regionalAffiliations?.[country(k)]||country(k);
 let seed=714935;const rnd=()=>{seed=seed*16807%2147483647;return seed/2147483647},pick=a=>a[Math.floor(rnd()*a.length)];
 const first=['Adriano','Bruno','Caio','Davi','Elias','Fábio','Gil','Hugo','Ivan','Jairo','Léo','Mauro','Nilo','Otávio','Paulo','Rui','Sandro','Téo','Vítor','Walter'],last=['Amaral','Borges','Campos','Dantas','Esteves','Farias','Gama','Holanda','Lima','Matos','Neri','Paz','Reis','Salles','Teles','Vaz'];
 const cache=new Map(),refs=Array.from({length:24},(_,i)=>first[i%first.length]+' '+last[(i*7+3)%last.length]),notes=['A torcida local preparou uma festa nas arquibancadas.','Uma chuva breve interrompeu a partida.','Houve homenagem a antigos atletas antes do jogo.'];
