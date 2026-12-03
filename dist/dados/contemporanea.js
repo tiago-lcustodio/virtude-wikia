@@ -1330,6 +1330,671 @@ window.VIRTUDE_CONTEMPORANEA = {
         "city": "Airport City",
         "capacity": 22000
       }
+    },
+    {
+      "name": "Sacramentado",
+      "key": "Sacramentado",
+      "city": "Sacramentado",
+      "founded": 2001,
+      "foundedProvisional": false,
+      "home": [
+        "stripes",
+        "#20824c",
+        "#151515",
+        "#20824c",
+        "#20824c"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#20824c"
+      ],
+      "badge": [
+        "shield",
+        "SACRAMENTADO",
+        "tower",
+        "#151515"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "origin": "Fundado por associações esportivas e moradores de Sacramentado, com origem nas competições locais.",
+      "stadium": {
+        "name": "Estádio do Sacramento",
+        "city": "Sacramentado",
+        "capacity": 19320
+      }
+    },
+    {
+      "name": "Ribeirão Pardo",
+      "key": "Ribeirão Pardo",
+      "city": "Ribeirão Pardo",
+      "founded": 2002,
+      "foundedProvisional": false,
+      "home": [
+        "solid",
+        "#20824c",
+        "",
+        "#fff",
+        "#fff"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#20824c"
+      ],
+      "badge": [
+        "round",
+        "RIBEIRÃO PARDO",
+        "wave",
+        "#fff"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "origin": "Fundado por associações esportivas e moradores de Ribeirão Pardo, com origem nas competições locais.",
+      "stadium": {
+        "name": "Estádio do Ribeirão",
+        "city": "Ribeirão Pardo",
+        "capacity": 21053
+      }
+    },
+    {
+      "name": "Cactos",
+      "key": "Cactos",
+      "city": "Cerro Claro",
+      "founded": 2003,
+      "foundedProvisional": false,
+      "home": [
+        "solid",
+        "#9bd477",
+        "",
+        "#9bd477",
+        "#9bd477"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#9bd477"
+      ],
+      "badge": [
+        "shield",
+        "CACTOS",
+        "leaf",
+        "#315c34"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "origin": "Fundado por associações esportivas e moradores de Cerro Claro, com origem nas competições locais.",
+      "stadium": {
+        "name": "Estádio dos Cactos",
+        "city": "Cerro Claro",
+        "capacity": 10786
+      }
+    },
+    {
+      "name": "Kunopy",
+      "key": "Kunopy",
+      "city": "Kinopy",
+      "founded": 2001,
+      "foundedProvisional": false,
+      "home": [
+        "solid",
+        "#ed8424",
+        "",
+        "#151515",
+        "#ed8424"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#ed8424"
+      ],
+      "badge": [
+        "round",
+        "KUNOPY",
+        "wave",
+        "#151515"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "origin": "Fundado por associações esportivas e moradores de Kinopy, com origem nas competições locais.",
+      "stadium": {
+        "name": "Arena Kinopy",
+        "city": "Kinopy",
+        "capacity": 12519
+      }
+    },
+    {
+      "name": "Tigre",
+      "key": "Tigre",
+      "city": "Vila do Tigre",
+      "founded": 2002,
+      "foundedProvisional": false,
+      "home": [
+        "stripes",
+        "#f4cf22",
+        "#151515",
+        "#f4cf22",
+        "#151515"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#f4cf22"
+      ],
+      "badge": [
+        "shield",
+        "TIGRE",
+        "tiger",
+        "#151515"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "origin": "Fundado por associações esportivas e moradores de Vila do Tigre, com origem nas competições locais.",
+      "stadium": {
+        "name": "Estádio do Tigre",
+        "city": "Vila do Tigre",
+        "capacity": 14252
+      }
+    },
+    {
+      "name": "Time da Onça",
+      "key": "Time da Onça",
+      "city": "Ponta da Onça",
+      "founded": 2004,
+      "foundedProvisional": false,
+      "home": [
+        "horizontal",
+        "#151515",
+        "#f4cf22",
+        "#151515",
+        "#f4cf22"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#151515"
+      ],
+      "badge": [
+        "point",
+        "TIME DA ONÇA",
+        "cat",
+        "#f4cf22"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "origin": "Fundado por associações esportivas e moradores de Ponta da Onça, com origem nas competições locais.",
+      "stadium": {
+        "name": "Arena da Onça",
+        "city": "Ponta da Onça",
+        "capacity": 15985
+      }
+    },
+    {
+      "name": "Wegas City",
+      "key": "Wegas City",
+      "city": "Wegas",
+      "founded": 2001,
+      "foundedProvisional": false,
+      "home": [
+        "solid",
+        "#c32533",
+        "",
+        "#151515",
+        "#c32533"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#c32533"
+      ],
+      "badge": [
+        "round",
+        "WEGAS CITY",
+        "star",
+        "#151515"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "origin": "Fundado por associações esportivas e moradores de Wegas, com origem nas competições locais.",
+      "stadium": {
+        "name": "Arena City",
+        "city": "Wegas",
+        "capacity": 17718
+      }
+    },
+    {
+      "name": "Nacional",
+      "key": "Nacional",
+      "city": "Extremancia",
+      "founded": 2002,
+      "foundedProvisional": false,
+      "home": [
+        "stripes",
+        "#20824c",
+        "#151515",
+        "#20824c",
+        "#151515"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#20824c"
+      ],
+      "badge": [
+        "shield",
+        "NACIONAL",
+        "anchor",
+        "#151515"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "origin": "Fundado por associações esportivas e moradores de Extremancia, com origem nas competições locais.",
+      "stadium": {
+        "name": "Estádio Nacional",
+        "city": "Extremancia",
+        "capacity": 19451
+      }
+    },
+    {
+      "name": "Assírio",
+      "key": "Assírio",
+      "city": "Extremancia",
+      "founded": 2003,
+      "foundedProvisional": false,
+      "home": [
+        "stripes",
+        "#c32533",
+        "#2459a8",
+        "#c32533",
+        "#c32533"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#c32533"
+      ],
+      "badge": [
+        "point",
+        "ASSÍRIO",
+        "tower",
+        "#2459a8"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "origin": "Fundado por associações esportivas e moradores de Extremancia, com origem nas competições locais.",
+      "stadium": {
+        "name": "Estádio Assírio",
+        "city": "Extremancia",
+        "capacity": 21184
+      }
+    },
+    {
+      "name": "Heria City",
+      "key": "Heria City",
+      "city": "Cidade de Heria",
+      "founded": 2001,
+      "foundedProvisional": false,
+      "home": [
+        "solid",
+        "#82c8ef",
+        "",
+        "#92979d",
+        "#151515"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#82c8ef"
+      ],
+      "badge": [
+        "round",
+        "HERIA CITY",
+        "tower",
+        "#151515"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "origin": "Fundado por associações esportivas e moradores de Cidade de Heria, com origem nas competições locais.",
+      "stadium": {
+        "name": "Estádio da Capital",
+        "city": "Cidade de Heria",
+        "capacity": 10917
+      }
+    },
+    {
+      "name": "Quinder United",
+      "key": "Quinder United",
+      "city": "Xeo Taoju",
+      "founded": 2002,
+      "foundedProvisional": false,
+      "home": [
+        "stripes",
+        "#fff",
+        "#2459a8",
+        "#151515",
+        "#151515"
+      ],
+      "away": [
+        "solid",
+        "#2459a8",
+        "",
+        "#fff",
+        "#2459a8"
+      ],
+      "badge": [
+        "shield",
+        "QUINDER UTD",
+        "wave",
+        "#2459a8"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "origin": "Fundado por associações esportivas e moradores de Xeo Taoju, com origem nas competições locais.",
+      "stadium": {
+        "name": "Arena União do Taoju",
+        "city": "Xeo Taoju",
+        "capacity": 12650
+      }
+    },
+    {
+      "name": "Valada City",
+      "key": "Valada City",
+      "city": "Valada",
+      "founded": 2001,
+      "foundedProvisional": false,
+      "home": [
+        "solid",
+        "#fff",
+        "",
+        "#151515",
+        "#151515"
+      ],
+      "away": [
+        "solid",
+        "#2459a8",
+        "",
+        "#fff",
+        "#2459a8"
+      ],
+      "badge": [
+        "round",
+        "VALADA CITY",
+        "tower",
+        "#151515"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "origin": "Fundado por associações esportivas e moradores de Valada, com origem nas competições locais.",
+      "stadium": {
+        "name": "Estádio das Muralhas",
+        "city": "Valada",
+        "capacity": 14383
+      }
+    },
+    {
+      "name": "Ayak Lulykad",
+      "key": "Ayak Lulykad",
+      "city": "Ayak",
+      "founded": 2003,
+      "foundedProvisional": false,
+      "home": [
+        "solid",
+        "#e77cae",
+        "",
+        "#151515",
+        "#e77cae"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#e77cae"
+      ],
+      "badge": [
+        "point",
+        "AYAK LULYKAD",
+        "anchor",
+        "#151515"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "origin": "Fundado por associações esportivas e moradores de Ayak, com origem nas competições locais.",
+      "stadium": {
+        "name": "Estádio das Duas Fozes",
+        "city": "Ayak",
+        "capacity": 16116
+      }
+    },
+    {
+      "name": "Sâo Vicente",
+      "key": "Sâo Vicente",
+      "city": "Extremancia",
+      "founded": 2004,
+      "foundedProvisional": false,
+      "home": [
+        "stripes",
+        "#fff",
+        "#e77cae",
+        "#151515",
+        "#e77cae"
+      ],
+      "away": [
+        "solid",
+        "#2459a8",
+        "",
+        "#fff",
+        "#2459a8"
+      ],
+      "badge": [
+        "shield",
+        "SÂO VICENTE",
+        "cross",
+        "#e77cae"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "origin": "Fundado por associações esportivas e moradores de Extremancia, com origem nas competições locais.",
+      "stadium": {
+        "name": "Estádio Vicente",
+        "city": "Extremancia",
+        "capacity": 17849
+      }
+    },
+    {
+      "name": "Stunts United",
+      "key": "Stunts United",
+      "city": "Altos de Nobilith",
+      "founded": 2005,
+      "foundedProvisional": false,
+      "home": [
+        "solid",
+        "#fff",
+        "",
+        "#2459a8",
+        "#c32533"
+      ],
+      "away": [
+        "solid",
+        "#2459a8",
+        "",
+        "#fff",
+        "#2459a8"
+      ],
+      "badge": [
+        "round",
+        "STUNTS UTD",
+        "star",
+        "#2459a8"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "origin": "Fundado por associações esportivas e moradores de Altos de Nobilith, com origem nas competições locais.",
+      "stadium": {
+        "name": "Arena dos Altos",
+        "city": "Altos de Nobilith",
+        "capacity": 19582
+      }
+    },
+    {
+      "name": "Bangola",
+      "key": "Bangola",
+      "city": "Bangola",
+      "founded": 2002,
+      "foundedProvisional": false,
+      "home": [
+        "solid",
+        "#783d99",
+        "",
+        "#fff",
+        "#151515"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#783d99"
+      ],
+      "badge": [
+        "shield",
+        "BANGOLA",
+        "sun",
+        "#fff"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "origin": "Fundado por associações esportivas e moradores de Bangola, com origem nas competições locais.",
+      "stadium": {
+        "name": "Estádio Bangola",
+        "city": "Bangola",
+        "capacity": 21315
+      }
+    },
+    {
+      "name": "Brilho",
+      "key": "Brilho",
+      "city": "Telvim",
+      "founded": 2003,
+      "foundedProvisional": false,
+      "home": [
+        "solid",
+        "#c32533",
+        "",
+        "#c32533",
+        "#c32533"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#c32533"
+      ],
+      "badge": [
+        "round",
+        "BRILHO",
+        "diamond",
+        "#fff"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "origin": "Fundado por associações esportivas e moradores de Telvim, com origem nas competições locais.",
+      "stadium": {
+        "name": "Estádio do Brilho",
+        "city": "Telvim",
+        "capacity": 11048
+      }
+    },
+    {
+      "name": "Orther",
+      "key": "Orther",
+      "city": "Orther",
+      "founded": 2004,
+      "foundedProvisional": false,
+      "home": [
+        "solid",
+        "#151515",
+        "",
+        "#151515",
+        "#151515"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#151515"
+      ],
+      "badge": [
+        "point",
+        "ORTHER",
+        "mountain",
+        "#fff"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "origin": "Fundado por associações esportivas e moradores de Orther, com origem nas competições locais.",
+      "stadium": {
+        "name": "Estádio Negro",
+        "city": "Orther",
+        "capacity": 12781
+      }
+    },
+    {
+      "name": "Ice Bergen",
+      "key": "Ice Bergen",
+      "city": "Bergen",
+      "founded": 2001,
+      "foundedProvisional": false,
+      "home": [
+        "solid",
+        "#2459a8",
+        "",
+        "#2459a8",
+        "#2459a8"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#2459a8"
+      ],
+      "badge": [
+        "shield",
+        "ICE BERGEN",
+        "mountain",
+        "#fff"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "origin": "Fundado por associações esportivas e moradores de Bergen, com origem nas competições locais.",
+      "stadium": {
+        "name": "Arena do Gelo",
+        "city": "Bergen",
+        "capacity": 14514
+      }
     }
   ],
   "seasons": [
@@ -2310,6 +2975,116 @@ window.VIRTUDE_CONTEMPORANEA = {
         "seed": 32
       },
       "regional": true
+    },
+    {
+      "name": "Sacramentado",
+      "republic": "Milles",
+      "population": null,
+      "description": "Próxima de Milles.",
+      "visual": {
+        "type": "historic",
+        "seed": 33
+      },
+      "regional": true
+    },
+    {
+      "name": "Ribeirão Pardo",
+      "republic": "Rácia",
+      "population": null,
+      "description": "No interior, próximo de Valada.",
+      "visual": {
+        "type": "river",
+        "seed": 34
+      },
+      "regional": true
+    },
+    {
+      "name": "Kinopy",
+      "republic": "Quinder",
+      "population": null,
+      "description": "Nas proximidades de Xeo Taoju.",
+      "visual": {
+        "type": "river",
+        "seed": 35
+      },
+      "regional": true
+    },
+    {
+      "name": "Ayak",
+      "republic": "Ayak",
+      "population": null,
+      "description": "Nas desembocaduras ao norte de Quinder.",
+      "visual": {
+        "type": "port",
+        "seed": 36
+      },
+      "regional": true
+    },
+    {
+      "name": "Cerro Claro",
+      "republic": "Heria",
+      "population": null,
+      "description": "Próxima de Campo Dourado.",
+      "visual": {
+        "type": "market",
+        "seed": 37
+      },
+      "regional": true
+    },
+    {
+      "name": "Vila do Tigre",
+      "republic": "Chisiague",
+      "population": null,
+      "description": "Próxima de Terra Vermelha.",
+      "visual": {
+        "type": "market",
+        "seed": 38
+      },
+      "regional": true
+    },
+    {
+      "name": "Ponta da Onça",
+      "republic": "Jacomb",
+      "population": null,
+      "description": "Nas proximidades de Porto União.",
+      "visual": {
+        "type": "port",
+        "seed": 39
+      },
+      "regional": true
+    },
+    {
+      "name": "Altos de Nobilith",
+      "republic": "Nobilith",
+      "population": null,
+      "description": "Próxima da Cidade de Nobilith.",
+      "visual": {
+        "type": "civic",
+        "seed": 40
+      },
+      "regional": true
+    },
+    {
+      "name": "Bangola",
+      "republic": "Sokeria",
+      "population": null,
+      "description": "Próxima de Telvim.",
+      "visual": {
+        "type": "market",
+        "seed": 41
+      },
+      "regional": true
+    },
+    {
+      "name": "Orther",
+      "republic": "Valerith",
+      "population": null,
+      "description": "Nas proximidades de Vaelen Endor.",
+      "visual": {
+        "type": "historic",
+        "seed": 42
+      },
+      "regional": true
     }
   ],
   "republics": [
@@ -2324,7 +3099,8 @@ window.VIRTUDE_CONTEMPORANEA = {
     "Bergen",
     "Quinder",
     "Chisiague",
-    "Transinia"
+    "Transinia",
+    "Ayak"
   ],
   "league": {
     "founded": 1990,
@@ -2340,7 +3116,8 @@ window.VIRTUDE_CONTEMPORANEA = {
       "Bergen",
       "Quinder",
       "Chisiague",
-      "Transinia"
+      "Transinia",
+      "Ayak"
     ],
     "levels": [
       {
