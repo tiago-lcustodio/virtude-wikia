@@ -17,7 +17,15 @@ window.VIRTUDE_CONTEMPORANEA = {
         "#f4cf22",
         "#208344",
         "#fff"
-      ]
+      ],
+      "badge": [
+        "shield",
+        "ARIBA",
+        "ball",
+        "#208344"
+      ],
+      "founded": 1989,
+      "foundedProvisional": true
     },
     {
       "name": "AA Russa",
@@ -36,7 +44,15 @@ window.VIRTUDE_CONTEMPORANEA = {
         "",
         "#fff",
         "#82c8ef"
-      ]
+      ],
+      "badge": [
+        "round",
+        "AAR",
+        "star",
+        "#bd252b"
+      ],
+      "founded": 1989,
+      "foundedProvisional": true
     },
     {
       "name": "Brilhante FC",
@@ -55,7 +71,15 @@ window.VIRTUDE_CONTEMPORANEA = {
         "",
         "#fff",
         "#bf202b"
-      ]
+      ],
+      "badge": [
+        "shield",
+        "BFC",
+        "diamond",
+        "#151515"
+      ],
+      "founded": null,
+      "foundedProvisional": false
     },
     {
       "name": "FC Salvador",
@@ -74,7 +98,15 @@ window.VIRTUDE_CONTEMPORANEA = {
         "",
         "#fff",
         "#16274b"
-      ]
+      ],
+      "badge": [
+        "point",
+        "FCS",
+        "tower",
+        "#ba2636"
+      ],
+      "founded": null,
+      "foundedProvisional": false
     },
     {
       "name": "Misto EC",
@@ -93,7 +125,15 @@ window.VIRTUDE_CONTEMPORANEA = {
         "",
         "#fff",
         "#83c9ed"
-      ]
+      ],
+      "badge": [
+        "round",
+        "MEC",
+        "wave",
+        "#171717"
+      ],
+      "founded": null,
+      "foundedProvisional": false
     },
     {
       "name": "Universidade de Wegas",
@@ -112,7 +152,15 @@ window.VIRTUDE_CONTEMPORANEA = {
         "",
         "#fff",
         "#171717"
-      ]
+      ],
+      "badge": [
+        "point",
+        "UW",
+        "book",
+        "#171717"
+      ],
+      "founded": null,
+      "foundedProvisional": false
     },
     {
       "name": "Novotining",
@@ -131,7 +179,15 @@ window.VIRTUDE_CONTEMPORANEA = {
         "",
         "#fff",
         "#c32533"
-      ]
+      ],
+      "badge": [
+        "shield",
+        "NOV",
+        "star",
+        "#fff"
+      ],
+      "founded": null,
+      "foundedProvisional": false
     },
     {
       "name": "Águia FC",
@@ -150,7 +206,15 @@ window.VIRTUDE_CONTEMPORANEA = {
         "",
         "#fff",
         "#171717"
-      ]
+      ],
+      "badge": [
+        "point",
+        "AFC",
+        "eagle",
+        "#171717"
+      ],
+      "founded": null,
+      "foundedProvisional": false
     },
     {
       "name": "Milles United",
@@ -169,7 +233,15 @@ window.VIRTUDE_CONTEMPORANEA = {
         "",
         "#fff",
         "#f5cd25"
-      ]
+      ],
+      "badge": [
+        "round",
+        "MU",
+        "anchor",
+        "#173c34"
+      ],
+      "founded": null,
+      "foundedProvisional": false
     },
     {
       "name": "Atlético Nova Milles",
@@ -188,14 +260,22 @@ window.VIRTUDE_CONTEMPORANEA = {
         "",
         "#fff",
         "#c32435"
-      ]
+      ],
+      "badge": [
+        "shield",
+        "ANM",
+        "ball",
+        "#fff"
+      ],
+      "founded": null,
+      "foundedProvisional": false
     },
     {
       "name": "Cruzeiro do Sul FC",
       "city": "Extremancia",
       "key": "Cruzeiro do Sul",
       "home": [
-        "band",
+        "cross",
         "#17294e",
         "#e9c62c",
         "#fff",
@@ -207,14 +287,22 @@ window.VIRTUDE_CONTEMPORANEA = {
         "",
         "#fff",
         "#17294e"
-      ]
+      ],
+      "badge": [
+        "point",
+        "CSFC",
+        "cross",
+        "#e9c62c"
+      ],
+      "founded": null,
+      "foundedProvisional": false
     },
     {
       "name": "FC Asteca",
       "city": "Extremancia",
       "key": "Asteca",
       "home": [
-        "band",
+        "horizontal",
         "#20824c",
         "#c02532",
         "#fff",
@@ -226,7 +314,15 @@ window.VIRTUDE_CONTEMPORANEA = {
         "",
         "#fff",
         "#20824c"
-      ]
+      ],
+      "badge": [
+        "shield",
+        "AST",
+        "sun",
+        "#c02532"
+      ],
+      "founded": null,
+      "foundedProvisional": false
     },
     {
       "name": "356 Milles FC",
@@ -245,7 +341,15 @@ window.VIRTUDE_CONTEMPORANEA = {
         "",
         "#fff",
         "#83c9ed"
-      ]
+      ],
+      "badge": [
+        "round",
+        "356",
+        "tower",
+        "#83c9ed"
+      ],
+      "founded": null,
+      "foundedProvisional": false
     },
     {
       "name": "Roial FC",
@@ -264,7 +368,15 @@ window.VIRTUDE_CONTEMPORANEA = {
         "",
         "#fff",
         "#17294e"
-      ]
+      ],
+      "badge": [
+        "shield",
+        "RFC",
+        "gear",
+        "#151515"
+      ],
+      "founded": null,
+      "foundedProvisional": false
     },
     {
       "name": "União FC",
@@ -283,7 +395,15 @@ window.VIRTUDE_CONTEMPORANEA = {
         "",
         "#fff",
         "#ee8526"
-      ]
+      ],
+      "badge": [
+        "round",
+        "UFC",
+        "gear",
+        "#151515"
+      ],
+      "founded": null,
+      "foundedProvisional": false
     },
     {
       "name": "Polis EC",
@@ -302,7 +422,15 @@ window.VIRTUDE_CONTEMPORANEA = {
         "",
         "#fff",
         "#17294e"
-      ]
+      ],
+      "badge": [
+        "point",
+        "PEC",
+        "tower",
+        "#fff"
+      ],
+      "founded": null,
+      "foundedProvisional": false
     },
     {
       "name": "Ihfarilse FC",
@@ -321,7 +449,15 @@ window.VIRTUDE_CONTEMPORANEA = {
         "",
         "#fff",
         "#c32533"
-      ]
+      ],
+      "badge": [
+        "shield",
+        "IFC",
+        "diamond",
+        "#c32533"
+      ],
+      "founded": null,
+      "foundedProvisional": false
     },
     {
       "name": "Isnymelha FC",
@@ -340,7 +476,15 @@ window.VIRTUDE_CONTEMPORANEA = {
         "",
         "#fff",
         "#17294e"
-      ]
+      ],
+      "badge": [
+        "round",
+        "ISF",
+        "star",
+        "#17294e"
+      ],
+      "founded": null,
+      "foundedProvisional": false
     },
     {
       "name": "Gavião FC",
@@ -359,7 +503,15 @@ window.VIRTUDE_CONTEMPORANEA = {
         "",
         "#fff",
         "#f5cd25"
-      ]
+      ],
+      "badge": [
+        "point",
+        "GFC",
+        "eagle",
+        "#c32533"
+      ],
+      "founded": null,
+      "foundedProvisional": false
     },
     {
       "name": "Sports Bergen",
@@ -378,7 +530,15 @@ window.VIRTUDE_CONTEMPORANEA = {
         "",
         "#fff",
         "#79263e"
-      ]
+      ],
+      "badge": [
+        "shield",
+        "SB",
+        "mountain",
+        "#fff"
+      ],
+      "founded": null,
+      "foundedProvisional": false
     },
     {
       "name": "Havaianas Topper",
@@ -397,7 +557,233 @@ window.VIRTUDE_CONTEMPORANEA = {
         "",
         "#fff",
         "#83c9ed"
-      ]
+      ],
+      "badge": [
+        "round",
+        "HT",
+        "wave",
+        "#c32533"
+      ],
+      "founded": null,
+      "foundedProvisional": false
+    },
+    {
+      "name": "Atlantico FC",
+      "city": "Atlante",
+      "key": "Atlântico",
+      "home": [
+        "stripes",
+        "#17294e",
+        "#151515",
+        "#17294e",
+        "#17294e"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#17294e"
+      ],
+      "badge": [
+        "point",
+        "ATL",
+        "anchor",
+        "#151515"
+      ],
+      "founded": null,
+      "foundedProvisional": false
+    },
+    {
+      "name": "Racia United",
+      "city": "Ihfarilse",
+      "key": "Racia United",
+      "home": [
+        "solid",
+        "#164c32",
+        "",
+        "#151515",
+        "#164c32"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#164c32"
+      ],
+      "badge": [
+        "shield",
+        "RU",
+        "leaf",
+        "#151515"
+      ],
+      "founded": null,
+      "foundedProvisional": false
+    },
+    {
+      "name": "Trogu FC",
+      "city": "Trogu",
+      "key": "Trogu FC",
+      "home": [
+        "solid",
+        "#c32533",
+        "",
+        "#fff",
+        "#151515"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#c32533"
+      ],
+      "badge": [
+        "round",
+        "TFC",
+        "ball",
+        "#fff"
+      ],
+      "founded": null,
+      "foundedProvisional": false
+    },
+    {
+      "name": "Juu Daixo FC",
+      "city": "Juu Daixo",
+      "key": "Juu Daixo FC",
+      "home": [
+        "solid",
+        "#fff",
+        "",
+        "#c32533",
+        "#c32533"
+      ],
+      "away": [
+        "solid",
+        "#c32533",
+        "",
+        "#fff",
+        "#fff"
+      ],
+      "badge": [
+        "point",
+        "JDF",
+        "star",
+        "#c32533"
+      ],
+      "founded": null,
+      "foundedProvisional": false
+    },
+    {
+      "name": "Xeo Taoju FC",
+      "city": "Xeo Taoju",
+      "key": "Xeo Taoju FC",
+      "home": [
+        "solid",
+        "#92979d",
+        "",
+        "#c32533",
+        "#c32533"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#92979d"
+      ],
+      "badge": [
+        "shield",
+        "XTF",
+        "wave",
+        "#c32533"
+      ],
+      "founded": null,
+      "foundedProvisional": false
+    },
+    {
+      "name": "Leopoldina FC",
+      "city": "Leopoldina",
+      "key": "Leopoldina FC",
+      "home": [
+        "stripes",
+        "#92979d",
+        "#151515",
+        "#fff",
+        "#151515"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#92979d"
+      ],
+      "badge": [
+        "point",
+        "LFC",
+        "gear",
+        "#151515"
+      ],
+      "founded": null,
+      "foundedProvisional": false
+    },
+    {
+      "name": "Saba",
+      "city": "Milles",
+      "key": "Saba",
+      "home": [
+        "solid",
+        "#ed8424",
+        "",
+        "#151515",
+        "#151515"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#ed8424"
+      ],
+      "badge": [
+        "round",
+        "SABA",
+        "sun",
+        "#151515"
+      ],
+      "founded": 1990,
+      "foundedProvisional": false,
+      "tradition": "Clube fundador de 1990, extremamente tradicional apesar de menor força competitiva; sem títulos no registro de 1990–2014."
+    },
+    {
+      "name": "Issis",
+      "city": "Milles",
+      "key": "Issis",
+      "home": [
+        "band",
+        "#92979d",
+        "#151515",
+        "#92979d",
+        "#92979d"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#92979d"
+      ],
+      "badge": [
+        "shield",
+        "ISSIS",
+        "diamond",
+        "#151515"
+      ],
+      "founded": 1990,
+      "foundedProvisional": false,
+      "tradition": "Clube fundador de 1990, extremamente tradicional apesar de menor força competitiva; sem títulos no registro de 1990–2014."
     }
   ],
   "seasons": [
@@ -698,5 +1084,156 @@ window.VIRTUDE_CONTEMPORANEA = {
     "Quinder",
     "Chisiague",
     "Transinia"
+  ],
+  "league": {
+    "founded": 1990,
+    "scope": [
+      "Milles",
+      "Rácia",
+      "Sokeria",
+      "Cávia",
+      "Heria",
+      "Nobilith",
+      "Valerith",
+      "Jacomb",
+      "Bergen",
+      "Quinder",
+      "Chisiague",
+      "Transinia"
+    ],
+    "levels": [
+      {
+        "name": "Série A",
+        "description": "Divisão principal supranacional, disputada em fase de grupos seguida de mata-mata."
+      },
+      {
+        "name": "Série B",
+        "description": "Segunda divisão supranacional, abaixo da Série A."
+      },
+      {
+        "name": "Séries nacionais e regionais",
+        "description": "Divisões inferiores regionalizadas por país, formando a base da pirâmide."
+      }
+    ],
+    "foundationNote": "Ariba e Russa têm 1989 como data proposta. Saba e Issis foram fundados em 1990. Os demais clubes surgiram gradualmente a partir de 1990; datas individuais ainda não definidas."
+  },
+  "historicalSquads": [
+    {
+      "club": "Brilhante",
+      "period": "1994–2000",
+      "formation": "4-2-2-2",
+      "starters": [
+        [
+          "Goleiro",
+          "Paulo"
+        ],
+        [
+          "Lateral direito",
+          "Nardini"
+        ],
+        [
+          "Zagueiro",
+          "Nestor"
+        ],
+        [
+          "Zagueiro",
+          "Frangueiro"
+        ],
+        [
+          "Lateral esquerdo",
+          "Paulão"
+        ],
+        [
+          "Volante",
+          "Medeiros"
+        ],
+        [
+          "Volante",
+          "Nestor Junior"
+        ],
+        [
+          "Meia",
+          "Caro"
+        ],
+        [
+          "Meia",
+          "Helinho"
+        ],
+        [
+          "Atacante",
+          "Bolinho"
+        ],
+        [
+          "Atacante",
+          "Zanoello"
+        ]
+      ],
+      "reserves": [
+        [
+          "Goleiro",
+          "Mauricio"
+        ],
+        [
+          "Goleiro",
+          "Sérgio"
+        ],
+        [
+          "Lateral direito",
+          "Marquinhos"
+        ],
+        [
+          "Zagueiro",
+          "Djalma"
+        ],
+        [
+          "Zagueiro",
+          "Renatão"
+        ],
+        [
+          "Lateral esquerdo",
+          "Elias"
+        ],
+        [
+          "Volante",
+          "Beto"
+        ],
+        [
+          "Volante",
+          "Valmir"
+        ],
+        [
+          "Meia",
+          "Juninho"
+        ],
+        [
+          "Meia",
+          "Rogério"
+        ],
+        [
+          "Atacante",
+          "Tavinho"
+        ],
+        [
+          "Atacante",
+          "Nivaldo"
+        ]
+      ],
+      "stars": [
+        {
+          "name": "Caro",
+          "position": "Meia",
+          "appearance": "Jogador branco de cabelo curto.",
+          "profile": "Referência técnica do meio-campo.",
+          "skin": "#edc5a7"
+        },
+        {
+          "name": "Bolinho",
+          "position": "Atacante",
+          "appearance": "Jogador negro de cabelo curto.",
+          "profile": "Referência ofensiva da equipe.",
+          "skin": "#805036"
+        }
+      ]
+    }
   ]
 };
