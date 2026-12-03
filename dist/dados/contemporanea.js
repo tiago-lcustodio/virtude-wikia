@@ -3323,6 +3323,78 @@ window.VIRTUDE_CONTEMPORANEA = {
         "city": "Terra Vermelha",
         "capacity": 18000
       }
+    },
+    {
+      "name": "Atlético Taoju",
+      "key": "Atlético Taoju",
+      "city": "Xeo Taoju",
+      "founded": 1991,
+      "foundedProvisional": false,
+      "home": [
+        "stripes",
+        "#20824c",
+        "#fff",
+        "#151515",
+        "#20824c"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#20824c"
+      ],
+      "badge": [
+        "shield",
+        "ATL. TAOJU",
+        "wave",
+        "#fff"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "regionalExpansionStage2": true,
+      "origin": "Fundado por trabalhadores das oficinas e dos transportes fluviais do vale do Taoju, tornou-se um clube popular de Xeo Taoju.",
+      "stadium": {
+        "name": "Estádio das Margens",
+        "city": "Xeo Taoju",
+        "capacity": 23000
+      }
+    },
+    {
+      "name": "Samarith Athletic",
+      "key": "Samarith Athletic",
+      "city": "Samarith",
+      "founded": 1993,
+      "foundedProvisional": false,
+      "home": [
+        "solid",
+        "#79263e",
+        "",
+        "#fff",
+        "#79263e"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#79263e"
+      ],
+      "badge": [
+        "round",
+        "SAMARITH ATH.",
+        "tower",
+        "#d5b92c"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "regionalExpansionStage2": true,
+      "origin": "Nasceu de uma associação esportiva de comerciantes e moradores dos bairros históricos de Samarith, próxima às rotas do Asmarith.",
+      "stadium": {
+        "name": "Arena do Asmarith",
+        "city": "Samarith",
+        "capacity": 21000
+      }
     }
   ],
   "seasons": [
