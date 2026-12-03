@@ -25,7 +25,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "#208344"
       ],
       "founded": 1989,
-      "foundedProvisional": false
+      "foundedProvisional": false,
+      "origin": "Nasceu de um grupo de trabalhadores ferroviários e comerciantes de 356 Milles que organizavam partidas nos bairros próximos aos trilhos."
     },
     {
       "name": "AA Russa",
@@ -52,7 +53,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "#bd252b"
       ],
       "founded": 1989,
-      "foundedProvisional": false
+      "foundedProvisional": false,
+      "origin": "Fundada por funcionários das oficinas ferroviárias de 356 Milles e moradores de bairros vizinhos; tornou-se rival do Ariba desde os primeiros torneios."
     },
     {
       "name": "Brilhante FC",
@@ -79,7 +81,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "#151515"
       ],
       "founded": 1991,
-      "foundedProvisional": false
+      "foundedProvisional": false,
+      "origin": "Operários das fábricas de Leopoldina organizaram o clube para representar seus bairros industriais."
     },
     {
       "name": "FC Salvador",
@@ -106,7 +109,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "#ba2636"
       ],
       "founded": 1991,
-      "foundedProvisional": false
+      "foundedProvisional": false,
+      "origin": "Surgiu de associações de comerciantes e trabalhadores de Leopoldina que buscavam uma representação esportiva própria."
     },
     {
       "name": "Misto EC",
@@ -133,7 +137,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "#171717"
       ],
       "founded": 1990,
-      "foundedProvisional": false
+      "foundedProvisional": false,
+      "origin": "Nasceu da união de equipes recreativas de trabalhadores dos hotéis e serviços de Wegas."
     },
     {
       "name": "Universidade de Wegas",
@@ -160,7 +165,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "#171717"
       ],
       "founded": 1996,
-      "foundedProvisional": false
+      "foundedProvisional": false,
+      "origin": "Fundado por estudantes e funcionários da comunidade universitária de Wegas."
     },
     {
       "name": "Novotining",
@@ -187,7 +193,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "#fff"
       ],
       "founded": 1994,
-      "foundedProvisional": false
+      "foundedProvisional": false,
+      "origin": "Formado por jovens de bairros em expansão de Wegas, em torno de campos comunitários."
     },
     {
       "name": "Águia FC",
@@ -214,7 +221,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "#171717"
       ],
       "founded": 1992,
-      "foundedProvisional": false
+      "foundedProvisional": false,
+      "origin": "Nasceu entre trabalhadores portuários e moradores dos bairros de Nova Milles, adotando a águia como símbolo."
     },
     {
       "name": "Milles United",
@@ -241,7 +249,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "#173c34"
       ],
       "founded": 1993,
-      "foundedProvisional": false
+      "foundedProvisional": false,
+      "origin": "Reuniu equipes amadoras de diferentes bairros e trabalhadores do porto de Nova Milles."
     },
     {
       "name": "Atlético Nova Milles",
@@ -268,7 +277,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "#fff"
       ],
       "founded": 1995,
-      "foundedProvisional": false
+      "foundedProvisional": false,
+      "origin": "Surgiu de associações esportivas dos bairros de expansão de Nova Milles, com apoio de comerciantes locais."
     },
     {
       "name": "Cruzeiro do Sul FC",
@@ -295,7 +305,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "#e9c62c"
       ],
       "founded": 1997,
-      "foundedProvisional": false
+      "foundedProvisional": false,
+      "origin": "Fundado por trabalhadores do porto de Extremancia e famílias ligadas à navegação no Mar de Lombonia."
     },
     {
       "name": "FC Asteca",
@@ -322,7 +333,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "#c02532"
       ],
       "founded": 1998,
-      "foundedProvisional": false
+      "foundedProvisional": false,
+      "origin": "Nasceu de uma associação recreativa dos bairros orientais de Extremancia."
     },
     {
       "name": "356 Milles FC",
@@ -349,7 +361,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "#83c9ed"
       ],
       "founded": 1990,
-      "foundedProvisional": false
+      "foundedProvisional": false,
+      "origin": "Organizado por moradores e funcionários dos serviços urbanos de 356 Milles para representar a cidade."
     },
     {
       "name": "Roial FC",
@@ -376,7 +389,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "#151515"
       ],
       "founded": 1990,
-      "foundedProvisional": false
+      "foundedProvisional": false,
+      "origin": "Fundado por metalúrgicos de Roial e equipes de fábricas da cidade."
     },
     {
       "name": "União FC",
@@ -403,7 +417,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "#151515"
       ],
       "founded": 1992,
-      "foundedProvisional": false
+      "foundedProvisional": false,
+      "origin": "Reuniu equipes de oficinas e bairros operários de Roial."
     },
     {
       "name": "Polis EC",
@@ -430,7 +445,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "#fff"
       ],
       "founded": 1994,
-      "foundedProvisional": false
+      "foundedProvisional": false,
+      "origin": "Nasceu de uma associação esportiva de trabalhadores dos serviços municipais de Roial."
     },
     {
       "name": "Ihfarilse FC",
@@ -457,7 +473,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "#c32533"
       ],
       "founded": 1995,
-      "foundedProvisional": false
+      "foundedProvisional": false,
+      "origin": "Organizado por estudantes, profissionais e moradores de Ihfarilse, em torno da expansão urbana e universitária."
     },
     {
       "name": "Isnymelha FC",
@@ -484,7 +501,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "#17294e"
       ],
       "founded": 1996,
-      "foundedProvisional": false
+      "foundedProvisional": false,
+      "origin": "Surgiu de associações culturais e comerciais de Isnymelha."
     },
     {
       "name": "Gavião FC",
@@ -511,7 +529,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "#c32533"
       ],
       "founded": 1993,
-      "foundedProvisional": false
+      "foundedProvisional": false,
+      "origin": "Fundado por trabalhadores dos transportes e moradores da Cidade de Chisiague."
     },
     {
       "name": "Sports Bergen",
@@ -538,7 +557,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "#fff"
       ],
       "founded": 1994,
-      "foundedProvisional": false
+      "foundedProvisional": false,
+      "origin": "Nasceu de clubes recreativos de comerciantes e trabalhadores da indústria leve de Bergen."
     },
     {
       "name": "Havaianas Topper",
@@ -565,7 +585,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "#c32533"
       ],
       "founded": 1990,
-      "foundedProvisional": false
+      "foundedProvisional": false,
+      "origin": "Organizado por funcionários do comércio e oficinas de Milles, em torno de um time recreativo de bairro."
     },
     {
       "name": "Atlantico FC",
@@ -592,7 +613,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "#151515"
       ],
       "founded": 1995,
-      "foundedProvisional": false
+      "foundedProvisional": false,
+      "origin": "Fundado por trabalhadores do porto e moradores dos bairros costeiros de Atlante."
     },
     {
       "name": "Racia United",
@@ -619,7 +641,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "#151515"
       ],
       "founded": 1998,
-      "foundedProvisional": false
+      "foundedProvisional": false,
+      "origin": "Reuniu equipes comunitárias de Ihfarilse, com apoio de pequenos negócios locais."
     },
     {
       "name": "Trogu FC",
@@ -646,7 +669,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "#fff"
       ],
       "founded": 1997,
-      "foundedProvisional": false
+      "foundedProvisional": false,
+      "origin": "Nasceu de equipes recreativas ligadas à indústria leve de Trogu."
     },
     {
       "name": "Juu Daixo FC",
@@ -673,7 +697,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "#c32533"
       ],
       "founded": 1999,
-      "foundedProvisional": false
+      "foundedProvisional": false,
+      "origin": "Fundado por comerciantes e moradores dos bairros de Juu Daixo."
     },
     {
       "name": "Xeo Taoju FC",
@@ -700,7 +725,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "#c32533"
       ],
       "founded": 2000,
-      "foundedProvisional": false
+      "foundedProvisional": false,
+      "origin": "Surgiu de equipes de trabalhadores e moradores do vale do Taoju."
     },
     {
       "name": "Leopoldina FC",
@@ -727,7 +753,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "#151515"
       ],
       "founded": 1999,
-      "foundedProvisional": false
+      "foundedProvisional": false,
+      "origin": "Organizado por jovens de bairros industriais de Leopoldina."
     },
     {
       "name": "Saba",
@@ -754,7 +781,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "#151515"
       ],
       "founded": 1990,
-      "foundedProvisional": false
+      "foundedProvisional": false,
+      "origin": "Nasceu de uma associação de moradores dos bairros tradicionais de Milles."
     },
     {
       "name": "Issis",
@@ -781,7 +809,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "#151515"
       ],
       "founded": 1990,
-      "foundedProvisional": false
+      "foundedProvisional": false,
+      "origin": "Fundado por trabalhadores de oficinas e moradores do centro histórico de Milles."
     },
     {
       "name": "Avestruz FC",
@@ -809,7 +838,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "ostrich",
         "#224e9c"
       ],
-      "regional": true
+      "regional": true,
+      "origin": "Formado por trabalhadores de cooperativas agroindustriais de Campo Dourado."
     },
     {
       "name": "Ema FC",
@@ -837,7 +867,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "rhea",
         "#151515"
       ],
-      "regional": true
+      "regional": true,
+      "origin": "Nasceu entre equipes de cooperativas e bairros de Santa Ema."
     },
     {
       "name": "Soccer Uniõn",
@@ -865,7 +896,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "ball",
         "#c32533"
       ],
-      "regional": true
+      "regional": true,
+      "origin": "Reuniu trabalhadores portuários e equipes comunitárias de Porto União."
     },
     {
       "name": "Stars",
@@ -893,7 +925,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "star",
         "#c32533"
       ],
-      "regional": true
+      "regional": true,
+      "origin": "Fundado por moradores e funcionários dos serviços locais de Estrela do Norte."
     },
     {
       "name": "Besouros Solitários",
@@ -921,7 +954,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "beetle",
         "#fff"
       ],
-      "regional": true
+      "regional": true,
+      "origin": "Nasceu de um grupo recreativo de trabalhadores das oficinas de Vale do Ferro."
     },
     {
       "name": "Extremancia FC",
@@ -949,7 +983,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "anchor",
         "#fff"
       ],
-      "regional": true
+      "regional": true,
+      "origin": "Organizado por moradores de bairros portuários de Extremancia."
     },
     {
       "name": "Samarith FC",
@@ -977,7 +1012,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "tower",
         "#151515"
       ],
-      "regional": true
+      "regional": true,
+      "origin": "Fundado por comerciantes e moradores de Samarith, ligados à vida urbana do vale."
     },
     {
       "name": "Tatu",
@@ -1005,7 +1041,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "armadillo",
         "#fff"
       ],
-      "regional": true
+      "regional": true,
+      "origin": "Nasceu entre trabalhadores agrícolas e rodoviários de Terra Vermelha."
     },
     {
       "name": "Urubu",
@@ -1033,7 +1070,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "vulture",
         "#151515"
       ],
-      "regional": true
+      "regional": true,
+      "origin": "Formado por operários e moradores dos bairros industriais de Vila Cinzenta."
     },
     {
       "name": "Porco Espinho",
@@ -1061,7 +1099,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "hedgehog",
         "#fff"
       ],
-      "regional": true
+      "regional": true,
+      "origin": "Organizado por trabalhadores do setor madeireiro e moradores de Pinhal Verde."
     },
     {
       "name": "Airport City",
@@ -1089,7 +1128,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "plane",
         "#c32533"
       ],
-      "regional": true
+      "regional": true,
+      "origin": "Nasceu de equipes recreativas dos trabalhadores do aeroporto e serviços logísticos de Airport City."
     }
   ],
   "seasons": [
@@ -2329,6 +2369,245 @@ window.VIRTUDE_CONTEMPORANEA = {
           "skin": "#805036"
         }
       ]
+    },
+    {
+      "club": "Ariba",
+      "period": "1990–1995",
+      "formation": "4-3-3",
+      "starters": [
+        [
+          "Goleiro",
+          "Mendez"
+        ],
+        [
+          "Lateral direito",
+          "Almir"
+        ],
+        [
+          "Zagueiro",
+          "Rafael Torres"
+        ],
+        [
+          "Zagueiro",
+          "Braz"
+        ],
+        [
+          "Lateral esquerdo",
+          "Silvano"
+        ],
+        [
+          "Volante",
+          "Goto"
+        ],
+        [
+          "Meia",
+          "Duarte"
+        ],
+        [
+          "Meia",
+          "Jandir"
+        ],
+        [
+          "Ponta direita",
+          "Nico"
+        ],
+        [
+          "Centroavante",
+          "Vital"
+        ],
+        [
+          "Ponta esquerda",
+          "Tadeu"
+        ]
+      ],
+      "reserves": [
+        [
+          "Goleiro",
+          "Fábio"
+        ],
+        [
+          "Lateral",
+          "Dimas"
+        ],
+        [
+          "Zagueiro",
+          "Lourenço"
+        ],
+        [
+          "Zagueiro",
+          "Breno"
+        ],
+        [
+          "Lateral",
+          "César"
+        ],
+        [
+          "Volante",
+          "Nival"
+        ],
+        [
+          "Meia",
+          "André Luz"
+        ],
+        [
+          "Meia",
+          "Vítor"
+        ],
+        [
+          "Ponta",
+          "Pacheco"
+        ],
+        [
+          "Atacante",
+          "Roni"
+        ],
+        [
+          "Atacante",
+          "Edson"
+        ],
+        [
+          "Atacante",
+          "Sandro"
+        ]
+      ],
+      "stars": [
+        {
+          "name": "Goto",
+          "position": "Volante",
+          "appearance": "Cabeludo ruivo.",
+          "profile": "Organizador da saída de bola e referência no meio-campo.",
+          "hair": "long-red"
+        },
+        {
+          "name": "Vital",
+          "position": "Centroavante",
+          "appearance": "Jogador branco de cabelo comprido.",
+          "profile": "Principal referência ofensiva da geração inaugural.",
+          "hair": "long",
+          "skin": "#edc5a7"
+        }
+      ]
+    },
+    {
+      "club": "Misto",
+      "period": "1995–2000",
+      "formation": "4-4-2",
+      "starters": [
+        [
+          "Goleiro",
+          "Oliveira"
+        ],
+        [
+          "Lateral direito",
+          "Leite"
+        ],
+        [
+          "Zagueiro",
+          "Teodoro"
+        ],
+        [
+          "Zagueiro",
+          "Luis"
+        ],
+        [
+          "Lateral esquerdo",
+          "Pereira"
+        ],
+        [
+          "Volante",
+          "Adilson"
+        ],
+        [
+          "Meia",
+          "Gonzáles"
+        ],
+        [
+          "Meia",
+          "Vagner"
+        ],
+        [
+          "Meia",
+          "Ramos"
+        ],
+        [
+          "Atacante",
+          "Marinho Simcity"
+        ],
+        [
+          "Atacante",
+          "Dênis"
+        ]
+      ],
+      "reserves": [
+        [
+          "Goleiro",
+          "Ribeiro"
+        ],
+        [
+          "Lateral",
+          "Mauro"
+        ],
+        [
+          "Zagueiro",
+          "Célio"
+        ],
+        [
+          "Zagueiro",
+          "Walter"
+        ],
+        [
+          "Lateral",
+          "Farias"
+        ],
+        [
+          "Volante",
+          "Téo"
+        ],
+        [
+          "Meia",
+          "Lúcio"
+        ],
+        [
+          "Meia",
+          "Borges"
+        ],
+        [
+          "Meia",
+          "Nélson"
+        ],
+        [
+          "Atacante",
+          "Davi"
+        ],
+        [
+          "Atacante",
+          "Gilmar"
+        ],
+        [
+          "Atacante",
+          "Renan"
+        ]
+      ],
+      "stars": [
+        {
+          "name": "Gonzáles",
+          "position": "Meia",
+          "profile": "Criador das jogadas ofensivas da equipe."
+        },
+        {
+          "name": "Marinho Simcity",
+          "position": "Atacante",
+          "profile": "Referência ofensiva da geração campeã de 1997."
+        }
+      ]
+    }
+  ],
+  "notablePlayers": [
+    {
+      "club": "Russa",
+      "name": "Clovis Neves",
+      "position": "Atacante",
+      "profile": "Nome de destaque da primeira geração da Russa; presente na edição inaugural de 1990."
     }
   ]
 };
