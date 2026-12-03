@@ -1062,6 +1062,34 @@ window.VIRTUDE_CONTEMPORANEA = {
         "#fff"
       ],
       "regional": true
+    },
+    {
+      "name": "Airport City",
+      "city": "Airport City",
+      "key": "Airport City",
+      "founded": 2003,
+      "foundedProvisional": false,
+      "home": [
+        "solid",
+        "#2459a8",
+        "",
+        "#fff",
+        "#c32533"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#2459a8",
+        "#fff"
+      ],
+      "badge": [
+        "round",
+        "AIRPORT CITY",
+        "plane",
+        "#c32533"
+      ],
+      "regional": true
     }
   ],
   "seasons": [
