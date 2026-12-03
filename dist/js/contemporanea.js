@@ -19,7 +19,7 @@ function clubs(){const q=norm($('club-search').value),city=$('club-city').value,
 const full=key=>d.clubs.find(c=>c.key===key)?.name||key;
 $('seasons').innerHTML=d.seasons.map(s=>'<tr><td>'+s.year+'</td><td><strong>'+clubLabel(s.champion)+'</strong></td><td>'+clubLabel(s.runner)+'</td></tr>').join('');
 const tally=new Map(d.clubs.map(c=>[c.key,[0,0]]));for(const s of d.seasons){for(const [key,i] of [[s.champion,0],[s.runner,1]]){if(!tally.has(key))tally.set(key,[0,0]);tally.get(key)[i]++;}}
-$('titles').innerHTML=[...tally].sort((a,b)=>b[1][0]-a[1][0]||b[1][1]-a[1][1]||full(a[0]).localeCompare(full(b[0]),'pt-BR')).map(([key,[wins,seconds]])=>'<tr><td>'+esc(full(key))+'</td><td>'+wins+'</td><td>'+seconds+'</td></tr>').join('');
+$('titles').innerHTML=[...tally].sort((a,b)=>b[1][0]-a[1][0]||b[1][1]-a[1][1]||full(a[0]).localeCompare(full(b[0]),'pt-BR')).map(([key,[wins,seconds]])=>'<tr><td>'+clubLabel(key)+'</td><td>'+wins+'</td><td>'+seconds+'</td></tr>').join('');
 $('ranking').innerHTML=d.ranking.map(k=>'<li>'+clubLabel(k)+'</li>').join('');
 $('league-pyramid').innerHTML=d.league.levels.map((l,i)=>'<div class="pyramid-level" style="--level-width:'+ (60+i*20)+'%"><strong>'+esc(l.name)+'</strong><p>'+esc(l.description)+'</p></div>').join('');
 $('league-scope').textContent=d.league.scope.map(republic).join(' · ');
