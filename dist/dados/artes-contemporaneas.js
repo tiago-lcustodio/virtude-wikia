@@ -3,7 +3,238 @@
 const d=window.VIRTUDE_CONTEMPORANEA;
 const slug=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const manifest={}; // Only verified, approved files belong here.
+const manifest={
+  "cities/nova-milles": {
+    "path": "assets/contemporary/cities/nova-milles.webp",
+    "name": "Nova Milles",
+    "lot": 1,
+    "width": 1672,
+    "height": 941,
+    "sha256": "5458fadcd2514affe35057d17f17971613c88687b973df0004593362a5d2a8e5",
+    "source": "a_detailed_oil_painting_style_cityscape_of_a_large.png",
+    "notes": "Panorama editorial; arquitetura representativa."
+  },
+  "cities/356-milles": {
+    "path": "assets/contemporary/cities/356-milles.webp",
+    "name": "356 Milles",
+    "lot": 1,
+    "width": 1672,
+    "height": 941,
+    "sha256": "f0ee2076d138626c6c10f1f8e32ce602ceaed5cae9d5d5b5ab09159d589f9597",
+    "source": "a_detailed_cinematic_painted_cityscape_of_an_indus.png",
+    "notes": "Panorama editorial; arquitetura representativa."
+  },
+  "cities/roial": {
+    "path": "assets/contemporary/cities/roial.webp",
+    "name": "Roial",
+    "lot": 1,
+    "width": 1672,
+    "height": 941,
+    "sha256": "eb37bbdaa623f6ec85c933d0f191b93227eb58ec30324005f381ae76bb1c1332",
+    "source": "a_detailed_oil_painting_style_panoramic_cityscape.png",
+    "notes": "Panorama editorial; arquitetura representativa."
+  },
+  "cities/wegas": {
+    "path": "assets/contemporary/cities/wegas.webp",
+    "name": "Wegas",
+    "lot": 1,
+    "width": 1672,
+    "height": 941,
+    "sha256": "a0ea99d3315a0345cd98fad07b90b29583da45aed3fbfc8df24419124cd3f9ec",
+    "source": "a_detailed_painted_oil_style_cityscape_at_sunset_d.png",
+    "notes": "Panorama editorial; arquitetura representativa."
+  },
+  "cities/ihfarilse": {
+    "path": "assets/contemporary/cities/ihfarilse.webp",
+    "name": "Ihfarilse",
+    "lot": 1,
+    "width": 1672,
+    "height": 941,
+    "sha256": "91f6b971d27d100b5c3a077dbcd317c1511dcdaf0c9b6288c7aa53dfd5905087",
+    "source": "a_detailed_painterly_oil_style_landscape_cityscap.png",
+    "notes": "Panorama editorial; arquitetura representativa."
+  },
+  "cities/isnymelha": {
+    "path": "assets/contemporary/cities/isnymelha.webp",
+    "name": "Isnymelha",
+    "lot": 1,
+    "width": 1672,
+    "height": 941,
+    "sha256": "3b403373fca192b9ba1c18c8c2f6c8c3589050de7c47d53ce5d6fdba4dd10bce",
+    "source": "a_detailed_oil_painting_style_cityscape_of_a_grand.png",
+    "notes": "Panorama editorial; arquitetura representativa."
+  },
+  "players/vital": {
+    "path": "assets/contemporary/players/vital.webp",
+    "name": "Vital",
+    "lot": 2,
+    "width": 360,
+    "height": 480,
+    "sha256": "411dc776de5c53e5845a808a62282778d601f24ab1a53efa1959cb14ad550a03",
+    "source": "a_painted_oil_style_portrait_collage_of_seven_male.png",
+    "notes": "Recorte individual da prancha; tons do uniforme aproximados artisticamente."
+  },
+  "players/goto": {
+    "path": "assets/contemporary/players/goto.webp",
+    "name": "Goto",
+    "lot": 2,
+    "width": 360,
+    "height": 480,
+    "sha256": "331385eb806352868682d2a89df49b4c663edd625b3af1022d5a564aabb5df65",
+    "source": "a_painted_oil_style_portrait_collage_of_seven_male.png",
+    "notes": "Recorte individual da prancha; tons do uniforme aproximados artisticamente."
+  },
+  "players/bolinho": {
+    "path": "assets/contemporary/players/bolinho.webp",
+    "name": "Bolinho",
+    "lot": 2,
+    "width": 360,
+    "height": 480,
+    "sha256": "58a4fc260664c5217fc8e52a22bd71ab61a34537b9059f5b293bbc434077722b",
+    "source": "a_painted_oil_style_portrait_collage_of_seven_male.png",
+    "notes": "Recorte individual da prancha; tons do uniforme aproximados artisticamente."
+  },
+  "players/caro": {
+    "path": "assets/contemporary/players/caro.webp",
+    "name": "Caro",
+    "lot": 2,
+    "width": 360,
+    "height": 480,
+    "sha256": "bfa73889e358e2bffd25c3bfc2b16d9a7a65028b1dc04d82520a57086099e51b",
+    "source": "a_painted_oil_style_portrait_collage_of_seven_male.png",
+    "notes": "Recorte individual da prancha; tons do uniforme aproximados artisticamente."
+  },
+  "players/clovis-neves": {
+    "path": "assets/contemporary/players/clovis-neves.webp",
+    "name": "Clovis Neves",
+    "lot": 2,
+    "width": 360,
+    "height": 480,
+    "sha256": "3a09bd2ea24e2b5e37e24bd6a0d60328c7e59759f4eb245e111fc1050574cfe0",
+    "source": "a_painted_oil_style_portrait_collage_of_seven_male.png",
+    "notes": "Recorte individual da prancha; tons do uniforme aproximados artisticamente."
+  },
+  "players/marinho-simcity": {
+    "path": "assets/contemporary/players/marinho-simcity.webp",
+    "name": "Marinho Simcity",
+    "lot": 2,
+    "width": 360,
+    "height": 480,
+    "sha256": "8b331f02216ece452ff6ebd53762e1e693745e39c2efe29d5ddbdd87ab176cf0",
+    "source": "a_painted_oil_style_portrait_collage_of_seven_male.png",
+    "notes": "Recorte individual da prancha; tons do uniforme aproximados artisticamente."
+  },
+  "players/gonzales": {
+    "path": "assets/contemporary/players/gonzales.webp",
+    "name": "Gonzáles",
+    "lot": 2,
+    "width": 360,
+    "height": 480,
+    "sha256": "07f3a2c315a4c7d70d37c22deb8fcaa2468e28431bbcc1d8fb9ce9d886add845",
+    "source": "a_painted_oil_style_portrait_collage_of_seven_male.png",
+    "notes": "Recorte individual da prancha; tons do uniforme aproximados artisticamente."
+  },
+  "stadiums/356-milles-estadio-dos-trilhos": {
+    "path": "assets/contemporary/stadiums/356-milles-estadio-dos-trilhos.webp",
+    "name": "356 Milles | Estádio dos Trilhos",
+    "lot": 3,
+    "width": 1672,
+    "height": 941,
+    "sha256": "2fdd4ed0ab2ce7beab7bfa7b8de5b4c475f3cdb6d4e75fd72816e42c50cd1578",
+    "source": "a_detailed_painted_illustrated_aerial_cityscape_a.png",
+    "notes": "Pintura individual original."
+  },
+  "stadiums/leopoldina-estadio-das-chamines": {
+    "path": "assets/contemporary/stadiums/leopoldina-estadio-das-chamines.webp",
+    "name": "Leopoldina | Estádio das Chaminés",
+    "lot": 3,
+    "width": 834,
+    "height": 197,
+    "sha256": "f799dcf3b9746c5289273781b6eae6b527d21cbab0bbffc398827c83f611d95c",
+    "source": "a_detailed_montage_illustration_a_grid_collage_of.png",
+    "notes": "Recorte panorâmico de prancha sem legendas, associação editorial pelo contexto visual; proporção original preservada."
+  },
+  "stadiums/leopoldina-estadio-do-comercio": {
+    "path": "assets/contemporary/stadiums/leopoldina-estadio-do-comercio.webp",
+    "name": "Leopoldina | Estádio do Comércio",
+    "lot": 3,
+    "width": 834,
+    "height": 197,
+    "sha256": "ad1c6efd3506a359878e2f090b427cf148e08c3b1de2bd042eaeab1e071fb546",
+    "source": "a_detailed_montage_illustration_a_grid_collage_of.png",
+    "notes": "Recorte panorâmico de prancha sem legendas, associação editorial pelo contexto visual; proporção original preservada."
+  },
+  "stadiums/wegas-estadio-mar-estreito": {
+    "path": "assets/contemporary/stadiums/wegas-estadio-mar-estreito.webp",
+    "name": "Wegas | Estádio Mar Estreito",
+    "lot": 3,
+    "width": 834,
+    "height": 170,
+    "sha256": "d8e6b7e929281556fced98daa6e71af8caf146d7ce63caecd090d757dcfca058",
+    "source": "a_detailed_montage_illustration_a_grid_collage_of.png",
+    "notes": "Recorte panorâmico de prancha sem legendas, associação editorial pelo contexto visual; proporção original preservada."
+  },
+  "stadiums/356-milles-arena-da-oficina": {
+    "path": "assets/contemporary/stadiums/356-milles-arena-da-oficina.webp",
+    "name": "356 Milles | Arena da Oficina",
+    "lot": 3,
+    "width": 834,
+    "height": 170,
+    "sha256": "a22fdd68a4d0a79b2210ed779582ee49fd98640dfe26543b151394a6d65048df",
+    "source": "a_detailed_montage_illustration_a_grid_collage_of.png",
+    "notes": "Recorte panorâmico de prancha sem legendas, associação editorial pelo contexto visual; proporção original preservada."
+  },
+  "stadiums/wegas-estadio-universitario": {
+    "path": "assets/contemporary/stadiums/wegas-estadio-universitario.webp",
+    "name": "Wegas | Estádio Universitário",
+    "lot": 3,
+    "width": 834,
+    "height": 168,
+    "sha256": "4aa133806c9d1b1fd942c2976b88d1a0a8ffb2883f131d8b40ca93fc5f26a68a",
+    "source": "a_detailed_montage_illustration_a_grid_collage_of.png",
+    "notes": "Recorte panorâmico de prancha sem legendas, associação editorial pelo contexto visual; proporção original preservada."
+  },
+  "stadiums/extremancia-estadio-da-cruz-do-sul": {
+    "path": "assets/contemporary/stadiums/extremancia-estadio-da-cruz-do-sul.webp",
+    "name": "Extremancia | Estádio da Cruz do Sul",
+    "lot": 3,
+    "width": 834,
+    "height": 185,
+    "sha256": "a1d189a9ca479ed255b1e37244be488cc26f4bc2ee383196ea771f88d2c86fc4",
+    "source": "a_detailed_montage_illustration_a_grid_collage_of.png",
+    "notes": "Recorte panorâmico de prancha sem legendas, associação editorial pelo contexto visual; proporção original preservada."
+  },
+  "stadiums/nova-milles-estadio-nova-aurora": {
+    "path": "assets/contemporary/stadiums/nova-milles-estadio-nova-aurora.webp",
+    "name": "Nova Milles | Estádio Nova Aurora",
+    "lot": 3,
+    "width": 834,
+    "height": 185,
+    "sha256": "5e424a2ac9ff5ad2a505d808accb4ae10d3eb24c1d9e24b6e3771b02a03a065a",
+    "source": "a_detailed_montage_illustration_a_grid_collage_of.png",
+    "notes": "Recorte panorâmico de prancha sem legendas, associação editorial pelo contexto visual; proporção original preservada."
+  },
+  "stadiums/cidade-de-chisiague-estadio-do-gaviao": {
+    "path": "assets/contemporary/stadiums/cidade-de-chisiague-estadio-do-gaviao.webp",
+    "name": "Cidade de Chisiague | Estádio do Gavião",
+    "lot": 3,
+    "width": 834,
+    "height": 208,
+    "sha256": "d61982d2653503f1b0b6b28af063c06d5f8c5fdacb79cb4b887da2d66b8ae604",
+    "source": "a_detailed_montage_illustration_a_grid_collage_of.png",
+    "notes": "Recorte panorâmico de prancha sem legendas, associação editorial pelo contexto visual; proporção original preservada."
+  },
+  "stadiums/nova-milles-estadio-da-aguia": {
+    "path": "assets/contemporary/stadiums/nova-milles-estadio-da-aguia.webp",
+    "name": "Nova Milles | Estádio da Águia",
+    "lot": 3,
+    "width": 834,
+    "height": 208,
+    "sha256": "c2b3a7c3c91fe6761fe2780f8bcd0b6b74207d0bede98a7b1dbeb1117bdcefb2",
+    "source": "a_detailed_montage_illustration_a_grid_collage_of.png",
+    "notes": "Recorte panorâmico de prancha sem legendas, associação editorial pelo contexto visual; proporção original preservada."
+  }
+}; // Only verified, approved files belong here.
 const ratios={cities:'16:9',countries:'16:9',stadiums:'16:9',players:'3:4',officials:'3:4',referees:'3:4',journalists:'3:4',matches:'16:9',supporters:'3:2',media:'3:4',crests:'1:1',kits:'3:4'};
 const hash=s=>[...String(s)].reduce((n,c)=>(Math.imul(n,31)+c.charCodeAt(0))>>>0,7919);
 const prefix='Ilustração editorial semirrealista, pintura digital documental, textura discreta, proporções naturais, iluminação plausível, paleta natural moderadamente dessaturada. Entidade inteiramente ficcional de Virtude. ';
