@@ -31,7 +31,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "name": "Estádio dos Trilhos",
         "city": "356 Milles",
         "capacity": 48000
-      }
+      },
+      "fullName": "Ariba Futebol Clube"
     },
     {
       "name": "AA Russa",
@@ -64,7 +65,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "name": "Arena da Oficina",
         "city": "356 Milles",
         "capacity": 42000
-      }
+      },
+      "fullName": "Associação Atlética Russa"
     },
     {
       "name": "Brilhante FC",
@@ -97,7 +99,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "name": "Estádio das Chaminés",
         "city": "Leopoldina",
         "capacity": 44000
-      }
+      },
+      "fullName": "Brilhante Futebol Clube"
     },
     {
       "name": "FC Salvador",
@@ -130,7 +133,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "name": "Estádio do Comércio",
         "city": "Leopoldina",
         "capacity": 39000
-      }
+      },
+      "fullName": "Futebol Clube Salvador"
     },
     {
       "name": "Misto EC",
@@ -262,7 +266,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "name": "Estádio da Águia",
         "city": "Nova Milles",
         "capacity": 41000
-      }
+      },
+      "fullName": "Águia Futebol Clube"
     },
     {
       "name": "Milles United",
@@ -361,7 +366,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "name": "Estádio da Cruz do Sul",
         "city": "Extremancia",
         "capacity": 35000
-      }
+      },
+      "fullName": "Cruzeiro do Sul Futebol Clube"
     },
     {
       "name": "FC Asteca",
@@ -394,7 +400,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "name": "Arena do Sol",
         "city": "Extremancia",
         "capacity": 23000
-      }
+      },
+      "fullName": "Futebol Clube Asteca"
     },
     {
       "name": "356 Milles FC",
@@ -427,7 +434,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "name": "Estádio Municipal 356",
         "city": "356 Milles",
         "capacity": 28000
-      }
+      },
+      "fullName": "356 Milles Futebol Clube"
     },
     {
       "name": "Roial FC",
@@ -460,7 +468,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "name": "Estádio dos Metalúrgicos",
         "city": "Roial",
         "capacity": 34000
-      }
+      },
+      "fullName": "Roial Futebol Clube"
     },
     {
       "name": "União FC",
@@ -493,7 +502,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "name": "Estádio da União",
         "city": "Roial",
         "capacity": 23000
-      }
+      },
+      "fullName": "União Futebol Clube"
     },
     {
       "name": "Polis EC",
@@ -559,7 +569,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "name": "Estádio do Vale",
         "city": "Ihfarilse",
         "capacity": 34000
-      }
+      },
+      "fullName": "Ihfarilse Futebol Clube"
     },
     {
       "name": "Isnymelha FC",
@@ -592,7 +603,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "name": "Arena Cultural",
         "city": "Isnymelha",
         "capacity": 32000
-      }
+      },
+      "fullName": "Isnymelha Futebol Clube"
     },
     {
       "name": "Gavião FC",
@@ -625,7 +637,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "name": "Estádio do Gavião",
         "city": "Cidade de Chisiague",
         "capacity": 28000
-      }
+      },
+      "fullName": "Gavião Futebol Clube"
     },
     {
       "name": "Sports Bergen",
@@ -724,7 +737,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "name": "Estádio da Praia",
         "city": "Atlante",
         "capacity": 30000
-      }
+      },
+      "fullName": "Atlantico Futebol Clube"
     },
     {
       "name": "Racia United",
@@ -790,7 +804,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "name": "Estádio das Fábricas",
         "city": "Trogu",
         "capacity": 17000
-      }
+      },
+      "fullName": "Trogu Futebol Clube"
     },
     {
       "name": "Juu Daixo FC",
@@ -823,7 +838,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "name": "Estádio do Mercado",
         "city": "Juu Daixo",
         "capacity": 14000
-      }
+      },
+      "fullName": "Juu Daixo Futebol Clube"
     },
     {
       "name": "Xeo Taoju FC",
@@ -856,7 +872,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "name": "Arena Taoju",
         "city": "Xeo Taoju",
         "capacity": 18000
-      }
+      },
+      "fullName": "Xeo Taoju Futebol Clube"
     },
     {
       "name": "Leopoldina FC",
@@ -889,7 +906,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "name": "Estádio Operário",
         "city": "Leopoldina",
         "capacity": 16000
-      }
+      },
+      "fullName": "Leopoldina Futebol Clube"
     },
     {
       "name": "Saba",
@@ -989,7 +1007,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "name": "Estádio Campo Dourado",
         "city": "Campo Dourado",
         "capacity": 12000
-      }
+      },
+      "fullName": "Avestruz Futebol Clube"
     },
     {
       "name": "Ema FC",
@@ -1023,7 +1042,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "name": "Estádio das Cooperativas",
         "city": "Santa Ema",
         "capacity": 11000
-      }
+      },
+      "fullName": "Ema Futebol Clube"
     },
     {
       "name": "Soccer Uniõn",
@@ -1159,7 +1179,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "name": "Arena Lombonia",
         "city": "Extremancia",
         "capacity": 18000
-      }
+      },
+      "fullName": "Extremancia Futebol Clube"
     },
     {
       "name": "Samarith FC",
@@ -1193,7 +1214,8 @@ window.VIRTUDE_CONTEMPORANEA = {
         "name": "Estádio das Duas Margens",
         "city": "Samarith",
         "capacity": 19000
-      }
+      },
+      "fullName": "Samarith Futebol Clube"
     },
     {
       "name": "Tatu",
@@ -1994,6 +2016,445 @@ window.VIRTUDE_CONTEMPORANEA = {
         "name": "Arena do Gelo",
         "city": "Bergen",
         "capacity": 14514
+      }
+    },
+    {
+      "name": "Endor City",
+      "key": "Endor City",
+      "city": "Vaelen Endor",
+      "founded": 1990,
+      "foundedProvisional": false,
+      "home": [
+        "solid",
+        "#17294e",
+        "#fff",
+        "#fff",
+        "#17294e"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#17294e"
+      ],
+      "badge": [
+        "round",
+        "ENDOR CITY",
+        "tower",
+        "#d5b92c"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "capitalExpansion": true,
+      "origin": "Nasceu de associações de moradores e funcionários dos serviços urbanos da antiga capital imperial.",
+      "stadium": {
+        "name": "Estádio da Antiga Capital",
+        "city": "Vaelen Endor",
+        "capacity": 34000
+      }
+    },
+    {
+      "name": "Vaelen United",
+      "key": "Vaelen United",
+      "city": "Vaelen Endor",
+      "founded": 1992,
+      "foundedProvisional": false,
+      "home": [
+        "stripes",
+        "#783d99",
+        "#d5b92c",
+        "#151515",
+        "#783d99"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#783d99"
+      ],
+      "badge": [
+        "shield",
+        "VAELEN UTD",
+        "star",
+        "#d5b92c"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "capitalExpansion": true,
+      "origin": "Reuniu equipes de bairros históricos de Vaelen Endor; as cores evocam a memória imperial sem reivindicar a restauração do Império.",
+      "stadium": {
+        "name": "Arena das Coroas",
+        "city": "Vaelen Endor",
+        "capacity": 38000
+      }
+    },
+    {
+      "name": "Nobilith FC",
+      "key": "Nobilith FC",
+      "city": "Cidade de Nobilith",
+      "founded": 1991,
+      "foundedProvisional": false,
+      "home": [
+        "solid",
+        "#2459a8",
+        "",
+        "#fff",
+        "#2459a8"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#2459a8"
+      ],
+      "badge": [
+        "shield",
+        "NOBILITH FC",
+        "tower",
+        "#fff"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "capitalExpansion": true,
+      "origin": "Fundado por comerciantes e trabalhadores dos serviços da capital.",
+      "stadium": {
+        "name": "Estádio Cívico de Nobilith",
+        "city": "Cidade de Nobilith",
+        "capacity": 24000
+      },
+      "fullName": "Nobilith Futebol Clube"
+    },
+    {
+      "name": "Nobilith Athletic",
+      "key": "Nobilith Athletic",
+      "city": "Cidade de Nobilith",
+      "founded": 1993,
+      "foundedProvisional": false,
+      "home": [
+        "stripes",
+        "#c32533",
+        "#151515",
+        "#151515",
+        "#c32533"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#c32533"
+      ],
+      "badge": [
+        "round",
+        "NOBILITH ATH.",
+        "ball",
+        "#151515"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "capitalExpansion": true,
+      "origin": "Surgiu de uma associação de atletismo e equipes recreativas da capital.",
+      "stadium": {
+        "name": "Arena dos Atletas",
+        "city": "Cidade de Nobilith",
+        "capacity": 21000
+      }
+    },
+    {
+      "name": "União Jacomb",
+      "key": "União Jacomb",
+      "city": "Cidade de Jacomb",
+      "founded": 1990,
+      "foundedProvisional": false,
+      "home": [
+        "stripes",
+        "#20824c",
+        "#fff",
+        "#20824c",
+        "#fff"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#20824c"
+      ],
+      "badge": [
+        "round",
+        "UNIÃO JACOMB",
+        "gear",
+        "#151515"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "capitalExpansion": true,
+      "origin": "Reuniu associações esportivas de bairros e trabalhadores do comércio.",
+      "stadium": {
+        "name": "Estádio da União de Jacomb",
+        "city": "Cidade de Jacomb",
+        "capacity": 22000
+      }
+    },
+    {
+      "name": "Canal FC",
+      "key": "Canal FC",
+      "city": "Cidade de Jacomb",
+      "founded": 1994,
+      "foundedProvisional": false,
+      "home": [
+        "horizontal",
+        "#82c8ef",
+        "#17294e",
+        "#17294e",
+        "#82c8ef"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#82c8ef"
+      ],
+      "badge": [
+        "point",
+        "CANAL FC",
+        "wave",
+        "#17294e"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "capitalExpansion": true,
+      "origin": "Nasceu de equipes recreativas de trabalhadores dos transportes e serviços urbanos.",
+      "stadium": {
+        "name": "Estádio do Canal",
+        "city": "Cidade de Jacomb",
+        "capacity": 18000
+      },
+      "fullName": "Canal Futebol Clube"
+    },
+    {
+      "name": "Veleiro FC",
+      "key": "Veleiro FC",
+      "city": "Cidade de Heria",
+      "founded": 1992,
+      "foundedProvisional": false,
+      "home": [
+        "solid",
+        "#fff",
+        "",
+        "#2459a8",
+        "#fff"
+      ],
+      "away": [
+        "solid",
+        "#17294e",
+        "",
+        "#fff",
+        "#17294e"
+      ],
+      "badge": [
+        "shield",
+        "VELEIRO FC",
+        "anchor",
+        "#2459a8"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "capitalExpansion": true,
+      "origin": "Fundado por uma associação recreativa de moradores da capital, que adotou o veleiro como símbolo esportivo.",
+      "stadium": {
+        "name": "Estádio das Velas",
+        "city": "Cidade de Heria",
+        "capacity": 19000
+      },
+      "fullName": "Veleiro Futebol Clube"
+    },
+    {
+      "name": "FC Castelo",
+      "key": "FC Castelo",
+      "city": "Cidade de Heria",
+      "founded": 1990,
+      "foundedProvisional": false,
+      "home": [
+        "stripes",
+        "#783d99",
+        "#fff",
+        "#151515",
+        "#783d99"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#783d99"
+      ],
+      "badge": [
+        "point",
+        "FC CASTELO",
+        "tower",
+        "#783d99"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "capitalExpansion": true,
+      "origin": "Organizado por associações de bairros antigos, com identidade inspirada na tradição histórica e arquitetônica de Heria.",
+      "stadium": {
+        "name": "Estádio da Fortaleza",
+        "city": "Cidade de Heria",
+        "capacity": 25000
+      },
+      "fullName": "Futebol Clube Castelo"
+    },
+    {
+      "name": "AA Feira",
+      "key": "AA Feira",
+      "city": "Valada",
+      "founded": 1991,
+      "foundedProvisional": false,
+      "home": [
+        "horizontal",
+        "#f4cf22",
+        "#20824c",
+        "#20824c",
+        "#f4cf22"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#f4cf22"
+      ],
+      "badge": [
+        "round",
+        "AA FEIRA",
+        "sun",
+        "#20824c"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "capitalExpansion": true,
+      "origin": "Fundada por comerciantes e trabalhadores das feiras tradicionais de Valada.",
+      "stadium": {
+        "name": "Estádio dos Feirantes",
+        "city": "Valada",
+        "capacity": 18000
+      },
+      "fullName": "Associação Atlética Feira"
+    },
+    {
+      "name": "Chisiague FC",
+      "key": "Chisiague FC",
+      "city": "Cidade de Chisiague",
+      "founded": 1990,
+      "foundedProvisional": false,
+      "home": [
+        "solid",
+        "#2459a8",
+        "",
+        "#fff",
+        "#2459a8"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#2459a8"
+      ],
+      "badge": [
+        "shield",
+        "CHISIAGUE FC",
+        "star",
+        "#fff"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "capitalExpansion": true,
+      "origin": "Fundado por associações esportivas de moradores e trabalhadores da capital.",
+      "stadium": {
+        "name": "Estádio Municipal de Chisiague",
+        "city": "Cidade de Chisiague",
+        "capacity": 24000
+      },
+      "fullName": "Chisiague Futebol Clube"
+    },
+    {
+      "name": "FC Barcos",
+      "key": "FC Barcos",
+      "city": "Cidade de Chisiague",
+      "founded": 1994,
+      "foundedProvisional": false,
+      "home": [
+        "stripes",
+        "#fff",
+        "#82c8ef",
+        "#17294e",
+        "#fff"
+      ],
+      "away": [
+        "solid",
+        "#17294e",
+        "",
+        "#fff",
+        "#17294e"
+      ],
+      "badge": [
+        "round",
+        "FC BARCOS",
+        "anchor",
+        "#17294e"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "capitalExpansion": true,
+      "origin": "Nasceu de um clube recreativo de trabalhadores dos transportes, cujo símbolo remete à navegação.",
+      "stadium": {
+        "name": "Estádio dos Barcos",
+        "city": "Cidade de Chisiague",
+        "capacity": 17000
+      },
+      "fullName": "Futebol Clube Barcos"
+    },
+    {
+      "name": "Estrela Vermelha",
+      "key": "Estrela Vermelha",
+      "city": "Isnymelha",
+      "founded": 1992,
+      "foundedProvisional": false,
+      "home": [
+        "solid",
+        "#c32533",
+        "",
+        "#fff",
+        "#c32533"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#c32533"
+      ],
+      "badge": [
+        "shield",
+        "ESTRELA VERM.",
+        "star",
+        "#fff"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "capitalExpansion": true,
+      "origin": "Formado por associações culturais e esportivas de bairros de Isnymelha, adotando uma estrela vermelha como emblema.",
+      "stadium": {
+        "name": "Estádio da Estrela Vermelha",
+        "city": "Isnymelha",
+        "capacity": 23000
       }
     }
   ],
@@ -3227,7 +3688,10 @@ window.VIRTUDE_CONTEMPORANEA = {
         "outside": 5,
         "note": "Consolidação da pirâmide: Série A e Série B com 12 clubes cada; demais clubes nas divisões nacionais e regionais."
       }
-    ]
+    ],
+    "regionalAffiliations": {
+      "Ayak": "Quinder"
+    }
   },
   "historicalSquads": [
     {
