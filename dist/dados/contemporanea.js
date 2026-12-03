@@ -26,7 +26,12 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "founded": 1989,
       "foundedProvisional": false,
-      "origin": "Nasceu de um grupo de trabalhadores ferroviários e comerciantes de 356 Milles que organizavam partidas nos bairros próximos aos trilhos."
+      "origin": "Nasceu de um grupo de trabalhadores ferroviários e comerciantes de 356 Milles que organizavam partidas nos bairros próximos aos trilhos.",
+      "stadium": {
+        "name": "Estádio dos Trilhos",
+        "city": "356 Milles",
+        "capacity": 48000
+      }
     },
     {
       "name": "AA Russa",
@@ -54,7 +59,12 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "founded": 1989,
       "foundedProvisional": false,
-      "origin": "Fundada por funcionários das oficinas ferroviárias de 356 Milles e moradores de bairros vizinhos; tornou-se rival do Ariba desde os primeiros torneios."
+      "origin": "Fundada por funcionários das oficinas ferroviárias de 356 Milles e moradores de bairros vizinhos; tornou-se rival do Ariba desde os primeiros torneios.",
+      "stadium": {
+        "name": "Arena da Oficina",
+        "city": "356 Milles",
+        "capacity": 42000
+      }
     },
     {
       "name": "Brilhante FC",
@@ -82,7 +92,12 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "founded": 1991,
       "foundedProvisional": false,
-      "origin": "Operários das fábricas de Leopoldina organizaram o clube para representar seus bairros industriais."
+      "origin": "Operários das fábricas de Leopoldina organizaram o clube para representar seus bairros industriais.",
+      "stadium": {
+        "name": "Estádio das Chaminés",
+        "city": "Leopoldina",
+        "capacity": 44000
+      }
     },
     {
       "name": "FC Salvador",
@@ -110,7 +125,12 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "founded": 1991,
       "foundedProvisional": false,
-      "origin": "Surgiu de associações de comerciantes e trabalhadores de Leopoldina que buscavam uma representação esportiva própria."
+      "origin": "Surgiu de associações de comerciantes e trabalhadores de Leopoldina que buscavam uma representação esportiva própria.",
+      "stadium": {
+        "name": "Estádio do Comércio",
+        "city": "Leopoldina",
+        "capacity": 39000
+      }
     },
     {
       "name": "Misto EC",
@@ -138,7 +158,12 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "founded": 1990,
       "foundedProvisional": false,
-      "origin": "Nasceu da união de equipes recreativas de trabalhadores dos hotéis e serviços de Wegas."
+      "origin": "Nasceu da união de equipes recreativas de trabalhadores dos hotéis e serviços de Wegas.",
+      "stadium": {
+        "name": "Estádio Mar Estreito",
+        "city": "Wegas",
+        "capacity": 38000
+      }
     },
     {
       "name": "Universidade de Wegas",
@@ -166,7 +191,12 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "founded": 1996,
       "foundedProvisional": false,
-      "origin": "Fundado por estudantes e funcionários da comunidade universitária de Wegas."
+      "origin": "Fundado por estudantes e funcionários da comunidade universitária de Wegas.",
+      "stadium": {
+        "name": "Estádio Universitário",
+        "city": "Wegas",
+        "capacity": 24000
+      }
     },
     {
       "name": "Novotining",
@@ -194,7 +224,12 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "founded": 1994,
       "foundedProvisional": false,
-      "origin": "Formado por jovens de bairros em expansão de Wegas, em torno de campos comunitários."
+      "origin": "Formado por jovens de bairros em expansão de Wegas, em torno de campos comunitários.",
+      "stadium": {
+        "name": "Arena das Luzes",
+        "city": "Wegas",
+        "capacity": 30000
+      }
     },
     {
       "name": "Águia FC",
@@ -222,7 +257,12 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "founded": 1992,
       "foundedProvisional": false,
-      "origin": "Nasceu entre trabalhadores portuários e moradores dos bairros de Nova Milles, adotando a águia como símbolo."
+      "origin": "Nasceu entre trabalhadores portuários e moradores dos bairros de Nova Milles, adotando a águia como símbolo.",
+      "stadium": {
+        "name": "Estádio da Águia",
+        "city": "Nova Milles",
+        "capacity": 41000
+      }
     },
     {
       "name": "Milles United",
@@ -250,7 +290,12 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "founded": 1993,
       "foundedProvisional": false,
-      "origin": "Reuniu equipes amadoras de diferentes bairros e trabalhadores do porto de Nova Milles."
+      "origin": "Reuniu equipes amadoras de diferentes bairros e trabalhadores do porto de Nova Milles.",
+      "stadium": {
+        "name": "Arena do Cais",
+        "city": "Nova Milles",
+        "capacity": 26000
+      }
     },
     {
       "name": "Atlético Nova Milles",
@@ -278,7 +323,12 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "founded": 1995,
       "foundedProvisional": false,
-      "origin": "Surgiu de associações esportivas dos bairros de expansão de Nova Milles, com apoio de comerciantes locais."
+      "origin": "Surgiu de associações esportivas dos bairros de expansão de Nova Milles, com apoio de comerciantes locais.",
+      "stadium": {
+        "name": "Estádio Nova Aurora",
+        "city": "Nova Milles",
+        "capacity": 42000
+      }
     },
     {
       "name": "Cruzeiro do Sul FC",
@@ -306,7 +356,12 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "founded": 1997,
       "foundedProvisional": false,
-      "origin": "Fundado por trabalhadores do porto de Extremancia e famílias ligadas à navegação no Mar de Lombonia."
+      "origin": "Fundado por trabalhadores do porto de Extremancia e famílias ligadas à navegação no Mar de Lombonia.",
+      "stadium": {
+        "name": "Estádio da Cruz do Sul",
+        "city": "Extremancia",
+        "capacity": 35000
+      }
     },
     {
       "name": "FC Asteca",
@@ -334,7 +389,12 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "founded": 1998,
       "foundedProvisional": false,
-      "origin": "Nasceu de uma associação recreativa dos bairros orientais de Extremancia."
+      "origin": "Nasceu de uma associação recreativa dos bairros orientais de Extremancia.",
+      "stadium": {
+        "name": "Arena do Sol",
+        "city": "Extremancia",
+        "capacity": 23000
+      }
     },
     {
       "name": "356 Milles FC",
@@ -362,7 +422,12 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "founded": 1990,
       "foundedProvisional": false,
-      "origin": "Organizado por moradores e funcionários dos serviços urbanos de 356 Milles para representar a cidade."
+      "origin": "Organizado por moradores e funcionários dos serviços urbanos de 356 Milles para representar a cidade.",
+      "stadium": {
+        "name": "Estádio Municipal 356",
+        "city": "356 Milles",
+        "capacity": 28000
+      }
     },
     {
       "name": "Roial FC",
@@ -390,7 +455,12 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "founded": 1990,
       "foundedProvisional": false,
-      "origin": "Fundado por metalúrgicos de Roial e equipes de fábricas da cidade."
+      "origin": "Fundado por metalúrgicos de Roial e equipes de fábricas da cidade.",
+      "stadium": {
+        "name": "Estádio dos Metalúrgicos",
+        "city": "Roial",
+        "capacity": 34000
+      }
     },
     {
       "name": "União FC",
@@ -418,7 +488,12 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "founded": 1992,
       "foundedProvisional": false,
-      "origin": "Reuniu equipes de oficinas e bairros operários de Roial."
+      "origin": "Reuniu equipes de oficinas e bairros operários de Roial.",
+      "stadium": {
+        "name": "Estádio da União",
+        "city": "Roial",
+        "capacity": 23000
+      }
     },
     {
       "name": "Polis EC",
@@ -446,7 +521,12 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "founded": 1994,
       "foundedProvisional": false,
-      "origin": "Nasceu de uma associação esportiva de trabalhadores dos serviços municipais de Roial."
+      "origin": "Nasceu de uma associação esportiva de trabalhadores dos serviços municipais de Roial.",
+      "stadium": {
+        "name": "Estádio Cívico",
+        "city": "Roial",
+        "capacity": 18000
+      }
     },
     {
       "name": "Ihfarilse FC",
@@ -474,7 +554,12 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "founded": 1995,
       "foundedProvisional": false,
-      "origin": "Organizado por estudantes, profissionais e moradores de Ihfarilse, em torno da expansão urbana e universitária."
+      "origin": "Organizado por estudantes, profissionais e moradores de Ihfarilse, em torno da expansão urbana e universitária.",
+      "stadium": {
+        "name": "Estádio do Vale",
+        "city": "Ihfarilse",
+        "capacity": 34000
+      }
     },
     {
       "name": "Isnymelha FC",
@@ -502,7 +587,12 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "founded": 1996,
       "foundedProvisional": false,
-      "origin": "Surgiu de associações culturais e comerciais de Isnymelha."
+      "origin": "Surgiu de associações culturais e comerciais de Isnymelha.",
+      "stadium": {
+        "name": "Arena Cultural",
+        "city": "Isnymelha",
+        "capacity": 32000
+      }
     },
     {
       "name": "Gavião FC",
@@ -530,7 +620,12 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "founded": 1993,
       "foundedProvisional": false,
-      "origin": "Fundado por trabalhadores dos transportes e moradores da Cidade de Chisiague."
+      "origin": "Fundado por trabalhadores dos transportes e moradores da Cidade de Chisiague.",
+      "stadium": {
+        "name": "Estádio do Gavião",
+        "city": "Cidade de Chisiague",
+        "capacity": 28000
+      }
     },
     {
       "name": "Sports Bergen",
@@ -558,7 +653,12 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "founded": 1994,
       "foundedProvisional": false,
-      "origin": "Nasceu de clubes recreativos de comerciantes e trabalhadores da indústria leve de Bergen."
+      "origin": "Nasceu de clubes recreativos de comerciantes e trabalhadores da indústria leve de Bergen.",
+      "stadium": {
+        "name": "Estádio das Colinas",
+        "city": "Bergen",
+        "capacity": 27000
+      }
     },
     {
       "name": "Havaianas Topper",
@@ -586,7 +686,12 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "founded": 1990,
       "foundedProvisional": false,
-      "origin": "Organizado por funcionários do comércio e oficinas de Milles, em torno de um time recreativo de bairro."
+      "origin": "Organizado por funcionários do comércio e oficinas de Milles, em torno de um time recreativo de bairro.",
+      "stadium": {
+        "name": "Estádio das Palmeiras",
+        "city": "Milles",
+        "capacity": 22000
+      }
     },
     {
       "name": "Atlantico FC",
@@ -614,7 +719,12 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "founded": 1995,
       "foundedProvisional": false,
-      "origin": "Fundado por trabalhadores do porto e moradores dos bairros costeiros de Atlante."
+      "origin": "Fundado por trabalhadores do porto e moradores dos bairros costeiros de Atlante.",
+      "stadium": {
+        "name": "Estádio da Praia",
+        "city": "Atlante",
+        "capacity": 30000
+      }
     },
     {
       "name": "Racia United",
@@ -642,7 +752,12 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "founded": 1998,
       "foundedProvisional": false,
-      "origin": "Reuniu equipes comunitárias de Ihfarilse, com apoio de pequenos negócios locais."
+      "origin": "Reuniu equipes comunitárias de Ihfarilse, com apoio de pequenos negócios locais.",
+      "stadium": {
+        "name": "Arena Verde",
+        "city": "Ihfarilse",
+        "capacity": 19000
+      }
     },
     {
       "name": "Trogu FC",
@@ -670,7 +785,12 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "founded": 1997,
       "foundedProvisional": false,
-      "origin": "Nasceu de equipes recreativas ligadas à indústria leve de Trogu."
+      "origin": "Nasceu de equipes recreativas ligadas à indústria leve de Trogu.",
+      "stadium": {
+        "name": "Estádio das Fábricas",
+        "city": "Trogu",
+        "capacity": 17000
+      }
     },
     {
       "name": "Juu Daixo FC",
@@ -698,7 +818,12 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "founded": 1999,
       "foundedProvisional": false,
-      "origin": "Fundado por comerciantes e moradores dos bairros de Juu Daixo."
+      "origin": "Fundado por comerciantes e moradores dos bairros de Juu Daixo.",
+      "stadium": {
+        "name": "Estádio do Mercado",
+        "city": "Juu Daixo",
+        "capacity": 14000
+      }
     },
     {
       "name": "Xeo Taoju FC",
@@ -726,7 +851,12 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "founded": 2000,
       "foundedProvisional": false,
-      "origin": "Surgiu de equipes de trabalhadores e moradores do vale do Taoju."
+      "origin": "Surgiu de equipes de trabalhadores e moradores do vale do Taoju.",
+      "stadium": {
+        "name": "Arena Taoju",
+        "city": "Xeo Taoju",
+        "capacity": 18000
+      }
     },
     {
       "name": "Leopoldina FC",
@@ -754,7 +884,12 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "founded": 1999,
       "foundedProvisional": false,
-      "origin": "Organizado por jovens de bairros industriais de Leopoldina."
+      "origin": "Organizado por jovens de bairros industriais de Leopoldina.",
+      "stadium": {
+        "name": "Estádio Operário",
+        "city": "Leopoldina",
+        "capacity": 16000
+      }
     },
     {
       "name": "Saba",
@@ -782,7 +917,12 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "founded": 1990,
       "foundedProvisional": false,
-      "origin": "Nasceu de uma associação de moradores dos bairros tradicionais de Milles."
+      "origin": "Nasceu de uma associação de moradores dos bairros tradicionais de Milles.",
+      "stadium": {
+        "name": "Estádio do Bairro Antigo",
+        "city": "Milles",
+        "capacity": 21000
+      }
     },
     {
       "name": "Issis",
@@ -810,7 +950,12 @@ window.VIRTUDE_CONTEMPORANEA = {
       ],
       "founded": 1990,
       "foundedProvisional": false,
-      "origin": "Fundado por trabalhadores de oficinas e moradores do centro histórico de Milles."
+      "origin": "Fundado por trabalhadores de oficinas e moradores do centro histórico de Milles.",
+      "stadium": {
+        "name": "Estádio Cinzento",
+        "city": "Milles",
+        "capacity": 19000
+      }
     },
     {
       "name": "Avestruz FC",
@@ -839,7 +984,12 @@ window.VIRTUDE_CONTEMPORANEA = {
         "#224e9c"
       ],
       "regional": true,
-      "origin": "Formado por trabalhadores de cooperativas agroindustriais de Campo Dourado."
+      "origin": "Formado por trabalhadores de cooperativas agroindustriais de Campo Dourado.",
+      "stadium": {
+        "name": "Estádio Campo Dourado",
+        "city": "Campo Dourado",
+        "capacity": 12000
+      }
     },
     {
       "name": "Ema FC",
@@ -868,7 +1018,12 @@ window.VIRTUDE_CONTEMPORANEA = {
         "#151515"
       ],
       "regional": true,
-      "origin": "Nasceu entre equipes de cooperativas e bairros de Santa Ema."
+      "origin": "Nasceu entre equipes de cooperativas e bairros de Santa Ema.",
+      "stadium": {
+        "name": "Estádio das Cooperativas",
+        "city": "Santa Ema",
+        "capacity": 11000
+      }
     },
     {
       "name": "Soccer Uniõn",
@@ -897,7 +1052,12 @@ window.VIRTUDE_CONTEMPORANEA = {
         "#c32533"
       ],
       "regional": true,
-      "origin": "Reuniu trabalhadores portuários e equipes comunitárias de Porto União."
+      "origin": "Reuniu trabalhadores portuários e equipes comunitárias de Porto União.",
+      "stadium": {
+        "name": "Arena Porto União",
+        "city": "Porto União",
+        "capacity": 13000
+      }
     },
     {
       "name": "Stars",
@@ -926,7 +1086,12 @@ window.VIRTUDE_CONTEMPORANEA = {
         "#c32533"
       ],
       "regional": true,
-      "origin": "Fundado por moradores e funcionários dos serviços locais de Estrela do Norte."
+      "origin": "Fundado por moradores e funcionários dos serviços locais de Estrela do Norte.",
+      "stadium": {
+        "name": "Estádio da Estrela",
+        "city": "Estrela do Norte",
+        "capacity": 12000
+      }
     },
     {
       "name": "Besouros Solitários",
@@ -955,7 +1120,12 @@ window.VIRTUDE_CONTEMPORANEA = {
         "#fff"
       ],
       "regional": true,
-      "origin": "Nasceu de um grupo recreativo de trabalhadores das oficinas de Vale do Ferro."
+      "origin": "Nasceu de um grupo recreativo de trabalhadores das oficinas de Vale do Ferro.",
+      "stadium": {
+        "name": "Estádio Vale do Ferro",
+        "city": "Vale do Ferro",
+        "capacity": 10000
+      }
     },
     {
       "name": "Extremancia FC",
@@ -984,7 +1154,12 @@ window.VIRTUDE_CONTEMPORANEA = {
         "#fff"
       ],
       "regional": true,
-      "origin": "Organizado por moradores de bairros portuários de Extremancia."
+      "origin": "Organizado por moradores de bairros portuários de Extremancia.",
+      "stadium": {
+        "name": "Arena Lombonia",
+        "city": "Extremancia",
+        "capacity": 18000
+      }
     },
     {
       "name": "Samarith FC",
@@ -1013,7 +1188,12 @@ window.VIRTUDE_CONTEMPORANEA = {
         "#151515"
       ],
       "regional": true,
-      "origin": "Fundado por comerciantes e moradores de Samarith, ligados à vida urbana do vale."
+      "origin": "Fundado por comerciantes e moradores de Samarith, ligados à vida urbana do vale.",
+      "stadium": {
+        "name": "Estádio das Duas Margens",
+        "city": "Samarith",
+        "capacity": 19000
+      }
     },
     {
       "name": "Tatu",
@@ -1042,7 +1222,12 @@ window.VIRTUDE_CONTEMPORANEA = {
         "#fff"
       ],
       "regional": true,
-      "origin": "Nasceu entre trabalhadores agrícolas e rodoviários de Terra Vermelha."
+      "origin": "Nasceu entre trabalhadores agrícolas e rodoviários de Terra Vermelha.",
+      "stadium": {
+        "name": "Estádio Terra Vermelha",
+        "city": "Terra Vermelha",
+        "capacity": 10000
+      }
     },
     {
       "name": "Urubu",
@@ -1071,7 +1256,12 @@ window.VIRTUDE_CONTEMPORANEA = {
         "#151515"
       ],
       "regional": true,
-      "origin": "Formado por operários e moradores dos bairros industriais de Vila Cinzenta."
+      "origin": "Formado por operários e moradores dos bairros industriais de Vila Cinzenta.",
+      "stadium": {
+        "name": "Estádio Vila Cinzenta",
+        "city": "Vila Cinzenta",
+        "capacity": 11000
+      }
     },
     {
       "name": "Porco Espinho",
@@ -1100,7 +1290,12 @@ window.VIRTUDE_CONTEMPORANEA = {
         "#fff"
       ],
       "regional": true,
-      "origin": "Organizado por trabalhadores do setor madeireiro e moradores de Pinhal Verde."
+      "origin": "Organizado por trabalhadores do setor madeireiro e moradores de Pinhal Verde.",
+      "stadium": {
+        "name": "Estádio do Pinhal",
+        "city": "Pinhal Verde",
+        "capacity": 10000
+      }
     },
     {
       "name": "Airport City",
@@ -1129,7 +1324,12 @@ window.VIRTUDE_CONTEMPORANEA = {
         "#c32533"
       ],
       "regional": true,
-      "origin": "Nasceu de equipes recreativas dos trabalhadores do aeroporto e serviços logísticos de Airport City."
+      "origin": "Nasceu de equipes recreativas dos trabalhadores do aeroporto e serviços logísticos de Airport City.",
+      "stadium": {
+        "name": "Arena das Pistas",
+        "city": "Airport City",
+        "capacity": 22000
+      }
     }
   ],
   "seasons": [
