@@ -1,0 +1,17 @@
+/* Editorial contemporâneo — shared visual layer */
+:root{--vc-ink:#233746;--vc-muted:#526e78;--vc-paper:#f0ede4;--vc-line:#d8dfdc;--vc-accent:#39766c}
+.vc-figure{margin:0 0 12px;background:var(--vc-paper);border:1px solid var(--vc-line);border-radius:7px;overflow:hidden;text-align:left}
+.vc-figure img,.vc-figure svg{display:block;width:100%;height:auto}
+.vc-figure figcaption{padding:7px 10px;font-size:11px;color:var(--vc-muted);line-height:1.4}
+.vc-players,.vc-officials,.vc-referees,.vc-journalists,.vc-media{max-width:300px;margin-inline:auto}
+.vc-figure a{color:inherit}
+.city>.vc-figure{margin:-20px -20px 15px;border-radius:0;border:0}
+.player-index .vc-figure{max-width:145px;margin:0 auto 8px}
+.player-index .vc-figure figcaption{display:none}
+.wiki-article .classic-grid .vc-figure{height:100%;margin:0}
+.wiki-article .wiki-intro{line-height:1.65}
+.wiki-article .wiki-title{color:var(--vc-ink)}
+.wiki-article .wiki-infobox{border-color:var(--vc-line)}
+.wiki-article .wiki-infobox .vc-figure{margin:0}
+.wiki-article .wiki-body section{scroll-margin-top:20px}
+@media(max-width:600px){.vc-figure figcaption{font-size:10px}}
