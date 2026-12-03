@@ -2456,6 +2456,873 @@ window.VIRTUDE_CONTEMPORANEA = {
         "city": "Isnymelha",
         "capacity": 23000
       }
+    },
+    {
+      "name": "Rio Azul",
+      "key": "Rio Azul",
+      "city": "Rio Azul",
+      "founded": 1993,
+      "foundedProvisional": false,
+      "home": [
+        "solid",
+        "#2459a8",
+        "",
+        "#fff",
+        "#2459a8"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#2459a8"
+      ],
+      "badge": [
+        "round",
+        "RIO AZUL",
+        "wave",
+        "#fff"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "regionalExpansionStage2": true,
+      "origin": "Nasceu de uma associação recreativa de moradores das margens do rio e pequenos comerciantes locais.",
+      "stadium": {
+        "name": "Estádio das Águas",
+        "city": "Rio Azul",
+        "capacity": 16000
+      }
+    },
+    {
+      "name": "Internacional",
+      "key": "Internacional",
+      "city": "Telvim",
+      "founded": 1992,
+      "foundedProvisional": false,
+      "home": [
+        "solid",
+        "#c32533",
+        "",
+        "#fff",
+        "#c32533"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#c32533"
+      ],
+      "badge": [
+        "round",
+        "INTERNACIONAL",
+        "star",
+        "#fff"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "regionalExpansionStage2": true,
+      "origin": "Fundado por comerciantes e trabalhadores dos serviços de Telvim, reunindo equipes de diferentes bairros.",
+      "stadium": {
+        "name": "Estádio do Encontro",
+        "city": "Telvim",
+        "capacity": 24000
+      }
+    },
+    {
+      "name": "Independente",
+      "key": "Independente",
+      "city": "Bangola",
+      "founded": 1994,
+      "foundedProvisional": false,
+      "home": [
+        "horizontal",
+        "#fff",
+        "#c32533",
+        "#151515",
+        "#fff"
+      ],
+      "away": [
+        "solid",
+        "#17294e",
+        "",
+        "#fff",
+        "#17294e"
+      ],
+      "badge": [
+        "shield",
+        "INDEPENDENTE",
+        "star",
+        "#c32533"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "regionalExpansionStage2": true,
+      "origin": "Surgiu de uma associação esportiva autônoma de moradores e trabalhadores de Bangola, sem vínculo com empresas locais.",
+      "stadium": {
+        "name": "Estádio da Liberdade",
+        "city": "Bangola",
+        "capacity": 17000
+      }
+    },
+    {
+      "name": "Cávia FC",
+      "key": "Cávia FC",
+      "city": "Cidade de Cávia",
+      "founded": 1990,
+      "foundedProvisional": false,
+      "home": [
+        "solid",
+        "#17294e",
+        "",
+        "#fff",
+        "#17294e"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#17294e"
+      ],
+      "badge": [
+        "shield",
+        "CÁVIA FC",
+        "tower",
+        "#fff"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "regionalExpansionStage2": true,
+      "origin": "Organizado por associações esportivas da capital, com apoio de comerciantes e funcionários dos serviços públicos.",
+      "stadium": {
+        "name": "Estádio Cívico de Cávia",
+        "city": "Cidade de Cávia",
+        "capacity": 30000
+      },
+      "fullName": "Cávia Futebol Clube"
+    },
+    {
+      "name": "Praiense",
+      "key": "Praiense",
+      "city": "Porto Cávia",
+      "founded": 1992,
+      "foundedProvisional": false,
+      "home": [
+        "solid",
+        "#f4cf22",
+        "",
+        "#2459a8",
+        "#f4cf22"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#f4cf22"
+      ],
+      "badge": [
+        "round",
+        "PRAIENSE",
+        "sun",
+        "#2459a8"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "regionalExpansionStage2": true,
+      "origin": "Nasceu das partidas recreativas de trabalhadores portuários e moradores dos bairros costeiros.",
+      "stadium": {
+        "name": "Estádio da Maré",
+        "city": "Porto Cávia",
+        "capacity": 18000
+      }
+    },
+    {
+      "name": "Pinheiros",
+      "key": "Pinheiros",
+      "city": "Juu Daixo",
+      "founded": 1995,
+      "foundedProvisional": false,
+      "home": [
+        "solid",
+        "#286643",
+        "",
+        "#fff",
+        "#286643"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#286643"
+      ],
+      "badge": [
+        "shield",
+        "PINHEIROS",
+        "pine",
+        "#fff"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "regionalExpansionStage2": true,
+      "origin": "Criado por associações comunitárias de Juu Daixo que organizavam torneios em campos de bairro.",
+      "stadium": {
+        "name": "Estádio dos Pinheiros",
+        "city": "Juu Daixo",
+        "capacity": 14000
+      }
+    },
+    {
+      "name": "Lobos Unidos",
+      "key": "Lobos Unidos",
+      "city": "Trogu",
+      "founded": 1994,
+      "foundedProvisional": false,
+      "home": [
+        "solid",
+        "#555d65",
+        "",
+        "#151515",
+        "#555d65"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#555d65"
+      ],
+      "badge": [
+        "point",
+        "LOBOS UNIDOS",
+        "wolf",
+        "#fff"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "regionalExpansionStage2": true,
+      "origin": "Reuniu equipes de trabalhadores das indústrias leves e oficinas de Trogu; o lobo simboliza a união dos bairros.",
+      "stadium": {
+        "name": "Arena da Alcateia",
+        "city": "Trogu",
+        "capacity": 19000
+      }
+    },
+    {
+      "name": "Naval",
+      "key": "Naval",
+      "city": "Cidade de Heria",
+      "founded": 1991,
+      "foundedProvisional": false,
+      "home": [
+        "solid",
+        "#17294e",
+        "",
+        "#fff",
+        "#17294e"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#17294e"
+      ],
+      "badge": [
+        "round",
+        "NAVAL",
+        "anchor",
+        "#fff"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "regionalExpansionStage2": true,
+      "origin": "Fundado por uma associação esportiva de funcionários de serviços e transportes; adotou símbolos marítimos em homenagem às equipes recreativas que inspiraram sua criação.",
+      "stadium": {
+        "name": "Estádio da Âncora",
+        "city": "Cidade de Heria",
+        "capacity": 23000
+      }
+    },
+    {
+      "name": "Anta FC",
+      "key": "Anta FC",
+      "city": "Campo Dourado",
+      "founded": 1994,
+      "foundedProvisional": false,
+      "home": [
+        "solid",
+        "#81502f",
+        "",
+        "#fff",
+        "#81502f"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#81502f"
+      ],
+      "badge": [
+        "shield",
+        "ANTA FC",
+        "tapir",
+        "#fff"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "regionalExpansionStage2": true,
+      "origin": "Nasceu de trabalhadores de cooperativas agrícolas e moradores das áreas rurais próximas de Campo Dourado.",
+      "stadium": {
+        "name": "Estádio da Várzea",
+        "city": "Campo Dourado",
+        "capacity": 13000
+      },
+      "fullName": "Anta Futebol Clube"
+    },
+    {
+      "name": "Acadêmica",
+      "key": "Acadêmica",
+      "city": "Cidade de Nobilith",
+      "founded": 1991,
+      "foundedProvisional": false,
+      "home": [
+        "stripes",
+        "#20824c",
+        "#151515",
+        "#151515",
+        "#20824c"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#20824c"
+      ],
+      "badge": [
+        "round",
+        "ACADÊMICA",
+        "book",
+        "#151515"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "regionalExpansionStage2": true,
+      "origin": "Fundada por estudantes e funcionários de instituições de ensino da capital, aberta posteriormente aos moradores dos bairros próximos.",
+      "stadium": {
+        "name": "Estádio dos Estudantes",
+        "city": "Cidade de Nobilith",
+        "capacity": 22000
+      }
+    },
+    {
+      "name": "Aurora Nobilith",
+      "key": "Aurora Nobilith",
+      "city": "Altos de Nobilith",
+      "founded": 1993,
+      "foundedProvisional": false,
+      "home": [
+        "solid",
+        "#82c8ef",
+        "",
+        "#fff",
+        "#82c8ef"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#82c8ef"
+      ],
+      "badge": [
+        "shield",
+        "AURORA",
+        "sun",
+        "#17294e"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "regionalExpansionStage2": true,
+      "origin": "Organizada por moradores dos novos bairros de Altos de Nobilith, com o nome associado ao crescimento da cidade.",
+      "stadium": {
+        "name": "Estádio da Alvorada",
+        "city": "Altos de Nobilith",
+        "capacity": 16000
+      }
+    },
+    {
+      "name": "Real Nobilith",
+      "key": "Real Nobilith",
+      "city": "Estrela do Norte",
+      "founded": 1995,
+      "foundedProvisional": false,
+      "home": [
+        "solid",
+        "#79263e",
+        "",
+        "#151515",
+        "#79263e"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#79263e"
+      ],
+      "badge": [
+        "point",
+        "REAL NOBILITH",
+        "crown",
+        "#d5b92c"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "regionalExpansionStage2": true,
+      "origin": "Surgiu de associações recreativas de comerciantes e famílias locais; o nome homenageia a memória histórica do antigo reino, sem patronato monárquico contemporâneo.",
+      "stadium": {
+        "name": "Estádio da Coroa",
+        "city": "Estrela do Norte",
+        "capacity": 21000
+      }
+    },
+    {
+      "name": "Imperial Endor",
+      "key": "Imperial Endor",
+      "city": "Vaelen Endor",
+      "founded": 1990,
+      "foundedProvisional": false,
+      "home": [
+        "stripes",
+        "#783d99",
+        "#d5b92c",
+        "#783d99",
+        "#783d99"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#783d99"
+      ],
+      "badge": [
+        "shield",
+        "IMPERIAL",
+        "crown",
+        "#d5b92c"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "regionalExpansionStage2": true,
+      "origin": "Fundado por moradores e associações culturais da antiga capital imperial, adotou a memória monumental de Vaelen Endor como identidade esportiva.",
+      "stadium": {
+        "name": "Estádio do Palácio Antigo",
+        "city": "Vaelen Endor",
+        "capacity": 42000
+      }
+    },
+    {
+      "name": "Pinheiros do Vale",
+      "key": "Pinheiros do Vale",
+      "city": "Pinhal Verde",
+      "founded": 1993,
+      "foundedProvisional": false,
+      "home": [
+        "solid",
+        "#286643",
+        "",
+        "#151515",
+        "#286643"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#286643"
+      ],
+      "badge": [
+        "round",
+        "PINHEIROS VALE",
+        "pine",
+        "#fff"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "regionalExpansionStage2": true,
+      "origin": "Criado por trabalhadores do setor madeireiro e associações de moradores do vale, com forte identidade comunitária.",
+      "stadium": {
+        "name": "Estádio das Araucárias",
+        "city": "Pinhal Verde",
+        "capacity": 15000
+      }
+    },
+    {
+      "name": "Monte Endor",
+      "key": "Monte Endor",
+      "city": "Orther",
+      "founded": 1994,
+      "foundedProvisional": false,
+      "home": [
+        "stripes",
+        "#151515",
+        "#92979d",
+        "#151515",
+        "#92979d"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#151515"
+      ],
+      "badge": [
+        "point",
+        "MONTE ENDOR",
+        "mountain",
+        "#fff"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "regionalExpansionStage2": true,
+      "origin": "Nasceu de equipes recreativas dos bairros de Orther, próximas de Vaelen Endor; o monte é símbolo da paisagem e da identidade local.",
+      "stadium": {
+        "name": "Estádio das Encostas",
+        "city": "Orther",
+        "capacity": 17000
+      }
+    },
+    {
+      "name": "Naval Jacomb",
+      "key": "Naval Jacomb",
+      "city": "Cidade de Jacomb",
+      "founded": 1991,
+      "foundedProvisional": false,
+      "home": [
+        "solid",
+        "#17294e",
+        "",
+        "#fff",
+        "#17294e"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#17294e"
+      ],
+      "badge": [
+        "shield",
+        "NAVAL JACOMB",
+        "anchor",
+        "#fff"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "regionalExpansionStage2": true,
+      "origin": "Fundado por trabalhadores dos transportes e serviços ligados à circulação de mercadorias da capital.",
+      "stadium": {
+        "name": "Estádio dos Canais",
+        "city": "Cidade de Jacomb",
+        "capacity": 25000
+      }
+    },
+    {
+      "name": "Jacombense",
+      "key": "Jacombense",
+      "city": "Porto União",
+      "founded": 1993,
+      "foundedProvisional": false,
+      "home": [
+        "stripes",
+        "#20824c",
+        "#fff",
+        "#fff",
+        "#20824c"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#20824c"
+      ],
+      "badge": [
+        "round",
+        "JACOMBENSE",
+        "wave",
+        "#20824c"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "regionalExpansionStage2": true,
+      "origin": "Surgiu de uma associação de moradores e trabalhadores portuários, rivalizando localmente com equipes de Porto União.",
+      "stadium": {
+        "name": "Estádio do Porto Velho",
+        "city": "Porto União",
+        "capacity": 18000
+      }
+    },
+    {
+      "name": "Operário do Canal",
+      "key": "Operário do Canal",
+      "city": "Ponta da Onça",
+      "founded": 1995,
+      "foundedProvisional": false,
+      "home": [
+        "solid",
+        "#ed8424",
+        "",
+        "#151515",
+        "#ed8424"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#ed8424"
+      ],
+      "badge": [
+        "shield",
+        "OPERÁRIO",
+        "gear",
+        "#151515"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "regionalExpansionStage2": true,
+      "origin": "Organizado por trabalhadores de oficinas e serviços de transporte de Ponta da Onça.",
+      "stadium": {
+        "name": "Estádio dos Trabalhadores",
+        "city": "Ponta da Onça",
+        "capacity": 16000
+      }
+    },
+    {
+      "name": "Indústria",
+      "key": "Indústria",
+      "city": "Vale do Ferro",
+      "founded": 1990,
+      "foundedProvisional": false,
+      "home": [
+        "solid",
+        "#555d65",
+        "",
+        "#151515",
+        "#555d65"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#555d65"
+      ],
+      "badge": [
+        "shield",
+        "INDÚSTRIA",
+        "gear",
+        "#fff"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "regionalExpansionStage2": true,
+      "origin": "Fundado por trabalhadores das oficinas metalúrgicas de Vale do Ferro, com financiamento inicial de contribuições dos próprios associados.",
+      "stadium": {
+        "name": "Estádio das Oficinas",
+        "city": "Vale do Ferro",
+        "capacity": 26000
+      }
+    },
+    {
+      "name": "Lobos de Bergen",
+      "key": "Lobos de Bergen",
+      "city": "Bergen",
+      "founded": 1992,
+      "foundedProvisional": false,
+      "home": [
+        "solid",
+        "#17294e",
+        "",
+        "#fff",
+        "#17294e"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#17294e"
+      ],
+      "badge": [
+        "round",
+        "LOBOS BERGEN",
+        "wolf",
+        "#fff"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "regionalExpansionStage2": true,
+      "origin": "Reuniu equipes amadoras dos bairros de Bergen; o lobo foi escolhido como símbolo de pertencimento e resistência.",
+      "stadium": {
+        "name": "Arena dos Lobos",
+        "city": "Bergen",
+        "capacity": 25000
+      }
+    },
+    {
+      "name": "Colinas FC",
+      "key": "Colinas FC",
+      "city": "Bergen",
+      "founded": 1994,
+      "foundedProvisional": false,
+      "home": [
+        "solid",
+        "#63794b",
+        "",
+        "#fff",
+        "#63794b"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#63794b"
+      ],
+      "badge": [
+        "point",
+        "COLINAS FC",
+        "mountain",
+        "#fff"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "regionalExpansionStage2": true,
+      "origin": "Fundado por moradores de bairros afastados do centro de Bergen, a partir de torneios comunitários.",
+      "stadium": {
+        "name": "Estádio das Colinas Verdes",
+        "city": "Bergen",
+        "capacity": 19000
+      },
+      "fullName": "Colinas Futebol Clube"
+    },
+    {
+      "name": "Metalúrgica",
+      "key": "Metalúrgica",
+      "city": "Vale do Ferro",
+      "founded": 1995,
+      "foundedProvisional": false,
+      "home": [
+        "solid",
+        "#8e2635",
+        "",
+        "#151515",
+        "#8e2635"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#8e2635"
+      ],
+      "badge": [
+        "round",
+        "METALÚRGICA",
+        "gear",
+        "#fff"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "regionalExpansionStage2": true,
+      "origin": "Surgiu de equipes recreativas de trabalhadores das fundições de Vale do Ferro, desenvolvendo rivalidade com a Indústria.",
+      "stadium": {
+        "name": "Arena da Fundição",
+        "city": "Vale do Ferro",
+        "capacity": 22000
+      }
+    },
+    {
+      "name": "Chisiague Athletic",
+      "key": "Chisiague Athletic",
+      "city": "Cidade de Chisiague",
+      "founded": 1991,
+      "foundedProvisional": false,
+      "home": [
+        "solid",
+        "#2459a8",
+        "",
+        "#fff",
+        "#2459a8"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#2459a8"
+      ],
+      "badge": [
+        "round",
+        "CHISIAGUE ATH.",
+        "eagle",
+        "#fff"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "regionalExpansionStage2": true,
+      "origin": "Fundado por uma associação de atletismo e desportos da capital, que posteriormente passou a manter uma equipe de futebol.",
+      "stadium": {
+        "name": "Arena dos Atletas de Chisiague",
+        "city": "Cidade de Chisiague",
+        "capacity": 26000
+      }
+    },
+    {
+      "name": "Operário Chisiague",
+      "key": "Operário Chisiague",
+      "city": "Terra Vermelha",
+      "founded": 1994,
+      "foundedProvisional": false,
+      "home": [
+        "solid",
+        "#c32533",
+        "",
+        "#151515",
+        "#c32533"
+      ],
+      "away": [
+        "solid",
+        "#fff",
+        "",
+        "#fff",
+        "#c32533"
+      ],
+      "badge": [
+        "shield",
+        "OPERÁRIO CHIS.",
+        "gear",
+        "#151515"
+      ],
+      "regional": true,
+      "regionalExpansion": true,
+      "regionalExpansionStage2": true,
+      "origin": "Criado por trabalhadores agrícolas, rodoviários e moradores de Terra Vermelha, com origem em partidas de fim de semana.",
+      "stadium": {
+        "name": "Estádio da Terra",
+        "city": "Terra Vermelha",
+        "capacity": 18000
+      }
     }
   ],
   "seasons": [
@@ -3546,6 +4413,39 @@ window.VIRTUDE_CONTEMPORANEA = {
         "seed": 42
       },
       "regional": true
+    },
+    {
+      "name": "Rio Azul",
+      "republic": "Rácia",
+      "population": null,
+      "description": "Cidade ribeirinha do interior, próxima de Valada.",
+      "visual": {
+        "type": "river",
+        "seed": 43
+      },
+      "regional": true
+    },
+    {
+      "name": "Cidade de Cávia",
+      "republic": "Cávia",
+      "population": null,
+      "description": "Centro administrativo e comercial da república; capital contemporânea proposta.",
+      "visual": {
+        "type": "civic",
+        "seed": 44
+      },
+      "regional": true
+    },
+    {
+      "name": "Porto Cávia",
+      "republic": "Cávia",
+      "population": null,
+      "description": "Porto regional próximo da Cidade de Cávia.",
+      "visual": {
+        "type": "port",
+        "seed": 45
+      },
+      "regional": true
     }
   ],
   "republics": [
@@ -3596,7 +4496,7 @@ window.VIRTUDE_CONTEMPORANEA = {
         "description": "Todos os demais clubes disputam divisões nacionais e regionais de seus países."
       }
     ],
-    "foundationNote": "Ariba e Russa foram fundados em 1989, antes da criação da Liga em 1990. Os outros 27 clubes do núcleo original surgiram entre 1990 e 2000. A estrutura definitiva de duas divisões supranacionais com 12 clubes cada e uma base nacional/regional entrou em vigor em 2000. Novos clubes regionais surgiram nos anos seguintes.",
+    "foundationNote": "Ariba e Russa foram fundados em 1989. O núcleo supranacional original reúne 29 clubes fundados até 2000. A pirâmide consolidou-se em 2000; os demais clubes catalogados possuem fundações próprias, inclusive na década de 1990. Ayak integra esportivamente a liga regional de Quinder.",
     "finalFormat": "Final em jogo único; empate no tempo regulamentar leva à prorrogação e, persistindo o empate, aos pênaltis.",
     "consolidated": 2000,
     "expansion": [
