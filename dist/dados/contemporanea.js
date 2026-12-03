@@ -25,7 +25,7 @@ window.VIRTUDE_CONTEMPORANEA = {
         "#208344"
       ],
       "founded": 1989,
-      "foundedProvisional": true
+      "foundedProvisional": false
     },
     {
       "name": "AA Russa",
@@ -52,7 +52,7 @@ window.VIRTUDE_CONTEMPORANEA = {
         "#bd252b"
       ],
       "founded": 1989,
-      "foundedProvisional": true
+      "foundedProvisional": false
     },
     {
       "name": "Brilhante FC",
@@ -78,7 +78,7 @@ window.VIRTUDE_CONTEMPORANEA = {
         "diamond",
         "#151515"
       ],
-      "founded": null,
+      "founded": 1991,
       "foundedProvisional": false
     },
     {
@@ -105,7 +105,7 @@ window.VIRTUDE_CONTEMPORANEA = {
         "tower",
         "#ba2636"
       ],
-      "founded": null,
+      "founded": 1991,
       "foundedProvisional": false
     },
     {
@@ -132,7 +132,7 @@ window.VIRTUDE_CONTEMPORANEA = {
         "wave",
         "#171717"
       ],
-      "founded": null,
+      "founded": 1990,
       "foundedProvisional": false
     },
     {
@@ -159,7 +159,7 @@ window.VIRTUDE_CONTEMPORANEA = {
         "book",
         "#171717"
       ],
-      "founded": null,
+      "founded": 1996,
       "foundedProvisional": false
     },
     {
@@ -186,7 +186,7 @@ window.VIRTUDE_CONTEMPORANEA = {
         "star",
         "#fff"
       ],
-      "founded": null,
+      "founded": 1994,
       "foundedProvisional": false
     },
     {
@@ -213,7 +213,7 @@ window.VIRTUDE_CONTEMPORANEA = {
         "eagle",
         "#171717"
       ],
-      "founded": null,
+      "founded": 1992,
       "foundedProvisional": false
     },
     {
@@ -240,7 +240,7 @@ window.VIRTUDE_CONTEMPORANEA = {
         "anchor",
         "#173c34"
       ],
-      "founded": null,
+      "founded": 1993,
       "foundedProvisional": false
     },
     {
@@ -267,7 +267,7 @@ window.VIRTUDE_CONTEMPORANEA = {
         "ball",
         "#fff"
       ],
-      "founded": null,
+      "founded": 1995,
       "foundedProvisional": false
     },
     {
@@ -294,7 +294,7 @@ window.VIRTUDE_CONTEMPORANEA = {
         "cross",
         "#e9c62c"
       ],
-      "founded": null,
+      "founded": 1997,
       "foundedProvisional": false
     },
     {
@@ -321,7 +321,7 @@ window.VIRTUDE_CONTEMPORANEA = {
         "sun",
         "#c02532"
       ],
-      "founded": null,
+      "founded": 1998,
       "foundedProvisional": false
     },
     {
@@ -348,7 +348,7 @@ window.VIRTUDE_CONTEMPORANEA = {
         "tower",
         "#83c9ed"
       ],
-      "founded": null,
+      "founded": 1990,
       "foundedProvisional": false
     },
     {
@@ -375,7 +375,7 @@ window.VIRTUDE_CONTEMPORANEA = {
         "gear",
         "#151515"
       ],
-      "founded": null,
+      "founded": 1990,
       "foundedProvisional": false
     },
     {
@@ -402,7 +402,7 @@ window.VIRTUDE_CONTEMPORANEA = {
         "gear",
         "#151515"
       ],
-      "founded": null,
+      "founded": 1992,
       "foundedProvisional": false
     },
     {
@@ -429,7 +429,7 @@ window.VIRTUDE_CONTEMPORANEA = {
         "tower",
         "#fff"
       ],
-      "founded": null,
+      "founded": 1994,
       "foundedProvisional": false
     },
     {
@@ -456,7 +456,7 @@ window.VIRTUDE_CONTEMPORANEA = {
         "diamond",
         "#c32533"
       ],
-      "founded": null,
+      "founded": 1995,
       "foundedProvisional": false
     },
     {
@@ -483,7 +483,7 @@ window.VIRTUDE_CONTEMPORANEA = {
         "star",
         "#17294e"
       ],
-      "founded": null,
+      "founded": 1996,
       "foundedProvisional": false
     },
     {
@@ -510,7 +510,7 @@ window.VIRTUDE_CONTEMPORANEA = {
         "eagle",
         "#c32533"
       ],
-      "founded": null,
+      "founded": 1993,
       "foundedProvisional": false
     },
     {
@@ -537,7 +537,7 @@ window.VIRTUDE_CONTEMPORANEA = {
         "mountain",
         "#fff"
       ],
-      "founded": null,
+      "founded": 1994,
       "foundedProvisional": false
     },
     {
@@ -564,7 +564,7 @@ window.VIRTUDE_CONTEMPORANEA = {
         "wave",
         "#c32533"
       ],
-      "founded": null,
+      "founded": 1990,
       "foundedProvisional": false
     },
     {
@@ -591,7 +591,7 @@ window.VIRTUDE_CONTEMPORANEA = {
         "anchor",
         "#151515"
       ],
-      "founded": null,
+      "founded": 1995,
       "foundedProvisional": false
     },
     {
@@ -618,7 +618,7 @@ window.VIRTUDE_CONTEMPORANEA = {
         "leaf",
         "#151515"
       ],
-      "founded": null,
+      "founded": 1998,
       "foundedProvisional": false
     },
     {
@@ -645,7 +645,7 @@ window.VIRTUDE_CONTEMPORANEA = {
         "ball",
         "#fff"
       ],
-      "founded": null,
+      "founded": 1997,
       "foundedProvisional": false
     },
     {
@@ -672,7 +672,7 @@ window.VIRTUDE_CONTEMPORANEA = {
         "star",
         "#c32533"
       ],
-      "founded": null,
+      "founded": 1999,
       "foundedProvisional": false
     },
     {
@@ -699,7 +699,7 @@ window.VIRTUDE_CONTEMPORANEA = {
         "wave",
         "#c32533"
       ],
-      "founded": null,
+      "founded": 2000,
       "foundedProvisional": false
     },
     {
@@ -726,7 +726,7 @@ window.VIRTUDE_CONTEMPORANEA = {
         "gear",
         "#151515"
       ],
-      "founded": null,
+      "founded": 1999,
       "foundedProvisional": false
     },
     {
@@ -1526,8 +1526,99 @@ window.VIRTUDE_CONTEMPORANEA = {
         "description": "Todos os demais clubes disputam divisões nacionais e regionais de seus países."
       }
     ],
-    "foundationNote": "Ariba e Russa têm 1989 como data proposta. Saba e Issis foram fundados em 1990. Os demais clubes surgiram gradualmente a partir de 1990; datas individuais ainda não definidas.",
-    "finalFormat": "Final em jogo único; empate no tempo regulamentar leva à prorrogação e, persistindo o empate, aos pênaltis."
+    "foundationNote": "Ariba e Russa foram fundados em 1989, antes da criação da Liga em 1990. Os demais 27 clubes catalogados surgiram gradualmente entre 1990 e 2000. A estrutura definitiva de duas divisões supranacionais com 12 clubes cada e uma base nacional/regional entrou em vigor na temporada de 2000.",
+    "finalFormat": "Final em jogo único; empate no tempo regulamentar leva à prorrogação e, persistindo o empate, aos pênaltis.",
+    "consolidated": 2000,
+    "expansion": [
+      {
+        "year": 1990,
+        "top": 8,
+        "second": 0,
+        "known": 8,
+        "outside": 0,
+        "note": "Edição inaugural; divisão única."
+      },
+      {
+        "year": 1991,
+        "top": 10,
+        "second": 0,
+        "known": 10,
+        "outside": 0,
+        "note": "Expansão da divisão única."
+      },
+      {
+        "year": 1992,
+        "top": 12,
+        "second": 0,
+        "known": 12,
+        "outside": 0,
+        "note": "Expansão da divisão única."
+      },
+      {
+        "year": 1993,
+        "top": 14,
+        "second": 0,
+        "known": 14,
+        "outside": 0,
+        "note": "Expansão da divisão única."
+      },
+      {
+        "year": 1994,
+        "top": 16,
+        "second": 0,
+        "known": 17,
+        "outside": 1,
+        "note": "Expansão da divisão única."
+      },
+      {
+        "year": 1995,
+        "top": 12,
+        "second": 6,
+        "known": 20,
+        "outside": 2,
+        "note": "Criação da Série B; redução da elite a 12 clubes."
+      },
+      {
+        "year": 1996,
+        "top": 12,
+        "second": 8,
+        "known": 22,
+        "outside": 2,
+        "note": "Ampliação gradual da segunda divisão e preparação da base regional."
+      },
+      {
+        "year": 1997,
+        "top": 12,
+        "second": 10,
+        "known": 24,
+        "outside": 2,
+        "note": "Ampliação gradual da segunda divisão e preparação da base regional."
+      },
+      {
+        "year": 1998,
+        "top": 12,
+        "second": 10,
+        "known": 26,
+        "outside": 4,
+        "note": "Ampliação gradual da segunda divisão e preparação da base regional."
+      },
+      {
+        "year": 1999,
+        "top": 12,
+        "second": 11,
+        "known": 28,
+        "outside": 5,
+        "note": "Ampliação gradual da segunda divisão e preparação da base regional."
+      },
+      {
+        "year": 2000,
+        "top": 12,
+        "second": 12,
+        "known": 29,
+        "outside": 5,
+        "note": "Consolidação da pirâmide: Série A e Série B com 12 clubes cada; demais clubes nas divisões nacionais e regionais."
+      }
+    ]
   },
   "historicalSquads": [
     {
