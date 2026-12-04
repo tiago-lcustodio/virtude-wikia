@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Importa as 23 pinturas dos lotes 1–3, verificando os arquivos antes de ativá-los."""
+"""Importa pacotes de pinturas, verificando os arquivos antes de ativá-los."""
 import argparse
 import hashlib
 import json
@@ -41,11 +41,18 @@ def install(root, archive, replace=False, publish=False):
     current = json.loads(match.group(1))
     staged = {}
     with ZipFile(archive) as z:
-        entries = json.loads(z.read('manifest-lotes-1-3.json'))
-        if len(entries) != 23 or {n: sum(e['lot']==n for e in entries.values()) for n in (1,2,3)} != {1:6,2:7,3:10}:
-            raise SystemExit('Pacote incompleto: esperava 6 cidades, 7 jogadores e 10 estádios.')
+        names = [n for n in z.namelist() if re.fullmatch(r'manifest(?:-[a-z0-9-]+)?\.json', n)]
+        if len(names) != 1:
+            raise SystemExit('Esperado um manifesto JSON na raiz do ZIP.')
+        entries = json.loads(z.read(names[0]))
+        if not isinstance(entries, dict) or not entries:
+            raise SystemExit('Manifesto vazio ou inválido.')
+        expected = {'dist/' + e['path'] for e in entries.values()}
+        actual = {n for n in z.namelist() if n.startswith('dist/assets/contemporary/') and n.endswith('.webp')}
+        if actual != expected:
+            raise SystemExit('Os arquivos WebP não correspondem ao manifesto.')
         for key, e in entries.items():
-            if not re.fullmatch(r'(cities|players|stadiums)/[a-z0-9-]+', key) or e['path'] != 'assets/contemporary/' + key + '.webp':
+            if not re.fullmatch(r'(cities|players|stadiums|countries|officials|referees|journalists|matches|supporters|media|crests|kits)/[a-z0-9-]+', key) or e['path'] != 'assets/contemporary/' + key + '.webp':
                 raise SystemExit('Caminho inválido: ' + key)
             path = 'dist/' + e['path']
             data = z.read(path)
@@ -59,7 +66,7 @@ def install(root, archive, replace=False, publish=False):
     merged = {**current, **entries}
     changed = merged != current or any(not (root / p).exists() or (root / p).read_bytes() != data for p,data in staged.items())
     if not changed:
-        print('Os 23 arquivos já estão instalados; nenhuma alteração necessária.')
+        print('As imagens já estão instaladas; nenhuma alteração necessária.')
         return
     new_src = src[:match.start(1)] + json.dumps(merged, ensure_ascii=False, indent=2) + src[match.end(1):]
     html_updates = {}
@@ -76,16 +83,16 @@ def install(root, archive, replace=False, publish=False):
     manifest_path.write_text(new_src, encoding='utf-8')
     for p,html in html_updates.items():
         (root/p).write_text(html, encoding='utf-8')
-    print('Instalados: 6 cidades, 7 jogadores e 10 estádios. Manifesto e cache atualizados.')
+    print(f'Instalados: {len(entries)} registros de arte. Manifesto e cache atualizados.')
     if publish:
         git(root, 'add', '--', MANIFEST, *HTMLS, *staged.keys())
-        git(root, 'commit', '-m', 'Incorpora pinturas editoriais dos lotes 1, 2 e 3')
+        git(root, 'commit', '-m', f'Incorpora {len(entries)} pinturas editoriais contemporâneas')
         git(root, 'push', 'origin', 'main')
         print('Publicação no GitHub concluída.')
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument('pacote', type=Path, help='ZIP virtude-artes-lotes-1-3.zip')
+    ap.add_argument('pacote', type=Path, help='ZIP de pinturas e manifesto')
     ap.add_argument('--repo', type=Path, default=Path.cwd(), help='Raiz do checkout')
     ap.add_argument('--substituir', action='store_true', help='Autoriza substituir artes existentes')
     ap.add_argument('--publicar', action='store_true', help='Commit e push para origin/main após instalação; requer árvore Git limpa')
