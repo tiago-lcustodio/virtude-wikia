@@ -1,7 +1,7 @@
 /* Materializa a reconstrução canônica na publicação, nunca no navegador. */
 const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),crypto=require('node:crypto');
 const dir=path.resolve(__dirname,'../dist/dados'),out=path.join(dir,'acervo');
-const sources=['contemporanea','temporadas','expansao-temporadas','regionais','artilharia-classica','jogadores','historias-futebol','variacao-temporadas','instituicoes-futebol','calendario-2044','futuro-futebol','copas-mundo','origens-futebol','historia-contemporanea','demografia-2044'];
+const sources=['contemporanea','temporadas','expansao-temporadas','regionais','artilharia-classica','jogadores','historias-futebol','variacao-temporadas','instituicoes-futebol','calendario-2044','futuro-futebol','copas-mundo','origens-futebol','historia-contemporanea','demografia-2044','nomes-esportivos'];
 const w={},ctx=vm.createContext({window:w,console});
 const hash=crypto.createHash('sha256');
 for(const n of sources){const s=fs.readFileSync(path.join(dir,n+'.js'),'utf8');hash.update(s);console.log('Consolidando '+n);vm.runInContext(s,ctx,{filename:n+'.js'});}
@@ -28,7 +28,7 @@ w.VIRTUDE_BUILD_MATCHES_A_B=e.flatMap(x=>[...x.games,...x.knockout,...x.secondGa
 w.VIRTUDE_BUILD_B_TABLES={};for(const x of e){const t=Object.fromEntries(x.secondTeams.map(k=>[k,{club:k,j:0,p:0,v:0,e:0,d:0,gp:0,gc:0}]));for(const m of x.secondGames){const a=t[m.home],b=t[m.away],[h,v]=m.score;a.j++;b.j++;a.gp+=h;a.gc+=v;b.gp+=v;b.gc+=h;if(h>v){a.v++;b.d++;a.p+=x.winPoints;}else if(h<v){b.v++;a.d++;b.p+=x.winPoints;}else{a.e++;b.e++;a.p++;b.p++;}}w.VIRTUDE_BUILD_B_TABLES[x.year]=Object.values(t).sort((a,b)=>b.p-a.p||b.v-a.v||(b.gp-b.gc)-(a.gp-a.gc)||b.gp-a.gp||a.club.localeCompare(b.club));}
 const artCatalog=w.VIRTUDE_ART.catalog();w.VIRTUDE_ART.catalog=()=>artCatalog;
 const routes=[['','Arquivo histórico']];
-function add(kind,value,title){const q=kind+'='+encodeURIComponent(value);routes.push([q,title]);search.push({title,q,kind});}
+function add(kind,value,title){const q=kind+'='+encodeURIComponent(value);routes.push([q,title]);search.push({title,q,kind,...(kind==='jogador'?{civilName:p.find(x=>x.id===value)?.civilName}: {})});}
 for(const c of d.clubs)add('clube',c.key,c.name);
 for(const c of d.cities)add('cidade',c.name,c.name);
 for(const n of d.republics){add('pais',n,n);add('selecao',n,'Seleção de '+n);}
