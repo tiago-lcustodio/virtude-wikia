@@ -45,6 +45,7 @@ function audit(w){
  for(const r of R)add(r.games,'R:'+r.republic,r.year);
  for(const c of M.cups)add(c.games,'W',c.year,true);
  for(const c of X.cups)add(c.games,'T',c.year);
+ for(const c of X.serieC||[])add(c.games,'C',c.year);
  for(const c of X.nations)add(c.games,'N',c.year,true);
  add(X.friendlies,'F',null,true);
  const days=new Map(),refDays=new Map(),refYears=new Map(),venueDays=new Map(),playerDays=new Map(),scorers=new Map(),own=new Map();
@@ -102,6 +103,22 @@ function audit(w){
  const next=E.find(n=>n.year===e.year+1);if(next&&e.year>=1994){const a=e.teams.filter(k=>!tr.relegated.includes(k)).concat(tr.promoted);if(!seteq(a,next.teams))flag('CLA','next_season_A',{...detail,expected:a,actual:next.teams});const bb=e.secondTeams.filter(k=>!tr.promoted.includes(k)&&!tr.regionalDown.includes(k)).concat(tr.relegated,tr.regionalUp);if(!seteq(bb,next.secondTeams))flag('CLA','next_season_B',{...detail,expected:bb,actual:next.secondTeams});}
  }
  for(const r of R){if(!r.games.length)continue;const detail={competition:'R',year:r.year,republic:r.republic},t=table(r.teams,r.games,r.winPoints);compare(r.table,t,detail);if(r.champion!==t[0]?.team)flag('TIT','regional_champion',detail);if(r.promoted.length&&!r.promoted.every(k=>t.slice(0,r.promoted.length).some(a=>a.team===k)))flag('CLA','regional_promotion',detail);}
+ for(const c of X.serieC||[]){
+ const detail={competition:'C',year:c.year},e=E.find(e=>e.year===c.year),rs=R.filter(r=>r.year===c.year),last=rs.flatMap(r=>r.games).map(m=>m.date).sort().at(-1);
+ if(!e||!seteq([...c.promoted,...c.admissions],e.transitions.regionalUp))flag('CLA','serie_c_historical_access',detail);
+ if(c.admissions.some(k=>rs.some(r=>r.table.some(t=>t.club===k))))flag('CLA','serie_c_institutional_admission',detail);
+ if(!c.games.length){if(c.promoted.length)flag('CLA','serie_c_missing_sporting_edition',detail);continue;}
+ const expected=c.year<2002?8:16;
+ if(c.teams.length!==expected||new Set(c.teams).size!==expected||!seteq(c.groups.flat(),c.teams)||c.groups.some(g=>g.length!==4)||c.games.length!==(expected===16?37:17))flag('CLA','serie_c_format',detail);
+ if(c.teams.some(k=>!rs.some(r=>r.table.slice(0,2).some(t=>t.club===k))||e.teams.includes(k)||e.secondTeams.includes(k)))flag('CLA','serie_c_eligibility',detail);
+ const tables=c.groups.map((g,i)=>table(g,c.games.filter(m=>m.phase==='Grupos'&&m.group===i),3));tables.forEach((t,i)=>compare(c.tables[i],t,{...detail,group:i}));
+ const top=tables.flatMap(t=>t.slice(0,2).map(x=>x.team)),ts=ties(c.games,detail),q=ts.filter(t=>t.phase==='Quartas de final'),semi=ts.filter(t=>t.phase==='Semifinal'),f=c.games.find(m=>m.phase==='Final');
+ if(!seteq(top,(q.length?q:semi).flatMap(t=>t.teams))||q.length&&!seteq(q.map(t=>t.winner),semi.flatMap(t=>t.teams))||!f||!seteq(semi.map(t=>t.winner),[f.home,f.away]))flag('MAT','serie_c_bracket',detail);
+ final(c.games,c,detail);
+ if(c.promoted.length===2&&!seteq(c.promoted,[c.champion,c.runner])||c.promoted.length===1&&c.champion!==c.promoted[0])flag('CLA','serie_c_promotion',detail);
+ if(c.games.some(m=>m.date<=last||+m.date.slice(0,4)!==c.year)||c.dates.some((dt,i)=>i&&Date.parse(dt)-Date.parse(c.dates[i-1])<3*86400000))flag('CAL','serie_c_window',detail);
+ if(c.ranking.reduce((s,r)=>s+r.slots,0)!==expected)flag('CLA','serie_c_slot_count',detail);
+ }
  for(const c of X.nations){const detail={competition:'N',year:c.year},ms=c.games.filter(m=>m.phase!=='Final'),t=table(c.teams,ms,3,true);compare(c.table,t,detail);final(c.games,c,detail);const f=c.games.find(m=>m.phase==='Final');if(f&&(!seteq([f.home,f.away],t.slice(0,2).map(a=>a.team))||ms.some(m=>m.date>=f.date)))flag('MAT','nations_final_qualification_or_date',detail);if(t.some(a=>a.j!==2*(c.teams.length-1)))flag('CLA','nations_round_count',detail);}
  for(const c of X.cups){const detail={competition:'T',year:c.year},ts=ties(c.games,detail),f=c.games.find(m=>m.phase==='Final');final(c.games,c,detail);if(c.games.length!==2*c.teams.length-3)flag('MAT','cup_match_count',detail);
  for(const t of ts){const next=ts.filter(n=>n.teams.includes(t.winner)&&n.end>t.end);if(!next.length&&(!f||![f.home,f.away].includes(t.winner)||f.date<=t.end))flag('MAT','winner_not_advanced',{...detail,tie:t});const loser=t.teams.find(k=>k!==t.winner);if(ts.some(n=>n.end>t.end&&n.teams.includes(loser))||f&&f.date>t.end&&[f.home,f.away].includes(loser))flag('MAT','eliminated_team_returned',{...detail,loser,tie:t});}}
