@@ -1,5 +1,5 @@
 [build]
-  command = "node scripts/consolidar-acervo.cjs"
+  command = "node scripts/consolidar-acervo.cjs && (node scripts/auditar-acervo.cjs --built || echo Auditoria-indisponivel-publicacao-preservada)"
   publish = "dist"
 
 [[headers]]
@@ -19,5 +19,10 @@
 
 [[headers]]
   for = "/js/carregar-acervo.js"
+  [headers.values]
+    Cache-Control = "no-store, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "/dados/auditoria.json"
   [headers.values]
     Cache-Control = "no-store, max-age=0, must-revalidate"
