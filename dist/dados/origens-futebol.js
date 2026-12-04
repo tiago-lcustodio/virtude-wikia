@@ -485,3 +485,198 @@ window.VIRTUDE_ORIGENS = {
     "identity": "A memória urbana e a rede comercial local deram identidade própria à rivalidade com Samarith FC."
   }
 };
+
+window.VIRTUDE_CLASSICOS_SOCIAIS = [
+  {
+    "name": "Clássico dos Trilhos",
+    "clubs": [
+      "Ariba",
+      "Russa"
+    ],
+    "context": "Estações, comércio de bairro e oficinas ferroviárias: duas tradições da mesma cidade industrial."
+  },
+  {
+    "name": "Clássico de Leopoldina",
+    "clubs": [
+      "Brilhante",
+      "Salvador"
+    ],
+    "context": "Associações fabris e redes mercantis; a passagem de Bolinho entre os rivais tornou-se um marco."
+  },
+  {
+    "name": "Clássico dos Hotéis",
+    "clubs": [
+      "Misto",
+      "Wegas City"
+    ],
+    "context": "Trabalhadores da hotelaria e empresários do turismo: duas faces da economia de Wegas."
+  },
+  {
+    "name": "Clássico do Ferro",
+    "clubs": [
+      "Indústria",
+      "Metalúrgica"
+    ],
+    "context": "Autogestão operária e patronato fabril, sem divisão absoluta entre os públicos."
+  },
+  {
+    "name": "Clássico da Antiga Capital",
+    "clubs": [
+      "Imperial Endor",
+      "Endor City"
+    ],
+    "context": "Memória patrimonial e representação cívica contemporânea."
+  },
+  {
+    "name": "Clássico das Coroas",
+    "clubs": [
+      "Imperial Endor",
+      "Vaelen United"
+    ],
+    "context": "Patronato patrimonial e associações dos bairros históricos; ambos evocam o passado imperial."
+  },
+  {
+    "name": "Clássico Acadêmico",
+    "clubs": [
+      "Acadêmica",
+      "Nobilith FC"
+    ],
+    "context": "Sociabilidade universitária e redes mercantis da capital."
+  },
+  {
+    "name": "Clássico das Pistas",
+    "clubs": [
+      "Nobilith Athletic",
+      "Acadêmica"
+    ],
+    "context": "Tradição multiesportiva de classe média e associação estudantil."
+  },
+  {
+    "name": "Clássico de Porto União",
+    "clubs": [
+      "Soccer Uniõn",
+      "Jacombense"
+    ],
+    "context": "Organização de ofício e identidade territorial dos bairros portuários."
+  },
+  {
+    "name": "Clássico do Canal",
+    "clubs": [
+      "Canal FC",
+      "Naval Jacomb"
+    ],
+    "context": "Equipes ligadas a serviços de infraestrutura e circulação de mercadorias."
+  },
+  {
+    "name": "Clássico do Mercado",
+    "clubs": [
+      "Juu Daixo FC",
+      "Pinheiros"
+    ],
+    "context": "Redes de comerciantes e associações de moradores."
+  },
+  {
+    "name": "Clássico da Feira",
+    "clubs": [
+      "AA Feira",
+      "Valada City"
+    ],
+    "context": "Comércio popular e associações de profissionais e comerciantes abastados dos bairros históricos."
+  },
+  {
+    "name": "Clássico das Oficinas de Trogu",
+    "clubs": [
+      "Trogu FC",
+      "Lobos Unidos"
+    ],
+    "context": "Apoio empresarial e autonomia dos trabalhadores na indústria leve."
+  },
+  {
+    "name": "Clássico das Colinas",
+    "clubs": [
+      "Sports Bergen",
+      "Lobos de Bergen"
+    ],
+    "context": "Clubes recreativos e comerciais versus federação popular de bairros."
+  },
+  {
+    "name": "Clássico do Taoju",
+    "clubs": [
+      "Atlético Taoju",
+      "Xeo Taoju FC"
+    ],
+    "context": "Associações de trabalhadores fluviais e representação urbana do vale."
+  },
+  {
+    "name": "Clássico do Asmarith",
+    "clubs": [
+      "Samarith FC",
+      "Samarith Athletic"
+    ],
+    "context": "Redes mercantis e patrimônio dos bairros históricos."
+  },
+  {
+    "name": "Clássico de Bangola",
+    "clubs": [
+      "Bangola",
+      "Independente"
+    ],
+    "context": "Dois projetos de associação comunitária, com ênfase distinta na autonomia."
+  },
+  {
+    "name": "Clássico do Campo",
+    "clubs": [
+      "Avestruz FC",
+      "Anta FC"
+    ],
+    "context": "Cooperativas agroindustriais e agrícolas concorrentes."
+  },
+  {
+    "name": "Clássico da Capital de Chisiague",
+    "clubs": [
+      "Gavião",
+      "Chisiague Athletic"
+    ],
+    "context": "Trabalhadores dos transportes e tradição atlética multiesportiva."
+  },
+  {
+    "name": "Clássico do Vale",
+    "clubs": [
+      "Ihfarilse",
+      "Racia United"
+    ],
+    "context": "Redes universitárias e profissionais diante de uma união de equipes comunitárias."
+  },
+  {
+    "name": "Clássico da Cultura",
+    "clubs": [
+      "Isnymelha",
+      "Estrela Vermelha"
+    ],
+    "context": "Associações mercantis e culturais de centro e redes populares dos bairros."
+  },
+  {
+    "name": "Clássico da Fortaleza",
+    "clubs": [
+      "FC Castelo",
+      "Heria City"
+    ],
+    "context": "Patronato patrimonial e associações de profissionais da cidade contemporânea."
+  },
+  {
+    "name": "Clássico de Extremancia",
+    "clubs": [
+      "Cruzeiro do Sul",
+      "Nacional"
+    ],
+    "context": "Tradição marítima e representação cívica transiniana."
+  },
+  {
+    "name": "Clássico de Ponta da Onça",
+    "clubs": [
+      "Time da Onça",
+      "Operário do Canal"
+    ],
+    "context": "Festas comunitárias e organização dos trabalhadores das oficinas."
+  }
+];
