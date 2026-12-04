@@ -9,6 +9,7 @@ let renderingError=null;function capture(e){renderingError=e.error||Error(e.mess
 try{
 status('Carregando o arquivo histórico de Virtude…');
 const m=await json(base+'manifest.json'),get=n=>json(base+m.files[n]);
+if(q.has('disciplina')){stage='arquivo disciplinar';await script('js/disciplina.js?v=1');await window.VIRTUDE_DISCIPLINA_PAGE(root,m,base,q);root.removeAttribute('aria-busy');return;}
 if(q.has('confrontos')){stage='central de confrontos';await script('js/confrontos.js?v=2');await window.VIRTUDE_CONFRONTOS(root,m,base,q);root.removeAttribute('aria-busy');return;}
 const key=[...q].sort(([a],[b])=>a.localeCompare(b)).map(([k,v])=>encodeURIComponent(k)+'='+encodeURIComponent(v)).join('&');
 if(m.pages?.[key]){
