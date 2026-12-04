@@ -24,6 +24,9 @@ for(const x of e)save('ano-'+x.year,{edition:x,regional:r.filter(z=>z.year===x.y
 const renderer=fs.readFileSync(path.join(dir,'../js/arquivo-futebol.js'),'utf8');
 vm.runInContext(fs.readFileSync(path.join(dir,'artes-contemporaneas.js'),'utf8'),ctx);
 const pages={},search=[];
+w.VIRTUDE_BUILD_MATCHES_A_B=e.flatMap(x=>[...x.games,...x.knockout,...x.secondGames].map(m=>({...m,year:x.year})));w.VIRTUDE_BUILD_MATCHES=[...w.VIRTUDE_BUILD_MATCHES_A_B,...r.flatMap(x=>x.games.map(m=>({...m,year:x.year})))];w.VIRTUDE_BUILD_PLAYER_GOALS=Object.fromEntries(p.map(x=>[x.id,[]]));for(const m of w.VIRTUDE_BUILD_MATCHES)for(const g of m.goals)if(w.VIRTUDE_BUILD_PLAYER_GOALS[g.playerId])w.VIRTUDE_BUILD_PLAYER_GOALS[g.playerId].push({...g,year:m.year,division:m.division});
+w.VIRTUDE_BUILD_B_TABLES={};for(const x of e){const t=Object.fromEntries(x.secondTeams.map(k=>[k,{club:k,j:0,p:0,v:0,e:0,d:0,gp:0,gc:0}]));for(const m of x.secondGames){const a=t[m.home],b=t[m.away],[h,v]=m.score;a.j++;b.j++;a.gp+=h;a.gc+=v;b.gp+=v;b.gc+=h;if(h>v){a.v++;b.d++;a.p+=x.winPoints;}else if(h<v){b.v++;a.d++;b.p+=x.winPoints;}else{a.e++;b.e++;a.p++;b.p++;}}w.VIRTUDE_BUILD_B_TABLES[x.year]=Object.values(t).sort((a,b)=>b.p-a.p||b.v-a.v||(b.gp-b.gc)-(a.gp-a.gc)||b.gp-a.gp||a.club.localeCompare(b.club));}
+const artCatalog=w.VIRTUDE_ART.catalog();w.VIRTUDE_ART.catalog=()=>artCatalog;
 const routes=[['','Arquivo histórico']];
 function add(kind,value,title){const q=kind+'='+encodeURIComponent(value);routes.push([q,title]);search.push({title,q,kind});}
 for(const c of d.clubs)add('clube',c.key,c.name);
@@ -45,6 +48,8 @@ for(const k of ['A','B'])add('liga',k,'Série '+k);
 for(const x of e){add('temporada',x.year,'Temporada '+x.year);if(x.secondTeams.length)routes.push(['serie=B&temporada='+x.year,'Série B '+x.year]);routes.push(['regionais=1&temporada='+x.year,'Regionais '+x.year]);routes.push(['memoraveis=1&temporada='+x.year,'Partidas memoráveis '+x.year]);}
 for(const x of r)routes.push(['regional='+encodeURIComponent(x.republic)+'&temporada='+x.year,'Regional '+x.republic+' '+x.year]);
 routes.push(['memoraveis=1','Partidas memoráveis']);
+for(let i=1;i<=Math.ceil(p.length/48);i++)routes.push(['jogadores=1'+(i===1?'':'&pagina='+i),'Jogadores']);
+for(const cat of new Set(artCatalog.map(x=>x.cat)))for(let i=1;i<=Math.ceil(artCatalog.filter(x=>x.cat===cat).length/80);i++)routes.push(['artes=1&categoria='+cat+(i===1?'':'&pagina='+i),'Artes']);routes.push(['artes=1','Artes']);
 function canonical(q){return [...new URLSearchParams(q)].sort(([a],[b])=>a.localeCompare(b)).map(([k,v])=>encodeURIComponent(k)+'='+encodeURIComponent(v)).join('&');}
 const compiled=new vm.Script(renderer,{filename:'arquivo-futebol.js'});ctx.URLSearchParams=URLSearchParams;
 const pagesDir=path.join(out,'paginas');fs.mkdirSync(pagesDir,{recursive:true});
