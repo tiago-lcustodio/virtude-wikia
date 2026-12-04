@@ -1,7 +1,7 @@
 /* Materializa a reconstrução canônica na publicação, nunca no navegador. */
 const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),crypto=require('node:crypto');
 const dir=path.resolve(__dirname,'../dist/dados'),out=path.join(dir,'acervo');
-const sources=['contemporanea','temporadas','expansao-temporadas','regionais','artilharia-classica','jogadores','historias-futebol','variacao-temporadas','instituicoes-futebol','calendario-2044','futuro-futebol','copas-mundo','origens-futebol','historia-contemporanea','demografia-2044','nomes-esportivos','novas-competicoes','realismo-placares','ida-volta','disciplina-futebol','correcao-calendario-nacoes','correcao-cronologia-disciplina','correcao-disponibilidade-arbitros','correcao-geracoes-arbitros','correcao-agenda-estadios','correcao-homonimos','serie-c','correcao-narrativas'];
+const sources=['contemporanea','temporadas','expansao-temporadas','regionais','artilharia-classica','jogadores','historias-futebol','variacao-temporadas','instituicoes-futebol','calendario-2044','futuro-futebol','copas-mundo','origens-futebol','historia-contemporanea','demografia-2044','nomes-esportivos','novas-competicoes','realismo-placares','ida-volta','correcao-campeao-2036','disciplina-futebol','correcao-calendario-nacoes','correcao-cronologia-disciplina','correcao-disponibilidade-arbitros','correcao-geracoes-arbitros','correcao-agenda-estadios','correcao-homonimos','serie-c','correcao-narrativas'];
 const w={},ctx=vm.createContext({window:w,console});
 const hash=crypto.createHash('sha256');
 for(const n of sources){const s=fs.readFileSync(path.join(dir,n+'.js'),'utf8');hash.update(s);console.log('Consolidando '+n);vm.runInContext(s,ctx,{filename:n+'.js'});}
