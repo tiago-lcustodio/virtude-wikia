@@ -69,10 +69,14 @@ const pagesDir=path.join(out,'paginas');fs.mkdirSync(pagesDir,{recursive:true});
 let count=0;
 for(const [q,title] of routes){const key=canonical(q);if(Object.hasOwn(pages,key))continue;const root={innerHTML:''};ctx.document={title:'Virtude',getElementById:()=>root};ctx.location={search:q?'?'+q:''};compiled.runInContext(ctx);
 if(!root.innerHTML)throw Error('Página vazia: '+q);
+if(/^(taca|nacoes|amistosos)=/.test(q)&&!/<tbody[^>]*>[\s\S]*?<tr[\s>]/i.test(root.innerHTML))throw Error('Competição sem registros: '+q);
+if(q==='taca=2044'&&!root.innerHTML.includes('Taça Virtude · 2044'))throw Error('Rota Taça 2044 incorreta');
+if(q==='nacoes=2011'&&!root.innerHTML.includes('2011/12'))throw Error('Rota Nações 2011 incorreta');
 const file='paginas/'+crypto.createHash('sha256').update(key).digest('hex').slice(0,24)+'-'+version+'.json';
 fs.writeFileSync(path.join(out,file),JSON.stringify({title:ctx.document.title,html:root.innerHTML}));pages[key]=file;if(++count%250===0)console.log('Verbetes consolidados: '+count);}
 save('busca',search);
 console.log('Total de páginas consolidadas: '+count);
 
+for(const q of ['taca=1','taca=2044','nacoes=1','nacoes=2011'])if(!pages[q])throw Error('Rota ausente: '+q);
 fs.writeFileSync(path.join(out,'manifest.json'),JSON.stringify({version,files,pages,years:e.map(x=>x.year)}));
 console.log('Acervo consolidado: '+version);
