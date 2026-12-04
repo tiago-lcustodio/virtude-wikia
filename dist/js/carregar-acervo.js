@@ -1,0 +1,23 @@
+(()=>{
+const root=document.getElementById('archive-content'),q=new URLSearchParams(location.search),base='dados/acervo/';
+let stage='manifesto';
+function status(t){root.textContent=t;root.setAttribute('aria-busy','true');}
+async function json(url){const r=await fetch(url);if(!r.ok)throw Error('HTTP '+r.status+' · '+url);return r.json();}
+function script(src){return new Promise((ok,bad)=>{const s=document.createElement('script');s.src=src;s.onload=ok;s.onerror=()=>bad(Error('Falha ao carregar '+src));document.head.append(s);});}
+let renderingError=null;function capture(e){renderingError=e.error||Error(e.message||'Erro de renderização');}
+(async()=>{
+try{
+status('Carregando o arquivo histórico de Virtude…');
+const m=await json(base+'manifest.json'),get=n=>json(base+m.files[n]);
+stage='dados básicos';Object.assign(window,await get('base'));
+const simple=q.has('historia'),worldOnly=q.has('copa')||q.has('selecao'),indexOnly=!q.toString(),playersOnly=q.has('jogadores'),needsAll=!simple&&!worldOnly&&!indexOnly&&!playersOnly;
+const requested=Number(q.get('temporada')),single=needsAll&&Number.isInteger(requested)&&m.years.includes(requested)&&(q.has('regional')||q.has('serie')||(!q.has('memoraveis')&&!q.has('regionais')&&[...q.keys()].every(k=>k==='temporada')));
+stage='catálogos';
+const categories=['edicoes','instituicoes'];if(!simple&&!indexOnly)categories.push('pessoas');if(worldOnly||q.has('jogador')||q.has('pais'))categories.push('mundo');
+await Promise.all(categories.map(async n=>Object.assign(window,await get(n))));
+if(needsAll){stage='partidas';const years=single?[requested]:m.years;let done=0;const packs=[];for(let i=0;i<years.length;i+=6){const a=await Promise.all(years.slice(i,i+6).map(y=>get('ano-'+y)));packs.push(...a);done+=a.length;status('Carregando partidas… '+done+' / '+years.length+' temporadas');}
+const byYear=new Map(packs.map(x=>[x.edition.year,x]));window.VIRTUDE_TEMPORADAS=window.VIRTUDE_TEMPORADAS.map(e=>byYear.get(e.year)?.edition||e);const regional=new Map(packs.flatMap(x=>x.regional.map(r=>[r.year+'|'+r.republic,r])));window.VIRTUDE_REGIONAIS=window.VIRTUDE_REGIONAIS.map(r=>regional.get(r.year+'|'+r.republic)||r);}
+stage='renderização';status('Montando o verbete…');await script('dados/artes-contemporaneas.js?v=6');window.addEventListener('error',capture);await script('js/arquivo-futebol.js?v=20');window.removeEventListener('error',capture);if(renderingError)throw renderingError;root.removeAttribute('aria-busy');
+}catch(e){window.removeEventListener('error',capture);console.error('Arquivo de Virtude:',stage,e);root.removeAttribute('aria-busy');root.replaceChildren();const h=document.createElement('h2'),p=document.createElement('p'),detail=document.createElement('pre'),retry=document.createElement('button');h.textContent='Não foi possível abrir o arquivo';p.textContent='Falha na etapa: '+stage+'. Tente novamente após a publicação terminar.';detail.textContent=String(e.message||e);detail.style.whiteSpace='pre-wrap';retry.textContent='Tentar novamente';retry.onclick=()=>location.reload();root.append(h,p,detail,retry);}
+})();
+})();
