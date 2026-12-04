@@ -1,7 +1,7 @@
 /* Materializa a reconstrução canônica na publicação, nunca no navegador. */
 const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),crypto=require('node:crypto');
 const dir=path.resolve(__dirname,'../dist/dados'),out=path.join(dir,'acervo');
-const sources=['contemporanea','temporadas','expansao-temporadas','regionais','artilharia-classica','jogadores','historias-futebol','variacao-temporadas','instituicoes-futebol','calendario-2044','futuro-futebol','copas-mundo','origens-futebol','historia-contemporanea','demografia-2044','nomes-esportivos','novas-competicoes','realismo-placares','ida-volta','disciplina-futebol','correcao-calendario-nacoes','correcao-cronologia-disciplina','correcao-disponibilidade-arbitros','correcao-geracoes-arbitros','correcao-agenda-estadios','correcao-homonimos'];
+const sources=['contemporanea','temporadas','expansao-temporadas','regionais','artilharia-classica','jogadores','historias-futebol','variacao-temporadas','instituicoes-futebol','calendario-2044','futuro-futebol','copas-mundo','origens-futebol','historia-contemporanea','demografia-2044','nomes-esportivos','novas-competicoes','realismo-placares','ida-volta','disciplina-futebol','correcao-calendario-nacoes','correcao-cronologia-disciplina','correcao-disponibilidade-arbitros','correcao-geracoes-arbitros','correcao-agenda-estadios','correcao-homonimos','serie-c'];
 const w={},ctx=vm.createContext({window:w,console});
 const hash=crypto.createHash('sha256');
 for(const n of sources){const s=fs.readFileSync(path.join(dir,n+'.js'),'utf8');hash.update(s);console.log('Consolidando '+n);vm.runInContext(s,ctx,{filename:n+'.js'});}
@@ -29,7 +29,7 @@ for(const x of e)save('ano-'+x.year,{edition:x,regional:r.filter(z=>z.year===x.y
 const renderer=fs.readFileSync(path.join(dir,'../js/arquivo-futebol.js'),'utf8');
 vm.runInContext(fs.readFileSync(path.join(dir,'artes-contemporaneas.js'),'utf8'),ctx);
 const pages={},search=[];
-w.VIRTUDE_BUILD_MATCHES_A_B=e.flatMap(x=>[...x.games,...x.knockout,...x.secondGames].map(m=>({...m,year:x.year})));w.VIRTUDE_BUILD_MATCHES=[...w.VIRTUDE_BUILD_MATCHES_A_B,...r.flatMap(x=>x.games.map(m=>({...m,year:x.year})))];w.VIRTUDE_BUILD_PLAYER_GOALS=Object.fromEntries(p.map(x=>[x.id,[]]));for(const m of w.VIRTUDE_BUILD_MATCHES)for(const g of m.goals)if(w.VIRTUDE_BUILD_PLAYER_GOALS[g.playerId])w.VIRTUDE_BUILD_PLAYER_GOALS[g.playerId].push({...g,year:m.year,division:m.division});
+w.VIRTUDE_BUILD_MATCHES_A_B=e.flatMap(x=>[...x.games,...x.knockout,...x.secondGames].map(m=>({...m,year:x.year})));w.VIRTUDE_BUILD_MATCHES=[...w.VIRTUDE_BUILD_MATCHES_A_B,...r.flatMap(x=>x.games.map(m=>({...m,year:x.year})))];w.VIRTUDE_BUILD_MATCHES.push(...w.VIRTUDE_EXTRAS.serieC.flatMap(c=>c.games));w.VIRTUDE_BUILD_PLAYER_GOALS=Object.fromEntries(p.map(x=>[x.id,[]]));for(const m of w.VIRTUDE_BUILD_MATCHES)for(const g of m.goals)if(w.VIRTUDE_BUILD_PLAYER_GOALS[g.playerId])w.VIRTUDE_BUILD_PLAYER_GOALS[g.playerId].push({...g,year:m.year,division:m.division});
 w.VIRTUDE_BUILD_B_TABLES={};for(const x of e){const t=Object.fromEntries(x.secondTeams.map(k=>[k,{club:k,j:0,p:0,v:0,e:0,d:0,gp:0,gc:0}]));for(const m of x.secondGames){const a=t[m.home],b=t[m.away],[h,v]=m.score;a.j++;b.j++;a.gp+=h;a.gc+=v;b.gp+=v;b.gc+=h;if(h>v){a.v++;b.d++;a.p+=x.winPoints;}else if(h<v){b.v++;a.d++;b.p+=x.winPoints;}else{a.e++;b.e++;a.p++;b.p++;}}w.VIRTUDE_BUILD_B_TABLES[x.year]=Object.values(t).sort((a,b)=>b.p-a.p||b.v-a.v||(b.gp-b.gc)-(a.gp-a.gc)||b.gp-a.gp||a.club.localeCompare(b.club));}
 
 w.VIRTUDE_BUILD_MATCHES.push(...w.VIRTUDE_EXTRAS.cups.flatMap(c=>c.games));
@@ -58,7 +58,8 @@ for(const c of m.cups)add('copa',c.year,'Copa do Mundo '+c.year);
 for(const [kind,arr] of [['taca',w.VIRTUDE_EXTRAS.cups],['nacoes',w.VIRTUDE_EXTRAS.nations]]){add(kind,1,kind);for(const c of arr)add(kind,c.year,kind+' '+c.year);}add('amistosos',1,'Amistosos internacionais');for(const y of new Set(w.VIRTUDE_EXTRAS.friendlies.map(m=>m.year)))add('amistosos',y,'Amistosos '+y);
 for(const id of ['geral','sociedade','tecnologia','territorios',...w.VIRTUDE_HISTORIA_CONTEMPORANEA.periods.map(x=>x.id)])add('historia',id,'História: '+id);
 for(const k of ['copa','origens','fundacoes','movimentos','titulos','temporadas','indice','instituicoes','cronicas','regionais','almanaque'])add(k,1,k);
-for(const k of ['A','B'])add('liga',k,'Série '+k);
+for(const k of ['A','B','C'])add('liga',k,'Série '+k);
+add('seriec',1,'Série C e Torneio de Acesso');for(const c of w.VIRTUDE_EXTRAS.serieC){add('seriec',c.year,c.name+' '+c.year);routes.push(['serie=C&temporada='+c.year,c.name+' '+c.year]);}
 for(const x of e){add('temporada',x.year,'Temporada '+x.year);if(x.secondTeams.length)routes.push(['serie=B&temporada='+x.year,'Série B '+x.year]);routes.push(['regionais=1&temporada='+x.year,'Regionais '+x.year]);routes.push(['memoraveis=1&temporada='+x.year,'Partidas memoráveis '+x.year]);}
 for(const x of r)routes.push(['regional='+encodeURIComponent(x.republic)+'&temporada='+x.year,'Regional '+x.republic+' '+x.year]);
 routes.push(['memoraveis=1','Partidas memoráveis']);
@@ -70,7 +71,7 @@ const pagesDir=path.join(out,'paginas');fs.mkdirSync(pagesDir,{recursive:true});
 let count=0;
 for(const [q,title] of routes){const key=canonical(q);if(Object.hasOwn(pages,key))continue;const root={innerHTML:''};ctx.document={title:'Virtude',getElementById:()=>root};ctx.location={search:q?'?'+q:''};compiled.runInContext(ctx);
 if(!root.innerHTML)throw Error('Página vazia: '+q);
-if(/^(taca|nacoes|amistosos)=/.test(q)&&!/<tbody[^>]*>[\s\S]*?<tr[\s>]/i.test(root.innerHTML))throw Error('Competição sem registros: '+q);
+if(/^(taca|nacoes|amistosos|seriec)=/.test(q)&&!/<tbody[^>]*>[\s\S]*?<tr[\s>]/i.test(root.innerHTML))throw Error('Competição sem registros: '+q);
 if(q==='taca=2044'&&!root.innerHTML.includes('Taça Virtude · 2044'))throw Error('Rota Taça 2044 incorreta');
 if(q==='nacoes=2011'&&!root.innerHTML.includes('2011/12'))throw Error('Rota Nações 2011 incorreta');
 const file='paginas/'+crypto.createHash('sha256').update(key).digest('hex').slice(0,24)+'-'+version+'.json';
@@ -78,6 +79,6 @@ fs.writeFileSync(path.join(out,file),JSON.stringify({title:ctx.document.title,ht
 save('busca',search);
 console.log('Total de páginas consolidadas: '+count);
 
-for(const q of ['taca=1','taca=2044','nacoes=1','nacoes=2011'])if(!pages[q])throw Error('Rota ausente: '+q);
+for(const q of ['taca=1','taca=2044','nacoes=1','nacoes=2011','seriec=1','seriec=2044','liga=C'])if(!pages[q])throw Error('Rota ausente: '+q);
 fs.writeFileSync(path.join(out,'manifest.json'),JSON.stringify({version,files,pages,years:e.map(x=>x.year)}));
 console.log('Acervo consolidado: '+version);
