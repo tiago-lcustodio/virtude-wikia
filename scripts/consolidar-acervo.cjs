@@ -1,7 +1,7 @@
 /* Materializa a reconstrução canônica na publicação, nunca no navegador. */
 const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),crypto=require('node:crypto');
 const dir=path.resolve(__dirname,'../dist/dados'),out=path.join(dir,'acervo');
-const sources=['contemporanea','temporadas','expansao-temporadas','regionais','artilharia-classica','jogadores','historias-futebol','variacao-temporadas','instituicoes-futebol','calendario-2044','futuro-futebol','copas-mundo','origens-futebol','historia-contemporanea','demografia-2044','nomes-esportivos','novas-competicoes','realismo-placares','ida-volta','disciplina-futebol','correcao-calendario-nacoes','correcao-cronologia-disciplina','correcao-disponibilidade-arbitros','correcao-geracoes-arbitros','correcao-agenda-estadios'];
+const sources=['contemporanea','temporadas','expansao-temporadas','regionais','artilharia-classica','jogadores','historias-futebol','variacao-temporadas','instituicoes-futebol','calendario-2044','futuro-futebol','copas-mundo','origens-futebol','historia-contemporanea','demografia-2044','nomes-esportivos','novas-competicoes','realismo-placares','ida-volta','disciplina-futebol','correcao-calendario-nacoes','correcao-cronologia-disciplina','correcao-disponibilidade-arbitros','correcao-geracoes-arbitros','correcao-agenda-estadios','correcao-homonimos'];
 const w={},ctx=vm.createContext({window:w,console});
 const hash=crypto.createHash('sha256');
 for(const n of sources){const s=fs.readFileSync(path.join(dir,n+'.js'),'utf8');hash.update(s);console.log('Consolidando '+n);vm.runInContext(s,ctx,{filename:n+'.js'});}
@@ -18,6 +18,7 @@ save('disciplina',w.VIRTUDE_DISCIPLINA);
 save('disciplina-catalogo',{club:Object.fromEntries([...d.clubs.map(c=>[c.key,{name:c.name,detail:c.city}]),...d.republics.map(n=>[n,{name:n,national:true}])]),player:Object.fromEntries(p.map(x=>[x.id,{name:x.name,detail:x.civilName||x.name}])),referee:Object.fromEntries(Object.keys(w.VIRTUDE_DISCIPLINA.referee).map(n=>[n,{name:n}]))});
 save('instituicoes',{VIRTUDE_INSTITUICOES:w.VIRTUDE_INSTITUICOES,VIRTUDE_HISTORIAS:w.VIRTUDE_HISTORIAS});
 save('mundo',{VIRTUDE_MUNDO:m,VIRTUDE_EXTRAS:w.VIRTUDE_EXTRAS});
+fs.writeFileSync(path.join(dir,'homonimos.json'),JSON.stringify(w.VIRTUDE_EXTRAS.homonymReview,null,2));
 save('realismo',w.VIRTUDE_REALISMO);
 console.log('Calibração de placares: '+JSON.stringify(w.VIRTUDE_REALISMO.counts));
 save('edicoes',{VIRTUDE_TEMPORADAS:e.map(x=>({...x,games:[],secondGames:[],knockout:[],players:{}})),VIRTUDE_REGIONAIS:r.map(x=>({...x,games:[]}))});
