@@ -98,7 +98,7 @@ for(const c of d.cities)add('cities',c.name,{context:c.description});for(const n
 for(const x of p){const c=d.clubs.find(c=>c.key===x.career[0].club);add('players',x.name,{playerId:x.id,context:x.position+'; estreia '+x.debut+'; pele '+x.skin+'; cabelo '+x.hair+'; uniforme '+JSON.stringify(c?.home)});}
 for(const x of I.presidents||[])add('officials',x.name,{context:'Presidência da Liga, '+x.start+'–'+x.end});for(const x of I.officials||[]){add('officials',x.president,{context:'Presidente de '+x.club+' '+x.start+'–'+x.end});add('officials',x.coach,{context:'Técnico de '+x.club+' '+x.start+'–'+x.end});}
 for(const x of I.supporters||[])add('supporters',x.name,{context:x.club+'; '+x.identity});for(const x of I.media||[]){add('media',x.name,{context:'Fundado em '+x.founded+'; '+x.description});add('journalists',x.journalist,{context:x.name});}
-const matches=E.flatMap(e=>[...e.games,...e.secondGames,...e.knockout]);for(const x of window.VIRTUDE_REGIONAIS||[])matches.push(...x.games);for(const n of new Set(matches.map(m=>m.referee)))add('referees',n);for(const e of E){const m=e.knockout.at(-1);add('matches',e.year+' final',{context:m.home+' '+m.score.join('–')+' '+m.away+'; '+m.stadium+'; '+m.goals.map(g=>g.player+' '+g.minute).join(', ')});}
+const matches=E.flatMap(e=>[...e.games,...e.secondGames,...e.knockout]);for(const x of window.VIRTUDE_REGIONAIS||[])matches.push(...x.games);for(const n of new Set(matches.map(m=>m.referee)))add('referees',n);
 return rows;}
 window.VIRTUDE_ART={art,catalog,manifest,slug};
 })();
