@@ -1,7 +1,7 @@
 /* Materializa a reconstrução canônica na publicação, nunca no navegador. */
 const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),crypto=require('node:crypto');
 const dir=path.resolve(__dirname,'../dist/dados'),out=path.join(dir,'acervo');
-const sources=['contemporanea','temporadas','expansao-temporadas','regionais','artilharia-classica','jogadores','historias-futebol','variacao-temporadas','instituicoes-futebol','calendario-2044','futuro-futebol','copas-mundo','origens-futebol','historia-contemporanea','demografia-2044','nomes-esportivos','novas-competicoes'];
+const sources=['contemporanea','temporadas','expansao-temporadas','regionais','artilharia-classica','jogadores','historias-futebol','variacao-temporadas','instituicoes-futebol','calendario-2044','futuro-futebol','copas-mundo','origens-futebol','historia-contemporanea','demografia-2044','nomes-esportivos','novas-competicoes','realismo-placares'];
 const w={},ctx=vm.createContext({window:w,console});
 const hash=crypto.createHash('sha256');
 for(const n of sources){const s=fs.readFileSync(path.join(dir,n+'.js'),'utf8');hash.update(s);console.log('Consolidando '+n);vm.runInContext(s,ctx,{filename:n+'.js'});}
@@ -16,6 +16,8 @@ save('base',{VIRTUDE_CONTEMPORANEA:d,VIRTUDE_HISTORIA_CONTEMPORANEA:w.VIRTUDE_HI
 save('pessoas',{VIRTUDE_JOGADORES:p});
 save('instituicoes',{VIRTUDE_INSTITUICOES:w.VIRTUDE_INSTITUICOES,VIRTUDE_HISTORIAS:w.VIRTUDE_HISTORIAS});
 save('mundo',{VIRTUDE_MUNDO:m,VIRTUDE_EXTRAS:w.VIRTUDE_EXTRAS});
+save('realismo',w.VIRTUDE_REALISMO);
+console.log('Calibração de placares: '+JSON.stringify(w.VIRTUDE_REALISMO.counts));
 save('edicoes',{VIRTUDE_TEMPORADAS:e.map(x=>({...x,games:[],secondGames:[],knockout:[],players:{}})),VIRTUDE_REGIONAIS:r.map(x=>({...x,games:[]}))});
 for(const x of e)save('ano-'+x.year,{edition:x,regional:r.filter(z=>z.year===x.year)});
 
