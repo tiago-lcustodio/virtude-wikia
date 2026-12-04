@@ -1,7 +1,7 @@
 /* Materializa a reconstrução canônica na publicação, nunca no navegador. */
 const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),crypto=require('node:crypto');
 const dir=path.resolve(__dirname,'../dist/dados'),out=path.join(dir,'acervo');
-const sources=['contemporanea','temporadas','expansao-temporadas','regionais','artilharia-classica','jogadores','historias-futebol','variacao-temporadas','instituicoes-futebol','calendario-2044','futuro-futebol','copas-mundo','origens-futebol','historia-contemporanea','demografia-2044','nomes-esportivos'];
+const sources=['contemporanea','temporadas','expansao-temporadas','regionais','artilharia-classica','jogadores','historias-futebol','variacao-temporadas','instituicoes-futebol','calendario-2044','futuro-futebol','copas-mundo','origens-futebol','historia-contemporanea','demografia-2044','nomes-esportivos','novas-competicoes'];
 const w={},ctx=vm.createContext({window:w,console});
 const hash=crypto.createHash('sha256');
 for(const n of sources){const s=fs.readFileSync(path.join(dir,n+'.js'),'utf8');hash.update(s);console.log('Consolidando '+n);vm.runInContext(s,ctx,{filename:n+'.js'});}
@@ -15,7 +15,7 @@ function save(n,data){const file=n+'-'+version+'.json';const s=JSON.stringify(da
 save('base',{VIRTUDE_CONTEMPORANEA:d,VIRTUDE_HISTORIA_CONTEMPORANEA:w.VIRTUDE_HISTORIA_CONTEMPORANEA,VIRTUDE_ORIGENS:w.VIRTUDE_ORIGENS,VIRTUDE_CLASSICOS_SOCIAIS:w.VIRTUDE_CLASSICOS_SOCIAIS,VIRTUDE_DEMOGRAFIA:w.VIRTUDE_DEMOGRAFIA,VIRTUDE_CLUB_ALIASES:w.VIRTUDE_CLUB_ALIASES});
 save('pessoas',{VIRTUDE_JOGADORES:p});
 save('instituicoes',{VIRTUDE_INSTITUICOES:w.VIRTUDE_INSTITUICOES,VIRTUDE_HISTORIAS:w.VIRTUDE_HISTORIAS});
-save('mundo',{VIRTUDE_MUNDO:m});
+save('mundo',{VIRTUDE_MUNDO:m,VIRTUDE_EXTRAS:w.VIRTUDE_EXTRAS});
 save('edicoes',{VIRTUDE_TEMPORADAS:e.map(x=>({...x,games:[],secondGames:[],knockout:[],players:{}})),VIRTUDE_REGIONAIS:r.map(x=>({...x,games:[]}))});
 for(const x of e)save('ano-'+x.year,{edition:x,regional:r.filter(z=>z.year===x.year)});
 
@@ -27,6 +27,7 @@ const pages={},search=[];
 w.VIRTUDE_BUILD_MATCHES_A_B=e.flatMap(x=>[...x.games,...x.knockout,...x.secondGames].map(m=>({...m,year:x.year})));w.VIRTUDE_BUILD_MATCHES=[...w.VIRTUDE_BUILD_MATCHES_A_B,...r.flatMap(x=>x.games.map(m=>({...m,year:x.year})))];w.VIRTUDE_BUILD_PLAYER_GOALS=Object.fromEntries(p.map(x=>[x.id,[]]));for(const m of w.VIRTUDE_BUILD_MATCHES)for(const g of m.goals)if(w.VIRTUDE_BUILD_PLAYER_GOALS[g.playerId])w.VIRTUDE_BUILD_PLAYER_GOALS[g.playerId].push({...g,year:m.year,division:m.division});
 w.VIRTUDE_BUILD_B_TABLES={};for(const x of e){const t=Object.fromEntries(x.secondTeams.map(k=>[k,{club:k,j:0,p:0,v:0,e:0,d:0,gp:0,gc:0}]));for(const m of x.secondGames){const a=t[m.home],b=t[m.away],[h,v]=m.score;a.j++;b.j++;a.gp+=h;a.gc+=v;b.gp+=v;b.gc+=h;if(h>v){a.v++;b.d++;a.p+=x.winPoints;}else if(h<v){b.v++;a.d++;b.p+=x.winPoints;}else{a.e++;b.e++;a.p++;b.p++;}}w.VIRTUDE_BUILD_B_TABLES[x.year]=Object.values(t).sort((a,b)=>b.p-a.p||b.v-a.v||(b.gp-b.gc)-(a.gp-a.gc)||b.gp-a.gp||a.club.localeCompare(b.club));}
 
+w.VIRTUDE_BUILD_MATCHES.push(...w.VIRTUDE_EXTRAS.cups.flatMap(c=>c.games));
 const pairKey=(a,b)=>JSON.stringify([a,b].sort());
 const pairs=new Map();for(const g of w.VIRTUDE_BUILD_MATCHES){const k=pairKey(g.home,g.away);if(!pairs.has(k))pairs.set(k,[]);pairs.get(k).push(g);}
 w.VIRTUDE_BUILD_PAIRS=Object.fromEntries(pairs);
@@ -49,6 +50,7 @@ for(const x of inst.media){add('imprensa',x.name,x.name);add('jornalista',x.jour
 for(const x of w.VIRTUDE_CLASSICOS_SOCIAIS)add('classico',x.name,x.name);
 for(const n of new Set(r.map(x=>x.republic)))add('federacao',n,'Liga regional de '+n);
 for(const c of m.cups)add('copa',c.year,'Copa do Mundo '+c.year);
+for(const [kind,arr] of [['taca',w.VIRTUDE_EXTRAS.cups],['nacoes',w.VIRTUDE_EXTRAS.nations]]){add(kind,1,kind);for(const c of arr)add(kind,c.year,kind+' '+c.year);}add('amistosos',1,'Amistosos internacionais');for(const y of new Set(w.VIRTUDE_EXTRAS.friendlies.map(m=>m.year)))add('amistosos',y,'Amistosos '+y);
 for(const id of ['geral','sociedade','tecnologia','territorios',...w.VIRTUDE_HISTORIA_CONTEMPORANEA.periods.map(x=>x.id)])add('historia',id,'História: '+id);
 for(const k of ['copa','origens','fundacoes','movimentos','titulos','temporadas','indice','instituicoes','cronicas','regionais','almanaque'])add(k,1,k);
 for(const k of ['A','B'])add('liga',k,'Série '+k);
