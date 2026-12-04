@@ -9,6 +9,10 @@ let renderingError=null;function capture(e){renderingError=e.error||Error(e.mess
 try{
 status('Carregando o arquivo histórico de Virtude…');
 const m=await json(base+'manifest.json'),get=n=>json(base+m.files[n]);
+const key=[...q].sort(([a],[b])=>a.localeCompare(b)).map(([k,v])=>encodeURIComponent(k)+'='+encodeURIComponent(v)).join('&');
+if(m.pages?.[key]){
+stage='verbete consolidado';const page=await json(base+m.pages[key]);document.title=page.title;root.innerHTML=page.html;root.removeAttribute('aria-busy');if(location.hash){const target=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(target){for(let x=target.parentElement;x;x=x.parentElement)if(x.tagName==='DETAILS')x.open=true;target.scrollIntoView();}}return;
+}
 stage='dados básicos';Object.assign(window,await get('base'));
 const simple=q.has('historia'),worldOnly=q.has('copa')||q.has('selecao'),indexOnly=!q.toString(),playersOnly=q.has('jogadores'),needsAll=!simple&&!worldOnly&&!indexOnly&&!playersOnly;
 const requested=Number(q.get('temporada')),single=needsAll&&Number.isInteger(requested)&&m.years.includes(requested)&&(q.has('regional')||q.has('serie')||(!q.has('memoraveis')&&!q.has('regionais')&&[...q.keys()].every(k=>k==='temporada')));
