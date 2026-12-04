@@ -26,6 +26,13 @@ vm.runInContext(fs.readFileSync(path.join(dir,'artes-contemporaneas.js'),'utf8')
 const pages={},search=[];
 w.VIRTUDE_BUILD_MATCHES_A_B=e.flatMap(x=>[...x.games,...x.knockout,...x.secondGames].map(m=>({...m,year:x.year})));w.VIRTUDE_BUILD_MATCHES=[...w.VIRTUDE_BUILD_MATCHES_A_B,...r.flatMap(x=>x.games.map(m=>({...m,year:x.year})))];w.VIRTUDE_BUILD_PLAYER_GOALS=Object.fromEntries(p.map(x=>[x.id,[]]));for(const m of w.VIRTUDE_BUILD_MATCHES)for(const g of m.goals)if(w.VIRTUDE_BUILD_PLAYER_GOALS[g.playerId])w.VIRTUDE_BUILD_PLAYER_GOALS[g.playerId].push({...g,year:m.year,division:m.division});
 w.VIRTUDE_BUILD_B_TABLES={};for(const x of e){const t=Object.fromEntries(x.secondTeams.map(k=>[k,{club:k,j:0,p:0,v:0,e:0,d:0,gp:0,gc:0}]));for(const m of x.secondGames){const a=t[m.home],b=t[m.away],[h,v]=m.score;a.j++;b.j++;a.gp+=h;a.gc+=v;b.gp+=v;b.gc+=h;if(h>v){a.v++;b.d++;a.p+=x.winPoints;}else if(h<v){b.v++;a.d++;b.p+=x.winPoints;}else{a.e++;b.e++;a.p++;b.p++;}}w.VIRTUDE_BUILD_B_TABLES[x.year]=Object.values(t).sort((a,b)=>b.p-a.p||b.v-a.v||(b.gp-b.gc)-(a.gp-a.gc)||b.gp-a.gp||a.club.localeCompare(b.club));}
+
+const pairKey=(a,b)=>JSON.stringify([a,b].sort());
+const pairs=new Map();for(const g of w.VIRTUDE_BUILD_MATCHES){const k=pairKey(g.home,g.away);if(!pairs.has(k))pairs.set(k,[]);pairs.get(k).push(g);}
+w.VIRTUDE_BUILD_PAIRS=Object.fromEntries(pairs);
+const pairFiles={};for(const [k,ms] of pairs){const file='confrontos/'+crypto.createHash('sha256').update(k).digest('hex').slice(0,24)+'-'+version+'.json';fs.mkdirSync(path.join(out,'confrontos'),{recursive:true});fs.writeFileSync(path.join(out,file),JSON.stringify(ms.map(g=>({year:g.year,date:g.date,home:g.home,away:g.away,score:g.score,division:g.division,phase:g.phase,penalties:g.penalties||null,extraTime:!!g.extraTime,city:g.city,stadium:g.stadium,attendance:g.attendance,regional:g.division==='R'?r.find(x=>x.year===g.year&&x.teams.includes(g.home))?.republic:null}))));pairFiles[k]=file;}
+save('confrontos',{clubs:d.clubs.map(c=>({key:c.key,name:c.name,city:c.city,color:c.home[1]})),pairs:pairFiles});
+
 const artCatalog=w.VIRTUDE_ART.catalog();w.VIRTUDE_ART.catalog=()=>artCatalog;
 const routes=[['','Arquivo histórico']];
 function add(kind,value,title){const q=kind+'='+encodeURIComponent(value);routes.push([q,title]);search.push({title,q,kind,...(kind==='jogador'?{civilName:p.find(x=>x.id===value)?.civilName}: {})});}
