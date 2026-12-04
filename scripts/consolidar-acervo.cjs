@@ -1,7 +1,7 @@
 /* Materializa a reconstrução canônica na publicação, nunca no navegador. */
 const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),crypto=require('node:crypto');
 const dir=path.resolve(__dirname,'../dist/dados'),out=path.join(dir,'acervo');
-const sources=['contemporanea','temporadas','expansao-temporadas','regionais','artilharia-classica','jogadores','historias-futebol','variacao-temporadas','instituicoes-futebol','calendario-2044','futuro-futebol','copas-mundo','origens-futebol','historia-contemporanea','demografia-2044','nomes-esportivos','novas-competicoes','realismo-placares','ida-volta','disciplina-futebol','correcao-calendario-nacoes','correcao-cronologia-disciplina','correcao-disponibilidade-arbitros'];
+const sources=['contemporanea','temporadas','expansao-temporadas','regionais','artilharia-classica','jogadores','historias-futebol','variacao-temporadas','instituicoes-futebol','calendario-2044','futuro-futebol','copas-mundo','origens-futebol','historia-contemporanea','demografia-2044','nomes-esportivos','novas-competicoes','realismo-placares','ida-volta','disciplina-futebol','correcao-calendario-nacoes','correcao-cronologia-disciplina','correcao-disponibilidade-arbitros','correcao-geracoes-arbitros'];
 const w={},ctx=vm.createContext({window:w,console});
 const hash=crypto.createHash('sha256');
 for(const n of sources){const s=fs.readFileSync(path.join(dir,n+'.js'),'utf8');hash.update(s);console.log('Consolidando '+n);vm.runInContext(s,ctx,{filename:n+'.js'});}
@@ -47,7 +47,7 @@ for(const n of d.republics){add('pais',n,n);add('selecao',n,'Seleção de '+n);}
 for(const x of p)add('jogador',x.id,x.name);
 const inst=w.VIRTUDE_INSTITUICOES,all=e.flatMap(x=>[...x.games,...x.secondGames,...x.knockout]).concat(r.flatMap(x=>x.games));
 const venues=new Map(d.clubs.map(c=>[c.stadium.city+'|'+c.stadium.name,c.stadium.name]));for(const g of all)venues.set(g.city+'|'+g.stadium,g.stadium);for(const [k,n] of venues)add('estadio',k,n);
-for(const n of new Set(all.map(g=>g.referee)))add('arbitro',n,n);
+for(const n of Object.keys(w.VIRTUDE_DISCIPLINA.referee))add('arbitro',n,n);
 for(const n of new Set([...inst.presidents.map(x=>x.name),...inst.officials.flatMap(x=>[x.president,x.coach])]))add('dirigente',n,n);
 for(const x of inst.supporters)add('torcida',x.name,x.name);
 for(const x of inst.media){add('imprensa',x.name,x.name);add('jornalista',x.journalist,x.journalist);}
