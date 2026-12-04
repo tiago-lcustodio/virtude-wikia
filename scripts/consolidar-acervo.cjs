@@ -5,6 +5,7 @@ const sources=['contemporanea','temporadas','expansao-temporadas','regionais','a
 const w={},ctx=vm.createContext({window:w,console});
 const hash=crypto.createHash('sha256');
 for(const n of sources){const s=fs.readFileSync(path.join(dir,n+'.js'),'utf8');hash.update(s);console.log('Consolidando '+n);vm.runInContext(s,ctx,{filename:n+'.js'});}
+for(const f of [__filename,path.join(dir,'../js/arquivo-futebol.js'),path.join(dir,'artes-contemporaneas.js')])hash.update(fs.readFileSync(f));
 const version=hash.digest('hex').slice(0,16),d=w.VIRTUDE_CONTEMPORANEA,e=w.VIRTUDE_TEMPORADAS,r=w.VIRTUDE_REGIONAIS,p=w.VIRTUDE_JOGADORES,m=w.VIRTUDE_MUNDO;
 if(e.length!==55||r.length!==660||m.cups.length!==11||d.seasons.at(-1).year!==2044)throw Error('Acervo incompleto');
 if(m.cups.some(c=>c.games.length!==30))throw Error('Copa incompleta');
@@ -17,5 +18,43 @@ save('instituicoes',{VIRTUDE_INSTITUICOES:w.VIRTUDE_INSTITUICOES,VIRTUDE_HISTORI
 save('mundo',{VIRTUDE_MUNDO:m});
 save('edicoes',{VIRTUDE_TEMPORADAS:e.map(x=>({...x,games:[],secondGames:[],knockout:[],players:{}})),VIRTUDE_REGIONAIS:r.map(x=>({...x,games:[]}))});
 for(const x of e)save('ano-'+x.year,{edition:x,regional:r.filter(z=>z.year===x.year)});
-fs.writeFileSync(path.join(out,'manifest.json'),JSON.stringify({version,files,years:e.map(x=>x.year)}));
+
+/* Renderização estática por rota: mantém exatamente os cálculos e verbetes do
+   renderizador original, sem transferir partidas irrelevantes ao cliente. */
+const renderer=fs.readFileSync(path.join(dir,'../js/arquivo-futebol.js'),'utf8');
+vm.runInContext(fs.readFileSync(path.join(dir,'artes-contemporaneas.js'),'utf8'),ctx);
+const pages={},search=[];
+const routes=[['','Arquivo histórico']];
+function add(kind,value,title){const q=kind+'='+encodeURIComponent(value);routes.push([q,title]);search.push({title,q,kind});}
+for(const c of d.clubs)add('clube',c.key,c.name);
+for(const c of d.cities)add('cidade',c.name,c.name);
+for(const n of d.republics){add('pais',n,n);add('selecao',n,'Seleção de '+n);}
+for(const x of p)add('jogador',x.id,x.name);
+const inst=w.VIRTUDE_INSTITUICOES,all=e.flatMap(x=>[...x.games,...x.secondGames,...x.knockout]).concat(r.flatMap(x=>x.games));
+const venues=new Map(d.clubs.map(c=>[c.stadium.city+'|'+c.stadium.name,c.stadium.name]));for(const g of all)venues.set(g.city+'|'+g.stadium,g.stadium);for(const [k,n] of venues)add('estadio',k,n);
+for(const n of new Set(all.map(g=>g.referee)))add('arbitro',n,n);
+for(const n of new Set([...inst.presidents.map(x=>x.name),...inst.officials.flatMap(x=>[x.president,x.coach])]))add('dirigente',n,n);
+for(const x of inst.supporters)add('torcida',x.name,x.name);
+for(const x of inst.media){add('imprensa',x.name,x.name);add('jornalista',x.journalist,x.journalist);}
+for(const x of w.VIRTUDE_CLASSICOS_SOCIAIS)add('classico',x.name,x.name);
+for(const n of new Set(r.map(x=>x.republic)))add('federacao',n,'Liga regional de '+n);
+for(const c of m.cups)add('copa',c.year,'Copa do Mundo '+c.year);
+for(const id of ['geral','sociedade','tecnologia','territorios',...w.VIRTUDE_HISTORIA_CONTEMPORANEA.periods.map(x=>x.id)])add('historia',id,'História: '+id);
+for(const k of ['copa','origens','fundacoes','movimentos','titulos','temporadas','indice','instituicoes','cronicas','regionais','almanaque'])add(k,1,k);
+for(const k of ['A','B'])add('liga',k,'Série '+k);
+for(const x of e){add('temporada',x.year,'Temporada '+x.year);if(x.secondTeams.length)routes.push(['serie=B&temporada='+x.year,'Série B '+x.year]);routes.push(['regionais=1&temporada='+x.year,'Regionais '+x.year]);routes.push(['memoraveis=1&temporada='+x.year,'Partidas memoráveis '+x.year]);}
+for(const x of r)routes.push(['regional='+encodeURIComponent(x.republic)+'&temporada='+x.year,'Regional '+x.republic+' '+x.year]);
+routes.push(['memoraveis=1','Partidas memoráveis']);
+function canonical(q){return [...new URLSearchParams(q)].sort(([a],[b])=>a.localeCompare(b)).map(([k,v])=>encodeURIComponent(k)+'='+encodeURIComponent(v)).join('&');}
+const compiled=new vm.Script(renderer,{filename:'arquivo-futebol.js'});ctx.URLSearchParams=URLSearchParams;
+const pagesDir=path.join(out,'paginas');fs.mkdirSync(pagesDir,{recursive:true});
+let count=0;
+for(const [q,title] of routes){const key=canonical(q);if(Object.hasOwn(pages,key))continue;const root={innerHTML:''};ctx.document={title:'Virtude',getElementById:()=>root};ctx.location={search:q?'?'+q:''};compiled.runInContext(ctx);
+if(!root.innerHTML)throw Error('Página vazia: '+q);
+const file='paginas/'+crypto.createHash('sha256').update(key).digest('hex').slice(0,24)+'-'+version+'.json';
+fs.writeFileSync(path.join(out,file),JSON.stringify({title:ctx.document.title,html:root.innerHTML}));pages[key]=file;if(++count%250===0)console.log('Verbetes consolidados: '+count);}
+save('busca',search);
+console.log('Total de páginas consolidadas: '+count);
+
+fs.writeFileSync(path.join(out,'manifest.json'),JSON.stringify({version,files,pages,years:e.map(x=>x.year)}));
 console.log('Acervo consolidado: '+version);
