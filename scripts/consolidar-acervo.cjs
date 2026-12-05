@@ -56,7 +56,7 @@ for(const x of w.VIRTUDE_CLASSICOS_SOCIAIS)add('classico',x.name,x.name);
 for(const n of new Set(r.map(x=>x.republic)))add('federacao',n,'Liga regional de '+n);
 for(const c of m.cups)add('copa',c.year,'Copa do Mundo '+c.year);
 for(const [kind,arr] of [['taca',w.VIRTUDE_EXTRAS.cups],['nacoes',w.VIRTUDE_EXTRAS.nations]]){add(kind,1,kind);for(const c of arr)add(kind,c.year,kind+' '+c.year);}add('amistosos',1,'Amistosos internacionais');for(const y of new Set(w.VIRTUDE_EXTRAS.friendlies.map(m=>m.year)))add('amistosos',y,'Amistosos '+y);
-for(const id of ['geral','sociedade','tecnologia','territorios',...w.VIRTUDE_HISTORIA_CONTEMPORANEA.periods.map(x=>x.id)])add('historia',id,'História: '+id);
+for(const id of ['geral','sociedade','tecnologia','territorios','descentralizacao',...w.VIRTUDE_HISTORIA_CONTEMPORANEA.periods.map(x=>x.id)])add('historia',id,'História: '+id);
 for(const k of ['copa','origens','fundacoes','movimentos','titulos','temporadas','indice','instituicoes','cronicas','regionais','almanaque'])add(k,1,k);
 for(const k of ['A','B','C'])add('liga',k,'Série '+k);
 add('seriec',1,'Série C e Torneio de Acesso');for(const c of w.VIRTUDE_EXTRAS.serieC){add('seriec',c.year,c.name+' '+c.year);routes.push(['serie=C&temporada='+c.year,c.name+' '+c.year]);}
